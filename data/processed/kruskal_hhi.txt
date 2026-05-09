@@ -1,0 +1,12 @@
+Kruskal-Wallis H tests: holder concentration across behavioral clusters
+============================================================
+  hhi                H=103.85  p=2.310e-22  ***
+  top1_pct           H=106.85  p=5.215e-23  ***
+  top5_pct           H=125.30  p=5.556e-27  ***
+  top10_pct          H=130.75  p=3.734e-28  ***
+
+Mann-Whitney U: High-Velocity Bots vs Organic Creators
+  hhi                U=780127  p=2.523e-17  ***  (median: 9852.0 vs 9685.6)
+  top1_pct           U=782324  p=7.568e-18  ***  (median: 99.2 vs 98.2)
+  top5_pct           U=782093  p=5.676e-18  ***  (median: 99.8 vs 99.4)
+  top10_pct          U=784766  p=9.816e-19  ***  (median: 99.9 vs 99.7)

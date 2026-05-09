@@ -1,0 +1,7 @@
+Kruskal-Wallis H tests across 4 quadrants
+==================================================
+  reply_count                      H=8943.41  p=0.00e+00  ***
+  mcap                             H=163.92  p=2.61e-35  ***
+  desc_ai_score                    H=127318.81  p=0.00e+00  ***
+  automation_level                 H=758769.87  p=0.00e+00  ***
+  tokens_created_by_creator        H=49427.60  p=0.00e+00  ***

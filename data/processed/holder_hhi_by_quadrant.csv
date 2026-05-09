@@ -1,0 +1,5 @@
+quadrant,n_tokens,mean_hhi,median_hhi,mean_top1_pct,mean_top5_pct,mean_top10_pct
+Mass-Production Bots,1526,9427.6,9832.1,96.0,98.04,98.61
+Sophisticated Bots,474,9754.1,10000.0,98.42,99.24,99.5
+AI-Assisted Creators,297,9541.2,9889.0,97.01,98.44,98.96
+Organic Creators,1703,9088.1,9661.2,93.65,96.48,97.53

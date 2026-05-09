@@ -1,0 +1,12 @@
+Kruskal-Wallis H tests: token outcomes across 4 behavioral clusters
+============================================================
+  reply_count                      H=8751.10  p=0.00e+00  ***
+  mcap                             H=355.92  p=7.80e-77  ***
+  desc_ai_score                    H=275522.14  p=0.00e+00  ***
+  automation_level                 H=629543.32  p=0.00e+00  ***
+
+Mann-Whitney U: High-Velocity Bots vs Organic Creators
+  reply_count                      U=35694777411  p=1.237e-248  ***  (median: 2.000 vs 3.000)
+  mcap                             U=36798306632  p=1.235e-50  ***  (median: 2420.519 vs 2421.571)
+  desc_ai_score                    U=30113800220  p=0.000e+00  ***  (median: 0.000 vs 0.000)
+  automation_level                 U=65181348689  p=0.000e+00  ***  (median: 0.789 vs 0.053)

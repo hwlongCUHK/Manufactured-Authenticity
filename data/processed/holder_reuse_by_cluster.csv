@@ -1,0 +1,5 @@
+cluster,n_tokens,n_holders_total,unique_holder_wallets,wallet_reuse_rate,mean_same_creator_overlap,top1_is_creator_rate
+High-Velocity Bots,894,13913,13913,0.0,0.0,0.0
+Passive Launchers,1190,17027,17027,0.0,0.0,0.0
+AI-Content Creators,471,6711,6711,0.0,0.0,0.0
+Organic Creators,1443,23167,23167,0.0,0.0,0.0

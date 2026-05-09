@@ -1,0 +1,1047 @@
+{
+  "mints": [
+    {
+      "mint": "F8gQg9YZyy2kQr9j27J1XrWpsL2SAakKZo9TGcDQpump",
+      "creator": "8inTY66csRNgKNtGhqGhd4odAV2VeJBDcRVuF7UE3Eeh",
+      "tokens_created_by_creator": 165,
+      "name": "Fig Wif Hat",
+      "symbol": "Fig"
+    },
+    {
+      "mint": "pKA7AQxEDdWt6mo215a5Kt8838pijmJC2ZWqEztjD1C",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "Kim Jong Sun",
+      "symbol": "Sun"
+    },
+    {
+      "mint": "8aki7qcJnVWf9ftgvyURXUCGrC1dVXXePtpgCSqqpump",
+      "creator": "AvcWA3ngM55sSpjh1FZthmqA7V6BHo4f555a8w3Wv3ij",
+      "tokens_created_by_creator": 1351,
+      "name": "eduarod",
+      "symbol": "EDUAROD"
+    },
+    {
+      "mint": "BWGFswgjwxTmRgiYqEWo7gE4BKXybTtMCprAmW8vLZfj",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "Kim Jong Sun",
+      "symbol": "SUn"
+    },
+    {
+      "mint": "8uh5t3vgjEjPqn4sCDy8qmcXj8r25MW9UykXzoxJZzzp",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "Agent Soviet Sleeper Toly",
+      "symbol": "Toly"
+    },
+    {
+      "mint": "7vY93d5dJDU76rDcmrThB5mY1a5Aq4AaQ1whRwDfpump",
+      "creator": "F5Ue6NKAZwRqhHjRN3u6feLdEuuXqV2q6bhMuaB9w1Jk",
+      "tokens_created_by_creator": 1555,
+      "name": "Soviet Sleeper ",
+      "symbol": "Toly"
+    },
+    {
+      "mint": "4HZbWw8dqRMWahmHjjR8YCDdspAVe3e6m2srm6mspump",
+      "creator": "AK3xvfDFtVGqhnyc6f9FMbk2CmcdJXPdPcaHteX7gs3F",
+      "tokens_created_by_creator": 171,
+      "name": "Soviet sleeper",
+      "symbol": "Toly"
+    },
+    {
+      "mint": "5jwEZM2HjenbZkA7onskZoMG2YmEcRKpy5Vt2zAGKuxw",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "Agent Soviet Sleeper Toly",
+      "symbol": "Toly"
+    },
+    {
+      "mint": "FLrXqar3bJkDcaK8gxDoZw9ZgAXtf8bRX7TkzyEgupw4",
+      "creator": "9wRuFPJZFviuHv9q4hsaxUUADDphX6oSjcMA3RuxTFRG",
+      "tokens_created_by_creator": 773,
+      "name": "Agent Soviet Sleeper ",
+      "symbol": "TULY"
+    },
+    {
+      "mint": "GJsiYRPiwpQkF5KFao5y9gbkrRNzSTdmeuYydAhspump",
+      "creator": "BnSJys7v985tCpKBa1vAD1Vy24JqJ6J9fAabUjfm8Tya",
+      "tokens_created_by_creator": 1478,
+      "name": "Soviet sleeper agent",
+      "symbol": "BURNIE"
+    },
+    {
+      "mint": "FwHRmSRX5s8mHaF9pCyZ9kHKNS1vibXgT24zMjVDpump",
+      "creator": "AYEHKbGooTCishm755ArC88YZPJ29Rfh3b4q2hpyJPAQ",
+      "tokens_created_by_creator": 752,
+      "name": "Soviet sleeper",
+      "symbol": "Toly"
+    },
+    {
+      "mint": "EY2cbDZEVo7TcjQPr8aNBdPfAjMsUeXupmCSmAmF49GK",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "Agent Soviet Sleeper Toly",
+      "symbol": "Toly"
+    },
+    {
+      "mint": "HTYLnSmVMWugr8neF52K9aee8XJvn9xpTUi8wvKVpump",
+      "creator": "6gAgy3F1tLxeBWb8UhGEnmXYVRoaz3w1Lzv6APyhfoHk",
+      "tokens_created_by_creator": 385,
+      "name": "MoonPie",
+      "symbol": "MoonPie"
+    },
+    {
+      "mint": "2WBi6SAFMVbwVuTNVB2UPyd7CMyeXo6r3SKP9zs4Kv37",
+      "creator": "9wRuFPJZFviuHv9q4hsaxUUADDphX6oSjcMA3RuxTFRG",
+      "tokens_created_by_creator": 773,
+      "name": "Soviet sleeper",
+      "symbol": "Tuly"
+    },
+    {
+      "mint": "CQmF5x9PhTdwJTMxcNk2GmYvW66fhnDM6NgRgTU7pump",
+      "creator": "5FqUo9aBjsp7QeeyN6Vi2ZmF2fjS4H5EU7wnAQwPy17z",
+      "tokens_created_by_creator": 1040,
+      "name": "Soviet sleeper",
+      "symbol": "Tuly"
+    },
+    {
+      "mint": "3qq6XUs36yv6zcXgnnhv7M9WK6V8sJCzjK7j4FvooxHU",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "Soviet sleeper",
+      "symbol": "Toly"
+    },
+    {
+      "mint": "E8mdzqtkT9RfNELgF5Bvh6x2oxRnMj17p5k27auvpump",
+      "creator": "GpTXmkdvrTajqkzX1fBmC4BUjSboF9dHgfnqPqj8WAc4",
+      "tokens_created_by_creator": 9859,
+      "name": "The North Korean Hacker",
+      "symbol": "Jerry"
+    },
+    {
+      "mint": "EBvrFSrWyDpnbhNQN2vWPCT9ucM8vzj8CghC4Vmhpump",
+      "creator": "Aqje5DsN4u2PHmQxGF9PKfpsDGwQRCBhWeLKHCFhSMXk",
+      "tokens_created_by_creator": 10982,
+      "name": "Eternal Darkness",
+      "symbol": "Darkness"
+    },
+    {
+      "mint": "GoE7UfgbhZJ4yBXfjZumMZKLVxBtRwGz2uj6wyXVpump",
+      "creator": "BZC7VEj5Y9Ege3cTRGBZW2zW7pjw3hpiSkcAoYKysvue",
+      "tokens_created_by_creator": 1240,
+      "name": "ARCANO",
+      "symbol": "ARCANO"
+    },
+    {
+      "mint": "5UPEoRFiWGv1Bp24T1oGVg6oVyxyBNvCi9y2B2Erpump",
+      "creator": "8MaVa9kdt3NW4Q5HyNAm1X5LbR8PQRVDc1W8NMVK88D5",
+      "tokens_created_by_creator": 420,
+      "name": "Mayhem Pepe",
+      "symbol": "MAYHPEPE"
+    },
+    {
+      "mint": "E2DjqSqb145kcnNM8HFJS1JMiv9LQPgkwH9xPUtfvxwA",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "Nami",
+      "symbol": "Nami"
+    },
+    {
+      "mint": "B3ieftmfMgrNNgQ8w7PokUihd8peMoYbxasz82PtUVMK",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "PC-1234",
+      "symbol": "PC-1234"
+    },
+    {
+      "mint": "DZ8XCaJ3nf121yytt4eFNix1ZKS6kTeLxtPNVE8Zpump",
+      "creator": "GpTXmkdvrTajqkzX1fBmC4BUjSboF9dHgfnqPqj8WAc4",
+      "tokens_created_by_creator": 9859,
+      "name": "Tonks",
+      "symbol": "Tonks"
+    },
+    {
+      "mint": "9RfqiKpuanBib1xWFeL9AioTbFNe6UVGwmeMvobHpump",
+      "creator": "GpTXmkdvrTajqkzX1fBmC4BUjSboF9dHgfnqPqj8WAc4",
+      "tokens_created_by_creator": 9859,
+      "name": "TRUST TRUMP",
+      "symbol": "TRUMP"
+    },
+    {
+      "mint": "RJmkE9pNUTd9DQtmD8xqR9bGUXFH9XXvXqcziSifb9Q",
+      "creator": "5FqUo9aBjsp7QeeyN6Vi2ZmF2fjS4H5EU7wnAQwPy17z",
+      "tokens_created_by_creator": 1040,
+      "name": "the peacemaker",
+      "symbol": "PEACEMAKER"
+    },
+    {
+      "mint": "AUKyRPR8JWrspRM2P2FW23RZgK8Yjc2RixSUfyZ2pump",
+      "creator": "AvcWA3ngM55sSpjh1FZthmqA7V6BHo4f555a8w3Wv3ij",
+      "tokens_created_by_creator": 1351,
+      "name": "Meme Warfare",
+      "symbol": "MEMEWAR"
+    },
+    {
+      "mint": "3cxn3jyTmLtTCaZGuCiJefKCggCTW2eRHwVCgfW4N6bp",
+      "creator": "95ZCf3jKMHeFYvPXVZW3Ek6AEPDyjebosqnc7eNioVMo",
+      "tokens_created_by_creator": 328,
+      "name": "watch who u call ur homie",
+      "symbol": "homie"
+    },
+    {
+      "mint": "GvKYS5KDVxzQPBfmDXNfUEMUhzs3qkLred2gNEKhHrfM",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "Digital Uranium",
+      "symbol": "U"
+    },
+    {
+      "mint": "4WrRNtqc88vNBwaoY5P7RHQrHTykX7nvzpgpAYbFavpd",
+      "creator": "9wRuFPJZFviuHv9q4hsaxUUADDphX6oSjcMA3RuxTFRG",
+      "tokens_created_by_creator": 773,
+      "name": "Can't Pass Without Buying",
+      "symbol": "Tollcoin"
+    },
+    {
+      "mint": "CnbkirZKMCWMpLSnfZLXNnsjH9bNpYzFELWKqhQwpump",
+      "creator": "F5Ue6NKAZwRqhHjRN3u6feLdEuuXqV2q6bhMuaB9w1Jk",
+      "tokens_created_by_creator": 1555,
+      "name": "another fake bundled dog coin",
+      "symbol": "Tollcoin"
+    },
+    {
+      "mint": "EZTJhh8PbgqiyYrNy89Zv2jqyKTcxRUP98jBiquXG3oo",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "TOLLCOIN",
+      "symbol": "TOLL"
+    },
+    {
+      "mint": "6ywyBqHjq9RpiVEoxX5ZEyjtpgQubw8X94xWjNSjpump",
+      "creator": "Aqje5DsN4u2PHmQxGF9PKfpsDGwQRCBhWeLKHCFhSMXk",
+      "tokens_created_by_creator": 10982,
+      "name": "\u304f\u308d\u30fc\u3080",
+      "symbol": "Kur\u014dmu"
+    },
+    {
+      "mint": "HegAgjBMHSDDtbiYcdjpk888GmbNSaVVrffkmjvcpump",
+      "creator": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
+      "tokens_created_by_creator": 2265,
+      "name": "thanks for playing dumbass mayhe",
+      "symbol": "bitchassni"
+    },
+    {
+      "mint": "8R1URVTy7vtjcEzzYo7WzkD8bYcq5jwBjxrQTEjrpump",
+      "creator": "Aqje5DsN4u2PHmQxGF9PKfpsDGwQRCBhWeLKHCFhSMXk",
+      "tokens_created_by_creator": 10982,
+      "name": "Shipping Box Outfit",
+      "symbol": "Balenciaga"
+    },
+    {
+      "mint": "BJh9GTCWXej4JvwaWJimPk4sQg36koSRKGDG6n11ntVM",
+      "creator": "5FqUo9aBjsp7QeeyN6Vi2ZmF2fjS4H5EU7wnAQwPy17z",
+      "tokens_created_by_creator": 1040,
+      "name": "\u30aa\u30d5\u30a3\u30b5\u30fc\u30fb\u30c4\u30d6",
+      "symbol": "TSUBU"
+    },
+    {
+      "mint": "HYvWgTKDsZS92UrBvodfhNBuMHsfJKmBLT4piziB3WQ3",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "\u0627\u0644\u0638\u0644\u0627\u0645 \u0627\u0644\u0623\u0628\u062f\u064a",
+      "symbol": "DARKNESS"
+    },
+    {
+      "mint": "Eq76VSTjjaktVKVE9XzCjeE2BR6KPgx8BtJ2Eivipump",
+      "creator": "GpTXmkdvrTajqkzX1fBmC4BUjSboF9dHgfnqPqj8WAc4",
+      "tokens_created_by_creator": 9859,
+      "name": "ETERNAL DARKNESS",
+      "symbol": "DARKNESS"
+    },
+    {
+      "mint": "GPsPFreJK5XH49NBX7ZEFdjjrzZ3jffv4CpnxLsxpump",
+      "creator": "GH9yk8vgFvHnAD8JZqXxr3hBN1Lr1mJ9NPzrP5mVqiJe",
+      "tokens_created_by_creator": 1607,
+      "name": "iamajewcoin",
+      "symbol": "iamajewcoin"
+    },
+    {
+      "mint": "98YYX7F32qg6pjcpPYQh7LJeH7mBUxvyNo9REYXcpump",
+      "creator": "GpTXmkdvrTajqkzX1fBmC4BUjSboF9dHgfnqPqj8WAc4",
+      "tokens_created_by_creator": 9859,
+      "name": "United States Of Israel",
+      "symbol": "USI"
+    },
+    {
+      "mint": "BwWhEtrsLf981kM5YCgaSe3sdxN4d6eCt69gw8Dupump",
+      "creator": "GZd3BGEAeNiU7Av14FVCctyaMJkBCk9U6RBMUxuGYQYz",
+      "tokens_created_by_creator": 4093,
+      "name": "Farm Season",
+      "symbol": "Farm"
+    },
+    {
+      "mint": "2fvgVJ1f9UcdmgV9qqx4oJc2e7L7bVFxgpMGr9JApump",
+      "creator": "7Fr2JMaEmKVknR3XXvRzXAgximNb1sXpj6GCZAH6WQvM",
+      "tokens_created_by_creator": 111,
+      "name": "Cyphercapitalism",
+      "symbol": "CYPHER"
+    },
+    {
+      "mint": "5kEdybSEsuqZ96BbXQ8TmD5jmAVfT8AfAZaXGpF9pump",
+      "creator": "GZd3BGEAeNiU7Av14FVCctyaMJkBCk9U6RBMUxuGYQYz",
+      "tokens_created_by_creator": 4093,
+      "name": "Mayhem Seasom",
+      "symbol": "Mayhem SZN"
+    },
+    {
+      "mint": "F6XYbyuVsQL651iM7d22Y5knizZY9tubj7u54kV9pump",
+      "creator": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
+      "tokens_created_by_creator": 2265,
+      "name": "i love alon + israel + im a jew ",
+      "symbol": "JEWCoiN"
+    },
+    {
+      "mint": "2Uurnnj1FdsoHgiRh2ncbXaWpUAE6N9ywfSFEfsepump",
+      "creator": "GH9yk8vgFvHnAD8JZqXxr3hBN1Lr1mJ9NPzrP5mVqiJe",
+      "tokens_created_by_creator": 1607,
+      "name": "arabcoin",
+      "symbol": "arabcoin"
+    },
+    {
+      "mint": "3y5V7ZkKBZzjp8M8xRxT7s3Qgiyhu9bDzsyWUa8Ppump",
+      "creator": "F5Ue6NKAZwRqhHjRN3u6feLdEuuXqV2q6bhMuaB9w1Jk",
+      "tokens_created_by_creator": 1555,
+      "name": "The Peyman",
+      "symbol": "PEYMAN"
+    },
+    {
+      "mint": "CNUr2R91KGQ4nJAPTDzCCcyXeAVmxYBX4JJa465Fpump",
+      "creator": "9h7FoDC1RFidnezHR6Tg6j22J2VcgAZ2sbTdm7RjBJpo",
+      "tokens_created_by_creator": 212,
+      "name": "Poop Coin",
+      "symbol": "POOP"
+    },
+    {
+      "mint": "CUxuQM3girqiJnLAG2neohrDDDacpumNAeTLXSPGpump",
+      "creator": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
+      "tokens_created_by_creator": 2265,
+      "name": "one last for godo lcuk",
+      "symbol": "luck"
+    },
+    {
+      "mint": "GRxzcE9EYXS5Uoe7KVNG5nrMP1cTSk12D4AuzFwupump",
+      "creator": "GpTXmkdvrTajqkzX1fBmC4BUjSboF9dHgfnqPqj8WAc4",
+      "tokens_created_by_creator": 9859,
+      "name": "IranCash",
+      "symbol": "ICASH"
+    },
+    {
+      "mint": "4GgwZQkAxkqZxTZQLWVsDBX5xKmybvT8Lc9iNy4Fpump",
+      "creator": "37uM1rp8TK7eVURVRnjtaxGkdJyXjgA9uz83DjApcHvq",
+      "tokens_created_by_creator": 6607,
+      "name": "Bitcoin Oil",
+      "symbol": "BTCO"
+    },
+    {
+      "mint": "GnaUREinCQnWd3BfzU49eKmKhfE2DE1Zk7SDL1Lzpump",
+      "creator": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
+      "tokens_created_by_creator": 2265,
+      "name": "one more for good luck",
+      "symbol": "luck"
+    },
+    {
+      "mint": "6xRcxEJmBmB5zMeAefUC1nyXE8UQLvkq4XrgpPAH2Mxt",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "the world",
+      "symbol": "WORLD"
+    },
+    {
+      "mint": "77Xp4fDeyMiXH98RrQQPq8CuXs1uVq7ParTkKWnRpump",
+      "creator": "2LHxrzYrcsDfcmcwhqxmZnSEqxKkRupUWfXUp6GWECcz",
+      "tokens_created_by_creator": 574,
+      "name": "OIL COIN",
+      "symbol": "OILCOIN"
+    },
+    {
+      "mint": "AwzmmJyRLYqgq5SsaSGJhAEYYs9vMa3VvDtUK3EJpump",
+      "creator": "AYEHKbGooTCishm755ArC88YZPJ29Rfh3b4q2hpyJPAQ",
+      "tokens_created_by_creator": 752,
+      "name": "The Peyman",
+      "symbol": "PMNT"
+    },
+    {
+      "mint": "BGfvqrWMmubsSebS8UQVjB7zhEkvAZKYoofhbEYFpump",
+      "creator": "23QuARJvRDKYy7c9QM8NCVZJSBKy3EALUkzSvf5Gft3U",
+      "tokens_created_by_creator": 3300,
+      "name": "The Peyman",
+      "symbol": "PEYMAN"
+    },
+    {
+      "mint": "4SRCMhy6VPeSEsYm3UFSRyHX1p1jQEr3HXRoq5impump",
+      "creator": "3Tx9rimPi7nwAyNqHB8U4JhdcaLdhpVLuN9uSENYWJoY",
+      "tokens_created_by_creator": 2465,
+      "name": "Petrocoin",
+      "symbol": "\u20bd"
+    },
+    {
+      "mint": "Cd3iRYqLVvH3cPkL1CNsNrTDd2RG2A3zpYKgFYZxP2Az",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "Bitcoin Oil",
+      "symbol": "BTCO"
+    },
+    {
+      "mint": "3mjtex6d3ck8Fd2GjJpMvpNV2mfADq9KM2kexay2VPfw",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "Bitcoin Oil",
+      "symbol": "BTCO"
+    },
+    {
+      "mint": "9yB21D3LpPohC3yukFyn2mwVupRcSgthjcQAC8PRsAx2",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "Bitcoin Oil",
+      "symbol": "BTCO"
+    },
+    {
+      "mint": "85ZqA4EKtgr6oHQCQR3NAZaWrPiK4iCy1TjtqpdP3Jrc",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "Bitcoin Oil",
+      "symbol": "BTCO"
+    },
+    {
+      "mint": "HTK7gHELTVNCT2KzimVz4PXGx7pvbfHcuzJ3o8sppump",
+      "creator": "GpTXmkdvrTajqkzX1fBmC4BUjSboF9dHgfnqPqj8WAc4",
+      "tokens_created_by_creator": 9859,
+      "name": "Digital Uranium",
+      "symbol": "U"
+    },
+    {
+      "mint": "33BuP1JofSdkrh1Ljg76n9wEEumUUai3FNGnmMfJpump",
+      "creator": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
+      "tokens_created_by_creator": 2265,
+      "name": "i love alon + israel + im a jew",
+      "symbol": "jewcoin"
+    },
+    {
+      "mint": "CtyxcpkFq3NiqbBTjRR9z2EsaWwTngwpsQew9TGwFTU8",
+      "creator": "3z5FDHPFQTDo2GYpDZT7XCbSVY9q1ehr7T6Gzuu4UMyx",
+      "tokens_created_by_creator": 471,
+      "name": "Bitcoin Oil",
+      "symbol": "BTCO"
+    },
+    {
+      "mint": "87s1HjzjFB6ZK6eprnqQ6a3ztLjt83Pwsmsr3uX7pump",
+      "creator": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
+      "tokens_created_by_creator": 2265,
+      "name": "justice for sheep (im a jew)",
+      "symbol": "sheep"
+    },
+    {
+      "mint": "4TQsLVoFDhu9Fkn6Ybpora5uDSVyKXpsrTtGksRDpump",
+      "creator": "Aqje5DsN4u2PHmQxGF9PKfpsDGwQRCBhWeLKHCFhSMXk",
+      "tokens_created_by_creator": 10982,
+      "name": "The Everything Currecy",
+      "symbol": "Bitcoin "
+    },
+    {
+      "mint": "9CdfWwmP2Fnj3Fx4uttne1F1ny99jKPFGamN41zxpump",
+      "creator": "37uM1rp8TK7eVURVRnjtaxGkdJyXjgA9uz83DjApcHvq",
+      "tokens_created_by_creator": 6607,
+      "name": "Bitcoin Oil",
+      "symbol": "OILBTC"
+    },
+    {
+      "mint": "GLwN7xywaeWxqHxDohNxUZmTyrNLf6FpaYb5eBQpgPGK",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "Bitcoin Oil",
+      "symbol": "BTCO"
+    },
+    {
+      "mint": "DLfCdps1sd9Po3fDQQq8be6z5S16fpa4RQmn3ZNJ4dte",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "Useless States Dollar",
+      "symbol": "USD"
+    },
+    {
+      "mint": "BAcL9sgwEbohXk749GgvV5K1w59BqkMHnwZYBHdfpump",
+      "creator": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
+      "tokens_created_by_creator": 2265,
+      "name": "justic efor sheep (im a jew)",
+      "symbol": "sheep"
+    },
+    {
+      "mint": "EyvZKjXDCKjpAy74jiF4Rh2DNKm18LxV4NiPAZaNNFN",
+      "creator": "9wRuFPJZFviuHv9q4hsaxUUADDphX6oSjcMA3RuxTFRG",
+      "tokens_created_by_creator": 773,
+      "name": "Yuan",
+      "symbol": "\u5143"
+    },
+    {
+      "mint": "5BQ57TkXwW1MdpsMhPB5q1LhnKrDe3Uv4bk3t4yMpump",
+      "creator": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
+      "tokens_created_by_creator": 2265,
+      "name": "justice for sheep",
+      "symbol": "sheep"
+    },
+    {
+      "mint": "7k3CUbrUf67q4V2kzsQ14pbDny6cG8bW13jqmN42pump",
+      "creator": "6vXpuTHoFeiAoHjicCgkCHJfRxocWA5CaKAksFgAPSGb",
+      "tokens_created_by_creator": 506,
+      "name": "PetroYuan",
+      "symbol": "PTY"
+    },
+    {
+      "mint": "3CKGA9TnUggmtHGjQmDxEvcfDpGDxCwvaAC6jSgq27Xk",
+      "creator": "9wRuFPJZFviuHv9q4hsaxUUADDphX6oSjcMA3RuxTFRG",
+      "tokens_created_by_creator": 773,
+      "name": "BITOIL",
+      "symbol": "BITOIL"
+    },
+    {
+      "mint": "FpQTLPGGU1zC6ALFjCfWNADRaWCMWNjFyNXJTuKcpump",
+      "creator": "BnSJys7v985tCpKBa1vAD1Vy24JqJ6J9fAabUjfm8Tya",
+      "tokens_created_by_creator": 1478,
+      "name": "Chinese Yuan",
+      "symbol": "\u00a5"
+    },
+    {
+      "mint": "4zN37UdCSoHMCg8QD1g8XVHsCngy4LNoW5Eab97qpump",
+      "creator": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
+      "tokens_created_by_creator": 2265,
+      "name": "kirkfiication",
+      "symbol": "kirkify"
+    },
+    {
+      "mint": "Gkm5nKmbNZKmdZKhiSiz6TwKRRKfjbDxtEd9Cwzvpump",
+      "creator": "37uM1rp8TK7eVURVRnjtaxGkdJyXjgA9uz83DjApcHvq",
+      "tokens_created_by_creator": 6607,
+      "name": "Digital Rial",
+      "symbol": "CBDC"
+    },
+    {
+      "mint": "GJdURDHJrKTTH2sj9KhezKsmyd2Wry2AU7ewdDnZkD6Y",
+      "creator": "9wRuFPJZFviuHv9q4hsaxUUADDphX6oSjcMA3RuxTFRG",
+      "tokens_created_by_creator": 773,
+      "name": "Bitcoin Oil",
+      "symbol": "BTCO"
+    },
+    {
+      "mint": "5u792L52A7be1HpTkoQPh3Mx7nRVPH4paUuwLV54pump",
+      "creator": "8T9ychy4shZUYRu6LFjgNYDWPEQ14KEwyNXsr76fcNZy",
+      "tokens_created_by_creator": 149,
+      "name": "all we do is win",
+      "symbol": "WIN"
+    },
+    {
+      "mint": "7WD5fV3kVRsQDHdcVwGmH3jLSX5ErVejNfeJVERWQztf",
+      "creator": "5FqUo9aBjsp7QeeyN6Vi2ZmF2fjS4H5EU7wnAQwPy17z",
+      "tokens_created_by_creator": 1040,
+      "name": "CHINESE YUAN",
+      "symbol": "CHINESE"
+    },
+    {
+      "mint": "96CTJ4KfFgfXgfY5qKG3qsuiz5GZJay955aXAPKTpump",
+      "creator": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
+      "tokens_created_by_creator": 2265,
+      "name": "kirkification",
+      "symbol": "kirkify"
+    },
+    {
+      "mint": "5XtTg1Z5Hhqz7UN7kb5TYFKm2LT3NHKJKj62jxGGcCAp",
+      "creator": "Ffgdi3WvDj4KDJrSWo1JbvCxbTtPu9jJPgMGa7tFwukr",
+      "tokens_created_by_creator": 109,
+      "name": "Crypto Tanker Tax",
+      "symbol": "TANKER"
+    },
+    {
+      "mint": "4GYtbXRpsVkR8nmy4eWtBCTa9viFA1rh437YMZdhYMbf",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "petrocoin",
+      "symbol": "\u20bf"
+    },
+    {
+      "mint": "MjJ7PoiQHNUsgL1c6NFcLa77WiHF7pRw9eM97PJpump",
+      "creator": "8T9ychy4shZUYRu6LFjgNYDWPEQ14KEwyNXsr76fcNZy",
+      "tokens_created_by_creator": 149,
+      "name": "I hate alon",
+      "symbol": "ALON"
+    },
+    {
+      "mint": "6hGCaofGzXnBpV3D6vUXJXaK9rTqtpYkGsW5mYtz1qV",
+      "creator": "9wRuFPJZFviuHv9q4hsaxUUADDphX6oSjcMA3RuxTFRG",
+      "tokens_created_by_creator": 773,
+      "name": "Speed of Light",
+      "symbol": "SOL"
+    },
+    {
+      "mint": "CLFkU2CaYdXGKWSgmDFryvCmMAgso8cpQEGeEaSHpump",
+      "creator": "GpTXmkdvrTajqkzX1fBmC4BUjSboF9dHgfnqPqj8WAc4",
+      "tokens_created_by_creator": 9859,
+      "name": "ShipCoin",
+      "symbol": "SPC"
+    },
+    {
+      "mint": "Aug9WhJBM2VSVB34kW6MFQXMv4ticpfcbQBaf6DRpump",
+      "creator": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
+      "tokens_created_by_creator": 2265,
+      "name": "kirkification",
+      "symbol": "kirkify"
+    },
+    {
+      "mint": "8LQYMSAif6gt5nDXVwmRoRTqEHuVDrVVUsMi5dWApump",
+      "creator": "8T9ychy4shZUYRu6LFjgNYDWPEQ14KEwyNXsr76fcNZy",
+      "tokens_created_by_creator": 149,
+      "name": "petrocoin",
+      "symbol": "PETRO"
+    },
+    {
+      "mint": "EnyUfexJ4MnuujEmvgWG7iHVq2m7HaaoAiGQfNrBpump",
+      "creator": "Aqje5DsN4u2PHmQxGF9PKfpsDGwQRCBhWeLKHCFhSMXk",
+      "tokens_created_by_creator": 10982,
+      "name": "The Everything Currecy",
+      "symbol": "Bitcoin "
+    },
+    {
+      "mint": "9zwK6LZy5FUD1U3dNcYycVvfuJBkn7k5WgxNoA36pump",
+      "creator": "CXoUJHtBGnuNR6zJ3zm8nTnNzCwXxFViXh29d1kTJQmK",
+      "tokens_created_by_creator": 1312,
+      "name": "Petrol Coin",
+      "symbol": "\u20b1etro"
+    },
+    {
+      "mint": "SUx6LCGmS3KfLZtHgzTd1b4VSTmcm6SwGkUeSa1pump",
+      "creator": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
+      "tokens_created_by_creator": 2265,
+      "name": "prove snoxy wrogn",
+      "symbol": "10"
+    },
+    {
+      "mint": "ADDW3yv6HDETTQU75gNTUeFDFE4835jL9txia9Ytpump",
+      "creator": "37uM1rp8TK7eVURVRnjtaxGkdJyXjgA9uz83DjApcHvq",
+      "tokens_created_by_creator": 6607,
+      "name": "Iranian Rial",
+      "symbol": "IRR"
+    },
+    {
+      "mint": "8yRybgYo57FwwfB7o33zhH94TrzRUCALzw9ajZq9pump",
+      "creator": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
+      "tokens_created_by_creator": 2265,
+      "name": "kirkification",
+      "symbol": "kirkify"
+    },
+    {
+      "mint": "Ki1ngFWvvni7ZeVHm1dCx1yFrH3Wv2MVxJjotHypump",
+      "creator": "Aqje5DsN4u2PHmQxGF9PKfpsDGwQRCBhWeLKHCFhSMXk",
+      "tokens_created_by_creator": 10982,
+      "name": "The Everything Currecy",
+      "symbol": "Bitcoin "
+    },
+    {
+      "mint": "8C3KoDSAYBd5PguqoZFUoGTCNWVisvVRR7w4G2dEpump",
+      "creator": "GH9yk8vgFvHnAD8JZqXxr3hBN1Lr1mJ9NPzrP5mVqiJe",
+      "tokens_created_by_creator": 1607,
+      "name": "mayhem i dont love u anymore",
+      "symbol": "lham"
+    },
+    {
+      "mint": "5riivdac27MUT54JDiouUVs15yh9Q8etLGRgo2AE9At7",
+      "creator": "5FqUo9aBjsp7QeeyN6Vi2ZmF2fjS4H5EU7wnAQwPy17z",
+      "tokens_created_by_creator": 1040,
+      "name": "Morgan Stanley Bitcoin Trust",
+      "symbol": "MSBT"
+    },
+    {
+      "mint": "CrZYgw5QF7JLmWCRcv1fkzkMgDWh9Tb25gXwwH6Qpump",
+      "creator": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
+      "tokens_created_by_creator": 2265,
+      "name": "niggabot 100x coin",
+      "symbol": "niggabot 1"
+    },
+    {
+      "mint": "DJze7uKNgbAjEaxXSCvsW3KvueNh6Nudzb7tyVNb3MWh",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "petrocoin",
+      "symbol": "\u20bf"
+    },
+    {
+      "mint": "DBFYrTA7KfBMhV2iwY87mdkwHpg1rM3LKx8Uwiucpump",
+      "creator": "48eqSFLcmMhZAPZfc61gGwbGmUbRwVBv8Nah5sYDqCgc",
+      "tokens_created_by_creator": 174,
+      "name": "silence the \u20bfears",
+      "symbol": "\u20bfears"
+    },
+    {
+      "mint": "5ZkU4D1M5FLXymmCBAKyifiBh8pTJggAjdgExdWLpump",
+      "creator": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
+      "tokens_created_by_creator": 2265,
+      "name": "niggabot",
+      "symbol": "niggabot"
+    },
+    {
+      "mint": "3CWoh2hdtUjCPnYBjSC4m6ZMG3QWFDafPPT6FiT28vKo",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "petrocoin",
+      "symbol": "\u20bf"
+    },
+    {
+      "mint": "6x8UtWaZFn7X8UMY8idYLA1YqXfYgeHjBtxCus6Ypump",
+      "creator": "BnSJys7v985tCpKBa1vAD1Vy24JqJ6J9fAabUjfm8Tya",
+      "tokens_created_by_creator": 1478,
+      "name": "The New DogeCoin",
+      "symbol": "TBH"
+    },
+    {
+      "mint": "CauVniaxV7zQbjw2ubxPGZpq1aTEyBE8MrfnAftqpump",
+      "creator": "GpTXmkdvrTajqkzX1fBmC4BUjSboF9dHgfnqPqj8WAc4",
+      "tokens_created_by_creator": 9859,
+      "name": "\u20bfetrocoin",
+      "symbol": "\u20bfTC"
+    },
+    {
+      "mint": "GoSMjbAogerUr6ukuX9J5KcTgugemTokWJ2vkWQhxGre",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "petrocoin",
+      "symbol": "\u20bf"
+    },
+    {
+      "mint": "9jH2eD58UEa53ZQvNMfYgns8txWx6gz8K2THH5XZpump",
+      "creator": "AYEHKbGooTCishm755ArC88YZPJ29Rfh3b4q2hpyJPAQ",
+      "tokens_created_by_creator": 752,
+      "name": "iranian rial",
+      "symbol": "Rial"
+    },
+    {
+      "mint": "6qA8ZSUuAhfzp4QEzgFreUQwXKvLqHuzMoWM5oijpump",
+      "creator": "BnSJys7v985tCpKBa1vAD1Vy24JqJ6J9fAabUjfm8Tya",
+      "tokens_created_by_creator": 1478,
+      "name": "Brag House Holdings",
+      "symbol": "TBH"
+    },
+    {
+      "mint": "AMvregph9P7em1jgHKQsVhbuRg9Nb2PrH9fXSycCpump",
+      "creator": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
+      "tokens_created_by_creator": 2265,
+      "name": "1000x coin",
+      "symbol": "1000x"
+    },
+    {
+      "mint": "4bNCx1SzAySzRacVR5AHeouBaGRMFLA9vXTktJCcpump",
+      "creator": "AK3xvfDFtVGqhnyc6f9FMbk2CmcdJXPdPcaHteX7gs3F",
+      "tokens_created_by_creator": 171,
+      "name": "Make Rome Great Again",
+      "symbol": "MRGA"
+    },
+    {
+      "mint": "2JfUjekrPMC28pbnbM6ixS3MKBUb3Ckyyksngt6wbfDi",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "petrocoin",
+      "symbol": "\u20bf"
+    },
+    {
+      "mint": "F1Ho48GWxFK9a3FJy2nENtkMeFV3JQM2NKga9JTApump",
+      "creator": "AvcWA3ngM55sSpjh1FZthmqA7V6BHo4f555a8w3Wv3ij",
+      "tokens_created_by_creator": 1351,
+      "name": "TICKER PTR",
+      "symbol": "PTR"
+    },
+    {
+      "mint": "4J7nBXr2AyRefJeXvKLZYwSJGph4fqnxAWW6SiJKpump",
+      "creator": "AvcWA3ngM55sSpjh1FZthmqA7V6BHo4f555a8w3Wv3ij",
+      "tokens_created_by_creator": 1351,
+      "name": "TICKER PTR",
+      "symbol": "PTR"
+    },
+    {
+      "mint": "FERkrkaNUDpzL6X3X2mzzeH269wjXDBN8kHa7rV2pump",
+      "creator": "AvcWA3ngM55sSpjh1FZthmqA7V6BHo4f555a8w3Wv3ij",
+      "tokens_created_by_creator": 1351,
+      "name": "TICKER PTR",
+      "symbol": "PTR"
+    },
+    {
+      "mint": "7BvVruug8HtTbzXsXAeL2xQMz1FNTWYxteG8YXPDpump",
+      "creator": "GpTXmkdvrTajqkzX1fBmC4BUjSboF9dHgfnqPqj8WAc4",
+      "tokens_created_by_creator": 9859,
+      "name": "PetroCurrency",
+      "symbol": "PETRO"
+    },
+    {
+      "mint": "DsoxucRgFhfo7kXtzTiPEX9cGxwLLYDwQBwPWMZApump",
+      "creator": "AvcWA3ngM55sSpjh1FZthmqA7V6BHo4f555a8w3Wv3ij",
+      "tokens_created_by_creator": 1351,
+      "name": "TICKER PTR",
+      "symbol": "PTR"
+    },
+    {
+      "mint": "433ApKaJNHA1cjL4VeGzzobAyuHMzvFvmUTQUHzfpump",
+      "creator": "AvcWA3ngM55sSpjh1FZthmqA7V6BHo4f555a8w3Wv3ij",
+      "tokens_created_by_creator": 1351,
+      "name": "TICKER PTR",
+      "symbol": "PTR"
+    },
+    {
+      "mint": "8eid6zuMXuofNFt6HcZ6AhvX7KVbTHiaQJBt4Etdpump",
+      "creator": "AvcWA3ngM55sSpjh1FZthmqA7V6BHo4f555a8w3Wv3ij",
+      "tokens_created_by_creator": 1351,
+      "name": "TICKER PTR",
+      "symbol": "PTR"
+    },
+    {
+      "mint": "HkGREFnt3zfBfonnzkH8D7Wfnx9BPjZNfDFjxEkVpump",
+      "creator": "AvcWA3ngM55sSpjh1FZthmqA7V6BHo4f555a8w3Wv3ij",
+      "tokens_created_by_creator": 1351,
+      "name": "TICKER PTR",
+      "symbol": "PTR"
+    },
+    {
+      "mint": "9AvNYVKt97p8rKikU4mWuswCKNoVYDAS6QGQ9n3yXN6P",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "Adam Back",
+      "symbol": "SATOSHI"
+    },
+    {
+      "mint": "BwrbfMDesrNHcXQ1rwX5sYjkFtv13iWxqTsDRs3Wpump",
+      "creator": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
+      "tokens_created_by_creator": 2265,
+      "name": "official mayhem",
+      "symbol": "mayhem"
+    },
+    {
+      "mint": "GPPbhk7D4SE98ng5X5XTwLQdL62PV25aE6cAxJUrpump",
+      "creator": "GH9yk8vgFvHnAD8JZqXxr3hBN1Lr1mJ9NPzrP5mVqiJe",
+      "tokens_created_by_creator": 1607,
+      "name": "HOLY FK THIS COIN IS GENNY HOLY",
+      "symbol": "HOLYGENNY"
+    },
+    {
+      "mint": "9W9Kg5uQTCaezubcbd3aE7rqjsv4pX1xXrSjXfaspump",
+      "creator": "AvcWA3ngM55sSpjh1FZthmqA7V6BHo4f555a8w3Wv3ij",
+      "tokens_created_by_creator": 1351,
+      "name": "TICKER PTR",
+      "symbol": "PTR"
+    },
+    {
+      "mint": "5KNH3Updq5KVYcugCheJxPXjhGCyvG443PFMbnmZpump",
+      "creator": "AvcWA3ngM55sSpjh1FZthmqA7V6BHo4f555a8w3Wv3ij",
+      "tokens_created_by_creator": 1351,
+      "name": "TICKER PTR",
+      "symbol": "PTR"
+    },
+    {
+      "mint": "DTaRVV9Myhd58TcRTXic2qcP6KoTcMftGbKDAqBFpump",
+      "creator": "AvcWA3ngM55sSpjh1FZthmqA7V6BHo4f555a8w3Wv3ij",
+      "tokens_created_by_creator": 1351,
+      "name": "TICKER PTR",
+      "symbol": "PTR"
+    },
+    {
+      "mint": "yztUrTaATHLKXUjZEYe15fsKb7BtfyTE7tDghvGpump",
+      "creator": "AvcWA3ngM55sSpjh1FZthmqA7V6BHo4f555a8w3Wv3ij",
+      "tokens_created_by_creator": 1351,
+      "name": "TICKER PTR",
+      "symbol": "PTR"
+    },
+    {
+      "mint": "BXba3XtdAcNzS58tP2XpqwG3AhaNbXfUKo9tcq8FjTXN",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "Petro",
+      "symbol": "PTR"
+    },
+    {
+      "mint": "3vM4h1wdkGMqeJvxNGi8oPcoabj9MPvHXxXiHgAWFFh8",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "Space X",
+      "symbol": "SPXCE"
+    },
+    {
+      "mint": "6VAkUR5bMHKU5iERoUC3jQRYTn7aojPDefUhkVWhJdcW",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "petrocoin",
+      "symbol": "\u20bf"
+    },
+    {
+      "mint": "DtDzWYWggQLHdTA1P4tMwcYtso1jz6yCfbWXpNpBpump",
+      "creator": "AvcWA3ngM55sSpjh1FZthmqA7V6BHo4f555a8w3Wv3ij",
+      "tokens_created_by_creator": 1351,
+      "name": "TICKER PTR",
+      "symbol": "PTR"
+    },
+    {
+      "mint": "H1m1xr53TSh9EpPdBU32Y18hJLw7WuUryZtjRbQPpump",
+      "creator": "AvcWA3ngM55sSpjh1FZthmqA7V6BHo4f555a8w3Wv3ij",
+      "tokens_created_by_creator": 1351,
+      "name": "TICKER PTR",
+      "symbol": "PTR"
+    },
+    {
+      "mint": "JATNnpeKjTZj1XbVe92q7DtgZBxaaey3tjkMcW47pump",
+      "creator": "AvcWA3ngM55sSpjh1FZthmqA7V6BHo4f555a8w3Wv3ij",
+      "tokens_created_by_creator": 1351,
+      "name": "TICKER PTR",
+      "symbol": "PTR"
+    },
+    {
+      "mint": "8wbzizwH388kGJ22RBkDk7y34EgFdn1iXSC6B829pump",
+      "creator": "AvcWA3ngM55sSpjh1FZthmqA7V6BHo4f555a8w3Wv3ij",
+      "tokens_created_by_creator": 1351,
+      "name": "TICKER PTR",
+      "symbol": "PTR"
+    },
+    {
+      "mint": "DLcKidrrm5CaoiHWbApzKVP6LpZjrFDMdBGAYxBpump",
+      "creator": "AK3xvfDFtVGqhnyc6f9FMbk2CmcdJXPdPcaHteX7gs3F",
+      "tokens_created_by_creator": 171,
+      "name": "asda",
+      "symbol": "SS"
+    },
+    {
+      "mint": "C2hZh46uD9XrqLXBSqdrbn9x5DbNxn8fGMAMvepPpump",
+      "creator": "GpTXmkdvrTajqkzX1fBmC4BUjSboF9dHgfnqPqj8WAc4",
+      "tokens_created_by_creator": 9859,
+      "name": "Flip The Rial",
+      "symbol": "RIAL"
+    },
+    {
+      "mint": "GRoZidxZ4THyHPEKXhoSBxTwZByqHwg6Y6uRrdxgiT2e",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "petrocoin",
+      "symbol": "\u20bf"
+    },
+    {
+      "mint": "FhZny8TjvArLeGRJXaAZJFQf3e6NAwFkn6NBWEgBK38g",
+      "creator": "Ffgdi3WvDj4KDJrSWo1JbvCxbTtPu9jJPgMGa7tFwukr",
+      "tokens_created_by_creator": 109,
+      "name": "Untraceable Bitcoin",
+      "symbol": "UNTRACEABLE"
+    },
+    {
+      "mint": "HZu4Bh1KVd7TdurQkXB5t34N5g1s9tnHfLzwmdZbpump",
+      "creator": "AK3xvfDFtVGqhnyc6f9FMbk2CmcdJXPdPcaHteX7gs3F",
+      "tokens_created_by_creator": 171,
+      "name": "moscoion",
+      "symbol": "MOSCOION"
+    },
+    {
+      "mint": "2AqsrbdGUToNeWci4aUUs5TLc3ZC2vtQ2c2S6BgFpump",
+      "creator": "F5Ue6NKAZwRqhHjRN3u6feLdEuuXqV2q6bhMuaB9w1Jk",
+      "tokens_created_by_creator": 1555,
+      "name": "iranian rial",
+      "symbol": "Rial"
+    },
+    {
+      "mint": "VEoW58v8g1hchMoyRgUvkB5QzeSZwmZ7pzscr4ykXwa",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "petrocoin",
+      "symbol": "\u20bf"
+    },
+    {
+      "mint": "GR2vWjDmKR5GgvS6N9zBCFewb7vGPXQUcCyWvGLPpump",
+      "creator": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
+      "tokens_created_by_creator": 2265,
+      "name": "niggabot",
+      "symbol": "niggabot"
+    },
+    {
+      "mint": "HmoQtHd4bUPsnthFrro6foJ4uEzmwG668YfzzX6YN1mF",
+      "creator": "9wRuFPJZFviuHv9q4hsaxUUADDphX6oSjcMA3RuxTFRG",
+      "tokens_created_by_creator": 773,
+      "name": "Petro",
+      "symbol": "PTR"
+    },
+    {
+      "mint": "9ChJ8wBxNptN2vorF3g2QpaXRegL3GGdCZNPMupApump",
+      "creator": "7Fr2JMaEmKVknR3XXvRzXAgximNb1sXpj6GCZAH6WQvM",
+      "tokens_created_by_creator": 111,
+      "name": "Tollcoin",
+      "symbol": "TOLL"
+    },
+    {
+      "mint": "D6Pyba4tgpEvKKoNYZHTsbt8p7VniLGZM9Xc8SAXuNYc",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "petrocoin",
+      "symbol": "\u20bf"
+    },
+    {
+      "mint": "86zHgfdv4gJ93DzujcuxVYr9Be1GUVr5eUC96uSBpump",
+      "creator": "AK3xvfDFtVGqhnyc6f9FMbk2CmcdJXPdPcaHteX7gs3F",
+      "tokens_created_by_creator": 171,
+      "name": "petrocoin",
+      "symbol": "XPD"
+    },
+    {
+      "mint": "Af8XtSUCWkxWyjnNJJJhuirkRyr3gvrU543BuyNppump",
+      "creator": "GpTXmkdvrTajqkzX1fBmC4BUjSboF9dHgfnqPqj8WAc4",
+      "tokens_created_by_creator": 9859,
+      "name": "PetroDollar",
+      "symbol": "PETRO"
+    },
+    {
+      "mint": "5GtNwHxws8TeRyJ47VV5L6SXR7CCDwFHYVtFGmBpump",
+      "creator": "8T9ychy4shZUYRu6LFjgNYDWPEQ14KEwyNXsr76fcNZy",
+      "tokens_created_by_creator": 149,
+      "name": "petrolcoin",
+      "symbol": "PETROL"
+    },
+    {
+      "mint": "8pi7zC7tgJcggCNLFh5RU5JTr1c8xxfZLt7fK9QCJJ7n",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "petrocoin",
+      "symbol": "\u20bf"
+    },
+    {
+      "mint": "33wPbYMei7rMVb7fNp1g3Xj1ApzMQEstaoLGepgppump",
+      "creator": "2LHxrzYrcsDfcmcwhqxmZnSEqxKkRupUWfXUp6GWECcz",
+      "tokens_created_by_creator": 574,
+      "name": "Retard Dawg",
+      "symbol": "DAWG"
+    },
+    {
+      "mint": "5LXu7BHHwwzbVrffrHsR3atsUxGzBuyQ1hepnopFpump",
+      "creator": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
+      "tokens_created_by_creator": 2265,
+      "name": "thansk 4 playingm ayhem bot",
+      "symbol": "mayhem"
+    },
+    {
+      "mint": "5N3omDMhQwH8D2nfH1Bq2SuTyomRRdi3MUdAxvFLFSgX",
+      "creator": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+      "tokens_created_by_creator": 20272,
+      "name": "Bitcoin",
+      "symbol": "BTC"
+    },
+    {
+      "mint": "6ZrGfMTU6V34wYaqiVv5kSvGNJEHJDB8HoMR6Rw4pump",
+      "creator": "AvcWA3ngM55sSpjh1FZthmqA7V6BHo4f555a8w3Wv3ij",
+      "tokens_created_by_creator": 1351,
+      "name": "Petro \u20bd",
+      "symbol": "\u20bd"
+    },
+    {
+      "mint": "6XxXGaUaE7sY3Deyohbv1Wsc3gEQBxFw18XUSLLwpump",
+      "creator": "GpTXmkdvrTajqkzX1fBmC4BUjSboF9dHgfnqPqj8WAc4",
+      "tokens_created_by_creator": 9859,
+      "name": "PetroDollar",
+      "symbol": "PETRO"
+    }
+  ]
+}

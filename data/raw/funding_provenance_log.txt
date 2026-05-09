@@ -1,0 +1,2442 @@
+2026-04-29 01:20:27,567 INFO ============================================================
+2026-04-29 01:20:27,568 INFO Creator Funding Provenance Collection
+2026-04-29 01:20:27,568 INFO ============================================================
+2026-04-29 01:20:27,568 INFO Loading first-launch timestamps ...
+2026-04-29 01:20:34,111 INFO Building cluster assignments ...
+2026-04-29 01:20:55,761 INFO   High-Velocity Bots: 200 wallets sampled
+2026-04-29 01:20:55,781 INFO   Passive Launchers: 200 wallets sampled
+2026-04-29 01:20:55,789 INFO   AI-Content Creators: 200 wallets sampled
+2026-04-29 01:20:55,804 INFO   Organic Creators: 200 wallets sampled
+2026-04-29 01:20:55,841 INFO   800 wallets with first-launch timestamps
+2026-04-29 01:20:55,842 INFO   0 already done, 800 remaining
+2026-04-29 01:20:55,843 INFO [1/800] 8HyW6YZns3AK  (High-Velocity Bots)
+2026-04-29 01:20:57,455 INFO   100 sigs total, 0 before launch
+2026-04-29 01:20:57,458 INFO   → 0 funding events found
+2026-04-29 01:20:57,462 INFO [2/800] AYygX3zyCi4c  (High-Velocity Bots)
+2026-04-29 01:20:58,740 INFO   100 sigs total, 0 before launch
+2026-04-29 01:20:58,741 INFO   → 0 funding events found
+2026-04-29 01:20:58,741 INFO [3/800] 9f52fA1y7dLA  (High-Velocity Bots)
+2026-04-29 01:20:59,559 INFO   100 sigs total, 0 before launch
+2026-04-29 01:20:59,560 INFO   → 0 funding events found
+2026-04-29 01:20:59,560 INFO [4/800] 3XbSLB3MDama  (High-Velocity Bots)
+2026-04-29 01:21:00,574 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:00,575 INFO   → 0 funding events found
+2026-04-29 01:21:00,576 INFO [5/800] 3XoBdbdKk5pb  (High-Velocity Bots)
+2026-04-29 01:21:01,328 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:01,329 INFO   → 0 funding events found
+2026-04-29 01:21:01,329 INFO [6/800] 7zig5v92QA6w  (High-Velocity Bots)
+2026-04-29 01:21:02,281 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:02,282 INFO   → 0 funding events found
+2026-04-29 01:21:02,282 INFO [7/800] AZVJmtRxAwNx  (High-Velocity Bots)
+2026-04-29 01:21:03,140 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:03,141 INFO   → 0 funding events found
+2026-04-29 01:21:03,141 INFO [8/800] D52kL3eQLk3H  (High-Velocity Bots)
+2026-04-29 01:21:04,235 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:04,235 INFO   → 0 funding events found
+2026-04-29 01:21:04,236 INFO [9/800] 61gmma2WfP1N  (High-Velocity Bots)
+2026-04-29 01:21:05,169 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:05,170 INFO   → 0 funding events found
+2026-04-29 01:21:05,170 INFO [10/800] CAU7ZqbxAQ3A  (High-Velocity Bots)
+2026-04-29 01:21:06,343 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:06,343 INFO   → 0 funding events found
+2026-04-29 01:21:06,343 INFO [11/800] BZBDKgwmmexd  (High-Velocity Bots)
+2026-04-29 01:21:07,269 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:07,270 INFO   → 0 funding events found
+2026-04-29 01:21:07,270 INFO [12/800] HcYzQMZ9kRye  (High-Velocity Bots)
+2026-04-29 01:21:08,315 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:08,316 INFO   → 0 funding events found
+2026-04-29 01:21:08,316 INFO [13/800] BP2aAZLYTVmC  (High-Velocity Bots)
+2026-04-29 01:21:09,366 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:09,367 INFO   → 0 funding events found
+2026-04-29 01:21:09,367 INFO [14/800] FL3vndrkDTcq  (High-Velocity Bots)
+2026-04-29 01:21:10,281 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:10,282 INFO   → 0 funding events found
+2026-04-29 01:21:10,282 INFO [15/800] EzfQSNdZsT1V  (High-Velocity Bots)
+2026-04-29 01:21:11,099 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:11,099 INFO   → 0 funding events found
+2026-04-29 01:21:11,100 INFO [16/800] 8dHfyr7PwWgi  (High-Velocity Bots)
+2026-04-29 01:21:11,984 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:11,985 INFO   → 0 funding events found
+2026-04-29 01:21:11,985 INFO [17/800] FEuSY8eH2NYe  (High-Velocity Bots)
+2026-04-29 01:21:13,034 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:13,035 INFO   → 0 funding events found
+2026-04-29 01:21:13,035 INFO [18/800] DjTGtkdGfpgh  (High-Velocity Bots)
+2026-04-29 01:21:13,805 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:13,805 INFO   → 0 funding events found
+2026-04-29 01:21:13,805 INFO [19/800] FMwYo1KjnBxc  (High-Velocity Bots)
+2026-04-29 01:21:14,612 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:14,613 INFO   → 0 funding events found
+2026-04-29 01:21:14,613 INFO [20/800] 5pghSkxNVbDe  (High-Velocity Bots)
+2026-04-29 01:21:15,542 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:15,543 INFO   → 0 funding events found
+2026-04-29 01:21:15,543 INFO [21/800] GNJTMxewdmsq  (High-Velocity Bots)
+2026-04-29 01:21:16,291 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:16,292 INFO   → 0 funding events found
+2026-04-29 01:21:16,292 INFO [22/800] FtztEBqRb2EV  (High-Velocity Bots)
+2026-04-29 01:21:17,229 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:17,229 INFO   → 0 funding events found
+2026-04-29 01:21:17,233 INFO [23/800] 3G4TGLZN1zss  (High-Velocity Bots)
+2026-04-29 01:21:18,003 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:18,003 INFO   → 0 funding events found
+2026-04-29 01:21:18,003 INFO [24/800] EKCcgaX7PpBm  (High-Velocity Bots)
+2026-04-29 01:21:18,936 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:18,936 INFO   → 0 funding events found
+2026-04-29 01:21:18,937 INFO [25/800] 2aXKKondoSBL  (High-Velocity Bots)
+2026-04-29 01:21:19,731 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:19,732 INFO   → 0 funding events found
+2026-04-29 01:21:19,733 INFO [26/800] 4nM69eWZcceU  (High-Velocity Bots)
+2026-04-29 01:21:20,475 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:20,476 INFO   → 0 funding events found
+2026-04-29 01:21:20,476 INFO [27/800] 4rENgLFu3Ayd  (High-Velocity Bots)
+2026-04-29 01:21:21,427 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:21,427 INFO   → 0 funding events found
+2026-04-29 01:21:21,428 INFO [28/800] NRFWttU8JNGZ  (High-Velocity Bots)
+2026-04-29 01:21:22,193 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:22,193 INFO   → 0 funding events found
+2026-04-29 01:21:22,193 INFO [29/800] BMkAHee1QgMR  (High-Velocity Bots)
+2026-04-29 01:21:23,211 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:23,212 INFO   → 0 funding events found
+2026-04-29 01:21:23,212 INFO [30/800] 3YjiuXWvvEN5  (High-Velocity Bots)
+2026-04-29 01:21:24,311 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:24,311 INFO   → 0 funding events found
+2026-04-29 01:21:24,312 INFO [31/800] 7wn4g2GY24B4  (High-Velocity Bots)
+2026-04-29 01:21:25,241 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:25,242 INFO   → 0 funding events found
+2026-04-29 01:21:25,242 INFO [32/800] 8zK7U2y8tSot  (High-Velocity Bots)
+2026-04-29 01:21:26,291 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:26,291 INFO   → 0 funding events found
+2026-04-29 01:21:26,291 INFO [33/800] 5F22JEDkcotL  (High-Velocity Bots)
+2026-04-29 01:21:27,425 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:27,426 INFO   → 0 funding events found
+2026-04-29 01:21:27,427 INFO [34/800] FC2PuJMVkGZ9  (High-Velocity Bots)
+2026-04-29 01:21:28,435 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:28,435 INFO   → 0 funding events found
+2026-04-29 01:21:28,435 INFO [35/800] 9oCjfhmKkhaE  (High-Velocity Bots)
+2026-04-29 01:21:29,437 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:29,438 INFO   → 0 funding events found
+2026-04-29 01:21:29,438 INFO [36/800] 9H78Jiaun85u  (High-Velocity Bots)
+2026-04-29 01:21:30,356 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:30,356 INFO   → 0 funding events found
+2026-04-29 01:21:30,356 INFO [37/800] DDWS3hD9FCcR  (High-Velocity Bots)
+2026-04-29 01:21:31,135 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:31,135 INFO   → 0 funding events found
+2026-04-29 01:21:31,136 INFO [38/800] HH5Hhre9o4Z8  (High-Velocity Bots)
+2026-04-29 01:21:32,057 INFO   57 sigs total, 11 before launch
+2026-04-29 01:21:43,179 INFO   → 10 funding events found
+2026-04-29 01:21:43,183 INFO [39/800] Gvb6H8DzemJ8  (High-Velocity Bots)
+2026-04-29 01:21:44,343 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:44,343 INFO   → 0 funding events found
+2026-04-29 01:21:44,344 INFO [40/800] 6tTJm4r4dUca  (High-Velocity Bots)
+2026-04-29 01:21:45,224 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:45,224 INFO   → 0 funding events found
+2026-04-29 01:21:45,225 INFO [41/800] 7Z3Lq3MTNXi6  (High-Velocity Bots)
+2026-04-29 01:21:46,257 INFO   100 sigs total, 0 before launch
+2026-04-29 01:21:46,257 INFO   → 0 funding events found
+2026-04-29 01:21:46,258 INFO [42/800] 4rVNFh3nJdd2  (High-Velocity Bots)
+2026-04-29 01:21:47,324 INFO   95 sigs total, 23 before launch
+2026-04-29 01:22:09,276 INFO   → 5 funding events found
+2026-04-29 01:22:09,277 INFO [43/800] AWp4abgoTJ9S  (High-Velocity Bots)
+2026-04-29 01:22:10,193 INFO   100 sigs total, 0 before launch
+2026-04-29 01:22:10,193 INFO   → 0 funding events found
+2026-04-29 01:22:10,194 INFO [44/800] GXME1xHpik83  (High-Velocity Bots)
+2026-04-29 01:22:10,944 INFO   100 sigs total, 0 before launch
+2026-04-29 01:22:10,945 INFO   → 0 funding events found
+2026-04-29 01:22:10,945 INFO [45/800] x69uXLsRcWty  (High-Velocity Bots)
+2026-04-29 01:22:11,928 INFO   100 sigs total, 0 before launch
+2026-04-29 01:22:11,928 INFO   → 0 funding events found
+2026-04-29 01:22:11,929 INFO [46/800] 37qGxYfcbZBB  (High-Velocity Bots)
+2026-04-29 01:22:12,973 INFO   100 sigs total, 0 before launch
+2026-04-29 01:22:12,973 INFO   → 0 funding events found
+2026-04-29 01:22:12,974 INFO [47/800] Do3XGBtvSvM9  (High-Velocity Bots)
+2026-04-29 01:22:14,024 INFO   100 sigs total, 0 before launch
+2026-04-29 01:22:14,024 INFO   → 0 funding events found
+2026-04-29 01:22:14,024 INFO [48/800] FUDXX3Ce3btF  (High-Velocity Bots)
+2026-04-29 01:22:15,101 INFO   100 sigs total, 0 before launch
+2026-04-29 01:22:15,101 INFO   → 0 funding events found
+2026-04-29 01:22:15,101 INFO [49/800] 9pVYhweA4j2h  (High-Velocity Bots)
+2026-04-29 01:22:16,096 INFO   100 sigs total, 0 before launch
+2026-04-29 01:22:16,096 INFO   → 0 funding events found
+2026-04-29 01:22:16,097 INFO [50/800] 2z2fuTfmfWPr  (High-Velocity Bots)
+2026-04-29 01:22:16,855 INFO   100 sigs total, 0 before launch
+2026-04-29 01:22:16,855 INFO   → 0 funding events found
+2026-04-29 01:22:16,855 INFO   [checkpoint] 50/800 wallets processed
+2026-04-29 01:22:16,855 INFO [51/800] 68gYBux4Pc1E  (High-Velocity Bots)
+2026-04-29 01:22:17,708 INFO   100 sigs total, 0 before launch
+2026-04-29 01:22:17,708 INFO   → 0 funding events found
+2026-04-29 01:22:17,709 INFO [52/800] 9PXd1QDB9zVj  (High-Velocity Bots)
+2026-04-29 01:22:18,848 INFO   100 sigs total, 0 before launch
+2026-04-29 01:22:18,848 INFO   → 0 funding events found
+2026-04-29 01:22:18,848 INFO [53/800] 7Eh8i4Ygjifg  (High-Velocity Bots)
+2026-04-29 01:22:19,632 INFO   100 sigs total, 0 before launch
+2026-04-29 01:22:19,632 INFO   → 0 funding events found
+2026-04-29 01:22:19,633 INFO [54/800] DqTwopxXBoz7  (High-Velocity Bots)
+2026-04-29 01:22:20,423 INFO   100 sigs total, 0 before launch
+2026-04-29 01:22:20,423 INFO   → 0 funding events found
+2026-04-29 01:22:20,424 INFO [55/800] 6oXmzx2iP4u4  (High-Velocity Bots)
+2026-04-29 01:22:21,343 INFO   100 sigs total, 0 before launch
+2026-04-29 01:22:21,344 INFO   → 0 funding events found
+2026-04-29 01:22:21,344 INFO [56/800] DFoiJ2qiY5Tg  (High-Velocity Bots)
+2026-04-29 01:22:22,384 INFO   100 sigs total, 0 before launch
+2026-04-29 01:22:22,385 INFO   → 0 funding events found
+2026-04-29 01:22:22,386 INFO [57/800] FaTfUPjTAZMj  (High-Velocity Bots)
+2026-04-29 01:22:23,439 INFO   100 sigs total, 0 before launch
+2026-04-29 01:22:23,439 INFO   → 0 funding events found
+2026-04-29 01:22:23,440 INFO [58/800] 4MTvWDMLq7uD  (High-Velocity Bots)
+2026-04-29 01:22:24,482 INFO   100 sigs total, 0 before launch
+2026-04-29 01:22:24,483 INFO   → 0 funding events found
+2026-04-29 01:22:24,484 INFO [59/800] CH4cSZP8wezs  (High-Velocity Bots)
+2026-04-29 01:22:25,542 INFO   100 sigs total, 0 before launch
+2026-04-29 01:22:25,543 INFO   → 0 funding events found
+2026-04-29 01:22:25,546 INFO [60/800] 9wFMLvkDgWWE  (High-Velocity Bots)
+2026-04-29 01:22:26,569 INFO   79 sigs total, 6 before launch
+2026-04-29 01:22:32,283 INFO   → 2 funding events found
+2026-04-29 01:22:32,283 INFO [61/800] EZgNmNkpMvYm  (High-Velocity Bots)
+2026-04-29 01:22:33,035 INFO   22 sigs total, 0 before launch
+2026-04-29 01:22:33,035 INFO   → 0 funding events found
+2026-04-29 01:22:33,036 INFO [62/800] EL6cY4meoBdT  (High-Velocity Bots)
+2026-04-29 01:22:33,856 INFO   100 sigs total, 0 before launch
+2026-04-29 01:22:33,856 INFO   → 0 funding events found
+2026-04-29 01:22:33,857 INFO [63/800] 9tVyzawWoPJR  (High-Velocity Bots)
+2026-04-29 01:22:34,770 INFO   100 sigs total, 0 before launch
+2026-04-29 01:22:34,771 INFO   → 0 funding events found
+2026-04-29 01:22:34,771 INFO [64/800] G2ckQxtbvJbc  (High-Velocity Bots)
+2026-04-29 01:22:35,657 INFO   100 sigs total, 2 before launch
+2026-04-29 01:22:37,257 INFO   → 0 funding events found
+2026-04-29 01:22:37,258 INFO [65/800] 6zq5hs7j57kv  (High-Velocity Bots)
+2026-04-29 01:22:38,057 INFO   88 sigs total, 22 before launch
+2026-04-29 01:22:59,098 INFO   → 3 funding events found
+2026-04-29 01:22:59,101 INFO [66/800] 3oM9tpnm8NWo  (High-Velocity Bots)
+2026-04-29 01:22:59,885 INFO   100 sigs total, 8 before launch
+2026-04-29 01:23:07,895 INFO   → 2 funding events found
+2026-04-29 01:23:07,896 INFO [67/800] 2irmQQWKeKsw  (High-Velocity Bots)
+2026-04-29 01:23:08,951 INFO   98 sigs total, 18 before launch
+2026-04-29 01:23:26,621 INFO   → 6 funding events found
+2026-04-29 01:23:26,622 INFO [68/800] 8GuMPxQ8hEHN  (High-Velocity Bots)
+2026-04-29 01:23:27,661 INFO   100 sigs total, 0 before launch
+2026-04-29 01:23:27,661 INFO   → 0 funding events found
+2026-04-29 01:23:27,662 INFO [69/800] 4Mf9i6tW4qjS  (High-Velocity Bots)
+2026-04-29 01:23:28,738 INFO   100 sigs total, 0 before launch
+2026-04-29 01:23:28,738 INFO   → 0 funding events found
+2026-04-29 01:23:28,739 INFO [70/800] v2xiRUCAywQ2  (High-Velocity Bots)
+2026-04-29 01:23:29,759 INFO   100 sigs total, 0 before launch
+2026-04-29 01:23:29,759 INFO   → 0 funding events found
+2026-04-29 01:23:29,759 INFO [71/800] CYKAc8r1KAme  (High-Velocity Bots)
+2026-04-29 01:23:30,808 INFO   100 sigs total, 0 before launch
+2026-04-29 01:23:30,808 INFO   → 0 funding events found
+2026-04-29 01:23:30,809 INFO [72/800] 7LhNoUP2UUmm  (High-Velocity Bots)
+2026-04-29 01:23:31,907 INFO   100 sigs total, 0 before launch
+2026-04-29 01:23:31,907 INFO   → 0 funding events found
+2026-04-29 01:23:31,908 INFO [73/800] uGFVVZVenYJa  (High-Velocity Bots)
+2026-04-29 01:23:32,807 INFO   100 sigs total, 0 before launch
+2026-04-29 01:23:32,807 INFO   → 0 funding events found
+2026-04-29 01:23:32,808 INFO [74/800] A3CVZmCw9LZK  (High-Velocity Bots)
+2026-04-29 01:23:33,819 INFO   100 sigs total, 0 before launch
+2026-04-29 01:23:33,820 INFO   → 0 funding events found
+2026-04-29 01:23:33,820 INFO [75/800] ATLvB2HCQKdw  (High-Velocity Bots)
+2026-04-29 01:23:34,581 INFO   100 sigs total, 0 before launch
+2026-04-29 01:23:34,584 INFO   → 0 funding events found
+2026-04-29 01:23:34,586 INFO [76/800] DYdJDAa8zx8a  (High-Velocity Bots)
+2026-04-29 01:23:35,529 INFO   100 sigs total, 0 before launch
+2026-04-29 01:23:35,530 INFO   → 0 funding events found
+2026-04-29 01:23:35,530 INFO [77/800] 921gZEzLmhdx  (High-Velocity Bots)
+2026-04-29 01:23:36,336 INFO   100 sigs total, 0 before launch
+2026-04-29 01:23:36,336 INFO   → 0 funding events found
+2026-04-29 01:23:36,337 INFO [78/800] H3CSBrzN9BKc  (High-Velocity Bots)
+2026-04-29 01:23:37,122 INFO   100 sigs total, 0 before launch
+2026-04-29 01:23:37,122 INFO   → 0 funding events found
+2026-04-29 01:23:37,123 INFO [79/800] 5RaKYvNvNSTK  (High-Velocity Bots)
+2026-04-29 01:23:38,148 INFO   100 sigs total, 0 before launch
+2026-04-29 01:23:38,149 INFO   → 0 funding events found
+2026-04-29 01:23:38,149 INFO [80/800] CmSz4qm9W1GW  (High-Velocity Bots)
+2026-04-29 01:23:39,324 INFO   100 sigs total, 0 before launch
+2026-04-29 01:23:39,324 INFO   → 0 funding events found
+2026-04-29 01:23:39,325 INFO [81/800] 8EAVTseFimyt  (High-Velocity Bots)
+2026-04-29 01:23:40,126 INFO   100 sigs total, 0 before launch
+2026-04-29 01:23:40,126 INFO   → 0 funding events found
+2026-04-29 01:23:40,127 INFO [82/800] 7dGg1XAHdq3f  (High-Velocity Bots)
+2026-04-29 01:23:41,055 INFO   100 sigs total, 0 before launch
+2026-04-29 01:23:41,055 INFO   → 0 funding events found
+2026-04-29 01:23:41,056 INFO [83/800] 9T5mLTHaTfBF  (High-Velocity Bots)
+2026-04-29 01:23:41,816 INFO   100 sigs total, 0 before launch
+2026-04-29 01:23:41,817 INFO   → 0 funding events found
+2026-04-29 01:23:41,817 INFO [84/800] Ec5HTvqMBJhR  (High-Velocity Bots)
+2026-04-29 01:23:42,600 INFO   100 sigs total, 0 before launch
+2026-04-29 01:23:42,600 INFO   → 0 funding events found
+2026-04-29 01:23:42,600 INFO [85/800] B9tJT3FWGkiM  (High-Velocity Bots)
+2026-04-29 01:23:43,600 INFO   100 sigs total, 0 before launch
+2026-04-29 01:23:43,601 INFO   → 0 funding events found
+2026-04-29 01:23:43,601 INFO [86/800] 7kcCxxsZ53co  (High-Velocity Bots)
+2026-04-29 01:23:44,652 INFO   100 sigs total, 0 before launch
+2026-04-29 01:23:44,652 INFO   → 0 funding events found
+2026-04-29 01:23:44,653 INFO [87/800] 5fMXgGYd6eai  (High-Velocity Bots)
+2026-04-29 01:23:45,750 INFO   100 sigs total, 0 before launch
+2026-04-29 01:23:45,750 INFO   → 0 funding events found
+2026-04-29 01:23:45,750 INFO [88/800] 9Vgabrx17WDz  (High-Velocity Bots)
+2026-04-29 01:23:46,749 INFO   100 sigs total, 0 before launch
+2026-04-29 01:23:46,750 INFO   → 0 funding events found
+2026-04-29 01:23:46,750 INFO [89/800] 3Uh2im6CjE6V  (High-Velocity Bots)
+2026-04-29 01:23:48,283 INFO   100 sigs total, 0 before launch
+2026-04-29 01:23:48,284 INFO   → 0 funding events found
+2026-04-29 01:23:48,284 INFO [90/800] BTh3fVWoG2Ti  (High-Velocity Bots)
+2026-04-29 01:23:49,314 INFO   100 sigs total, 0 before launch
+2026-04-29 01:23:49,315 INFO   → 0 funding events found
+2026-04-29 01:23:49,315 INFO [91/800] 3aTruvdBWHkD  (High-Velocity Bots)
+2026-04-29 01:23:50,350 INFO   80 sigs total, 11 before launch
+2026-04-29 01:24:00,517 INFO   → 1 funding events found
+2026-04-29 01:24:00,518 INFO [92/800] 5RnapzU7wEfj  (High-Velocity Bots)
+2026-04-29 01:24:01,361 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:01,362 INFO   → 0 funding events found
+2026-04-29 01:24:01,363 INFO [93/800] BcHEEQT36G3b  (High-Velocity Bots)
+2026-04-29 01:24:02,285 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:02,285 INFO   → 0 funding events found
+2026-04-29 01:24:02,286 INFO [94/800] B6NbvYxQzXDD  (High-Velocity Bots)
+2026-04-29 01:24:03,039 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:03,040 INFO   → 0 funding events found
+2026-04-29 01:24:03,040 INFO [95/800] 9RfCUZShyfqo  (High-Velocity Bots)
+2026-04-29 01:24:03,996 INFO   84 sigs total, 21 before launch
+2026-04-29 01:24:23,361 INFO   → 5 funding events found
+2026-04-29 01:24:23,365 INFO [96/800] 6oPPMGbLJb7M  (High-Velocity Bots)
+2026-04-29 01:24:24,410 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:24,411 INFO   → 0 funding events found
+2026-04-29 01:24:24,411 INFO [97/800] 3epWAnkKXqV2  (High-Velocity Bots)
+2026-04-29 01:24:25,463 INFO   87 sigs total, 2 before launch
+2026-04-29 01:24:27,494 INFO   → 1 funding events found
+2026-04-29 01:24:27,495 INFO [98/800] 3UZCRNMkSfYN  (High-Velocity Bots)
+2026-04-29 01:24:28,538 INFO   67 sigs total, 3 before launch
+2026-04-29 01:24:31,254 INFO   → 1 funding events found
+2026-04-29 01:24:31,255 INFO [99/800] Fri1tTA1z2BZ  (High-Velocity Bots)
+2026-04-29 01:24:32,210 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:32,211 INFO   → 0 funding events found
+2026-04-29 01:24:32,213 INFO [100/800] GQgxg8D1XJRW  (High-Velocity Bots)
+2026-04-29 01:24:33,962 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:33,963 INFO   → 0 funding events found
+2026-04-29 01:24:33,965 INFO   [checkpoint] 100/800 wallets processed
+2026-04-29 01:24:33,966 INFO [101/800] BiQwfAHMz8PT  (High-Velocity Bots)
+2026-04-29 01:24:34,891 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:34,892 INFO   → 0 funding events found
+2026-04-29 01:24:34,892 INFO [102/800] 7rFeJp1Qmq6J  (High-Velocity Bots)
+2026-04-29 01:24:35,753 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:35,753 INFO   → 0 funding events found
+2026-04-29 01:24:35,753 INFO [103/800] MMD9fSwBZfNJ  (High-Velocity Bots)
+2026-04-29 01:24:36,587 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:36,588 INFO   → 0 funding events found
+2026-04-29 01:24:36,588 INFO [104/800] Duj7YVEoCi9T  (High-Velocity Bots)
+2026-04-29 01:24:37,556 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:37,559 INFO   → 0 funding events found
+2026-04-29 01:24:37,563 INFO [105/800] ANC1RQPHR1fs  (High-Velocity Bots)
+2026-04-29 01:24:39,221 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:39,221 INFO   → 0 funding events found
+2026-04-29 01:24:39,222 INFO [106/800] 75y4XTVWjt1j  (High-Velocity Bots)
+2026-04-29 01:24:40,126 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:40,126 INFO   → 0 funding events found
+2026-04-29 01:24:40,127 INFO [107/800] EDD6xxpzdjkK  (High-Velocity Bots)
+2026-04-29 01:24:41,402 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:41,403 INFO   → 0 funding events found
+2026-04-29 01:24:41,404 INFO [108/800] 23wS1VQ3B9AS  (High-Velocity Bots)
+2026-04-29 01:24:42,218 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:42,218 INFO   → 0 funding events found
+2026-04-29 01:24:42,219 INFO [109/800] 9VC6u35Hebj3  (High-Velocity Bots)
+2026-04-29 01:24:43,237 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:43,238 INFO   → 0 funding events found
+2026-04-29 01:24:43,238 INFO [110/800] F1DbBevKYeYA  (High-Velocity Bots)
+2026-04-29 01:24:44,285 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:44,285 INFO   → 0 funding events found
+2026-04-29 01:24:44,286 INFO [111/800] 4kPHpo5vMEou  (High-Velocity Bots)
+2026-04-29 01:24:45,268 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:45,268 INFO   → 0 funding events found
+2026-04-29 01:24:45,269 INFO [112/800] GUdgarbnRmo7  (High-Velocity Bots)
+2026-04-29 01:24:46,403 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:46,403 INFO   → 0 funding events found
+2026-04-29 01:24:46,404 INFO [113/800] 8yVqWzLQaHXs  (High-Velocity Bots)
+2026-04-29 01:24:47,620 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:47,620 INFO   → 0 funding events found
+2026-04-29 01:24:47,620 INFO [114/800] G3p96KuoHuVK  (High-Velocity Bots)
+2026-04-29 01:24:48,565 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:48,566 INFO   → 0 funding events found
+2026-04-29 01:24:48,567 INFO [115/800] DDEEJdSdJYrR  (High-Velocity Bots)
+2026-04-29 01:24:49,506 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:49,507 INFO   → 0 funding events found
+2026-04-29 01:24:49,507 INFO [116/800] QYR7TD7BbfUG  (High-Velocity Bots)
+2026-04-29 01:24:50,547 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:50,547 INFO   → 0 funding events found
+2026-04-29 01:24:50,548 INFO [117/800] 99UtKhdi1Rfm  (High-Velocity Bots)
+2026-04-29 01:24:51,651 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:51,652 INFO   → 0 funding events found
+2026-04-29 01:24:51,652 INFO [118/800] DFSKzteJYqhF  (High-Velocity Bots)
+2026-04-29 01:24:52,618 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:52,618 INFO   → 0 funding events found
+2026-04-29 01:24:52,619 INFO [119/800] 9zu9eJiMiZMh  (High-Velocity Bots)
+2026-04-29 01:24:53,662 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:53,662 INFO   → 0 funding events found
+2026-04-29 01:24:53,663 INFO [120/800] BGGVHdCJMSaT  (High-Velocity Bots)
+2026-04-29 01:24:54,712 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:54,713 INFO   → 0 funding events found
+2026-04-29 01:24:54,713 INFO [121/800] AnbzwsnjYy8D  (High-Velocity Bots)
+2026-04-29 01:24:55,761 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:55,762 INFO   → 0 funding events found
+2026-04-29 01:24:55,762 INFO [122/800] Ddvruv36xKV1  (High-Velocity Bots)
+2026-04-29 01:24:56,801 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:56,802 INFO   → 0 funding events found
+2026-04-29 01:24:56,802 INFO [123/800] GUpyhmSfGEj9  (High-Velocity Bots)
+2026-04-29 01:24:57,850 INFO   100 sigs total, 0 before launch
+2026-04-29 01:24:57,851 INFO   → 0 funding events found
+2026-04-29 01:24:57,851 INFO [124/800] 4apwKM7CjN8N  (High-Velocity Bots)
+2026-04-29 01:24:59,050 INFO   77 sigs total, 10 before launch
+2026-04-29 01:25:08,758 INFO   → 4 funding events found
+2026-04-29 01:25:08,759 INFO [125/800] HZHgY4oYPZs1  (High-Velocity Bots)
+2026-04-29 01:25:09,838 INFO   100 sigs total, 0 before launch
+2026-04-29 01:25:09,838 INFO   → 0 funding events found
+2026-04-29 01:25:09,839 INFO [126/800] 8AEMr4gZmuEY  (High-Velocity Bots)
+2026-04-29 01:25:10,895 INFO   100 sigs total, 0 before launch
+2026-04-29 01:25:10,897 INFO   → 0 funding events found
+2026-04-29 01:25:10,904 INFO [127/800] DGwtrTFfbCxY  (High-Velocity Bots)
+2026-04-29 01:25:12,137 INFO   100 sigs total, 0 before launch
+2026-04-29 01:25:12,138 INFO   → 0 funding events found
+2026-04-29 01:25:12,138 INFO [128/800] 9bgYPDJoGxTX  (High-Velocity Bots)
+2026-04-29 01:25:13,063 INFO   100 sigs total, 0 before launch
+2026-04-29 01:25:13,063 INFO   → 0 funding events found
+2026-04-29 01:25:13,063 INFO [129/800] CvqsT62p7gfo  (High-Velocity Bots)
+2026-04-29 01:25:14,111 INFO   100 sigs total, 0 before launch
+2026-04-29 01:25:14,111 INFO   → 0 funding events found
+2026-04-29 01:25:14,112 INFO [130/800] 6jruMirf3eAV  (High-Velocity Bots)
+2026-04-29 01:25:15,048 INFO   100 sigs total, 0 before launch
+2026-04-29 01:25:15,048 INFO   → 0 funding events found
+2026-04-29 01:25:15,049 INFO [131/800] 5qoDPSHSkLCV  (High-Velocity Bots)
+2026-04-29 01:25:16,145 INFO   100 sigs total, 0 before launch
+2026-04-29 01:25:16,145 INFO   → 0 funding events found
+2026-04-29 01:25:16,145 INFO [132/800] HsoHKnHhA79H  (High-Velocity Bots)
+2026-04-29 01:25:17,264 INFO   100 sigs total, 0 before launch
+2026-04-29 01:25:17,264 INFO   → 0 funding events found
+2026-04-29 01:25:17,265 INFO [133/800] 9YfhPo1JHK5k  (High-Velocity Bots)
+2026-04-29 01:25:18,223 INFO   100 sigs total, 0 before launch
+2026-04-29 01:25:18,223 INFO   → 0 funding events found
+2026-04-29 01:25:18,224 INFO [134/800] DTSER3RqBrK4  (High-Velocity Bots)
+2026-04-29 01:25:19,466 INFO   100 sigs total, 0 before launch
+2026-04-29 01:25:19,467 INFO   → 0 funding events found
+2026-04-29 01:25:19,467 INFO [135/800] 2N33hjqSLway  (High-Velocity Bots)
+2026-04-29 01:25:20,429 INFO   100 sigs total, 0 before launch
+2026-04-29 01:25:20,429 INFO   → 0 funding events found
+2026-04-29 01:25:20,430 INFO [136/800] FUoDEkSeDfnW  (High-Velocity Bots)
+2026-04-29 01:25:21,380 INFO   44 sigs total, 1 before launch
+2026-04-29 01:25:22,291 INFO   → 1 funding events found
+2026-04-29 01:25:22,292 INFO [137/800] 7XbmJijzxvtH  (High-Velocity Bots)
+2026-04-29 01:25:23,763 INFO   100 sigs total, 0 before launch
+2026-04-29 01:25:23,763 INFO   → 0 funding events found
+2026-04-29 01:25:23,764 INFO [138/800] EpP9GqcjpFvo  (High-Velocity Bots)
+2026-04-29 01:25:24,827 INFO   100 sigs total, 0 before launch
+2026-04-29 01:25:24,827 INFO   → 0 funding events found
+2026-04-29 01:25:24,828 INFO [139/800] HZxaceQwHc5Z  (High-Velocity Bots)
+2026-04-29 01:25:25,803 INFO   64 sigs total, 2 before launch
+2026-04-29 01:25:28,421 INFO   → 1 funding events found
+2026-04-29 01:25:28,422 INFO [140/800] FFMsmwQPtzip  (High-Velocity Bots)
+2026-04-29 01:25:29,452 INFO   100 sigs total, 0 before launch
+2026-04-29 01:25:29,452 INFO   → 0 funding events found
+2026-04-29 01:25:29,453 INFO [141/800] 4iWRXq5vbBPg  (High-Velocity Bots)
+2026-04-29 01:25:30,524 INFO   81 sigs total, 14 before launch
+2026-04-29 01:25:44,347 INFO   → 3 funding events found
+2026-04-29 01:25:44,348 INFO [142/800] F8jjsed2LMaZ  (High-Velocity Bots)
+2026-04-29 01:25:45,435 INFO   100 sigs total, 0 before launch
+2026-04-29 01:25:45,436 INFO   → 0 funding events found
+2026-04-29 01:25:45,436 INFO [143/800] BSuGBNDRE9hy  (High-Velocity Bots)
+2026-04-29 01:25:46,382 INFO   100 sigs total, 0 before launch
+2026-04-29 01:25:46,383 INFO   → 0 funding events found
+2026-04-29 01:25:46,383 INFO [144/800] DVXe1seRETcA  (High-Velocity Bots)
+2026-04-29 01:25:47,458 INFO   62 sigs total, 28 before launch
+2026-04-29 01:26:14,214 INFO   → 3 funding events found
+2026-04-29 01:26:14,217 INFO [145/800] ANh5BwK2Gax1  (High-Velocity Bots)
+2026-04-29 01:26:15,175 INFO   62 sigs total, 7 before launch
+2026-04-29 01:26:21,860 INFO   → 1 funding events found
+2026-04-29 01:26:21,861 INFO [146/800] 669BrhYPdL5u  (High-Velocity Bots)
+2026-04-29 01:26:22,907 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:22,907 INFO   → 0 funding events found
+2026-04-29 01:26:22,908 INFO [147/800] DMiGhLAZZQoo  (High-Velocity Bots)
+2026-04-29 01:26:24,022 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:24,023 INFO   → 0 funding events found
+2026-04-29 01:26:24,023 INFO [148/800] Fny4N7zEW2HS  (High-Velocity Bots)
+2026-04-29 01:26:25,104 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:25,104 INFO   → 0 funding events found
+2026-04-29 01:26:25,105 INFO [149/800] TQX8brxsyTvu  (High-Velocity Bots)
+2026-04-29 01:26:26,099 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:26,099 INFO   → 0 funding events found
+2026-04-29 01:26:26,100 INFO [150/800] 8qgxLrJ74bFS  (High-Velocity Bots)
+2026-04-29 01:26:27,112 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:27,113 INFO   → 0 funding events found
+2026-04-29 01:26:27,115 INFO   [checkpoint] 150/800 wallets processed
+2026-04-29 01:26:27,115 INFO [151/800] 3Qstnarp1Sw5  (High-Velocity Bots)
+2026-04-29 01:26:28,168 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:28,169 INFO   → 0 funding events found
+2026-04-29 01:26:28,169 INFO [152/800] 3x63u3Lco7uU  (High-Velocity Bots)
+2026-04-29 01:26:29,298 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:29,298 INFO   → 0 funding events found
+2026-04-29 01:26:29,298 INFO [153/800] LWaBQ34K8zYk  (High-Velocity Bots)
+2026-04-29 01:26:30,388 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:30,388 INFO   → 0 funding events found
+2026-04-29 01:26:30,389 INFO [154/800] 2cfPDhNeSs6V  (High-Velocity Bots)
+2026-04-29 01:26:31,402 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:31,403 INFO   → 0 funding events found
+2026-04-29 01:26:31,403 INFO [155/800] EpymDmbKP3Sf  (High-Velocity Bots)
+2026-04-29 01:26:32,437 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:32,440 INFO   → 0 funding events found
+2026-04-29 01:26:32,440 INFO [156/800] 41ckJSYAVehc  (High-Velocity Bots)
+2026-04-29 01:26:33,414 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:33,414 INFO   → 0 funding events found
+2026-04-29 01:26:33,415 INFO [157/800] FbXneYxJLDkM  (High-Velocity Bots)
+2026-04-29 01:26:34,426 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:34,426 INFO   → 0 funding events found
+2026-04-29 01:26:34,427 INFO [158/800] DqYtnr6inYzt  (High-Velocity Bots)
+2026-04-29 01:26:35,536 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:35,537 INFO   → 0 funding events found
+2026-04-29 01:26:35,537 INFO [159/800] GCPpNQx3JyDx  (High-Velocity Bots)
+2026-04-29 01:26:36,525 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:36,525 INFO   → 0 funding events found
+2026-04-29 01:26:36,525 INFO [160/800] AW17HKDU9D3F  (High-Velocity Bots)
+2026-04-29 01:26:37,571 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:37,572 INFO   → 0 funding events found
+2026-04-29 01:26:37,572 INFO [161/800] FAW8e5PbyaaR  (High-Velocity Bots)
+2026-04-29 01:26:38,788 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:38,788 INFO   → 0 funding events found
+2026-04-29 01:26:38,789 INFO [162/800] AReuHbwuPh2N  (High-Velocity Bots)
+2026-04-29 01:26:39,808 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:39,808 INFO   → 0 funding events found
+2026-04-29 01:26:39,808 INFO [163/800] FRjyjr71pwGC  (High-Velocity Bots)
+2026-04-29 01:26:40,764 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:40,764 INFO   → 0 funding events found
+2026-04-29 01:26:40,765 INFO [164/800] 9zo7SNWEwsgR  (High-Velocity Bots)
+2026-04-29 01:26:41,854 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:41,855 INFO   → 0 funding events found
+2026-04-29 01:26:41,855 INFO [165/800] 6DxXRRaZp3AQ  (High-Velocity Bots)
+2026-04-29 01:26:43,565 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:43,566 INFO   → 0 funding events found
+2026-04-29 01:26:43,566 INFO [166/800] HP4JPzT1cQdJ  (High-Velocity Bots)
+2026-04-29 01:26:44,531 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:44,532 INFO   → 0 funding events found
+2026-04-29 01:26:44,532 INFO [167/800] 3KDVqgNEJyN3  (High-Velocity Bots)
+2026-04-29 01:26:45,486 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:45,487 INFO   → 0 funding events found
+2026-04-29 01:26:45,487 INFO [168/800] 9P135yFy843j  (High-Velocity Bots)
+2026-04-29 01:26:46,453 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:46,453 INFO   → 0 funding events found
+2026-04-29 01:26:46,454 INFO [169/800] qQxujfDRWwjk  (High-Velocity Bots)
+2026-04-29 01:26:47,553 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:47,554 INFO   → 0 funding events found
+2026-04-29 01:26:47,554 INFO [170/800] BVc8FeKd6wzG  (High-Velocity Bots)
+2026-04-29 01:26:48,561 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:48,561 INFO   → 0 funding events found
+2026-04-29 01:26:48,561 INFO [171/800] 9c8n77HTMb1z  (High-Velocity Bots)
+2026-04-29 01:26:49,589 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:49,589 INFO   → 0 funding events found
+2026-04-29 01:26:49,590 INFO [172/800] HCzG9KXNzeBn  (High-Velocity Bots)
+2026-04-29 01:26:50,637 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:50,637 INFO   → 0 funding events found
+2026-04-29 01:26:50,640 INFO [173/800] G3wds2edH2Qp  (High-Velocity Bots)
+2026-04-29 01:26:51,676 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:51,677 INFO   → 0 funding events found
+2026-04-29 01:26:51,677 INFO [174/800] gASwb1mEq9U2  (High-Velocity Bots)
+2026-04-29 01:26:52,743 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:52,744 INFO   → 0 funding events found
+2026-04-29 01:26:52,744 INFO [175/800] 9rsRJ21CbLDj  (High-Velocity Bots)
+2026-04-29 01:26:53,973 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:53,974 INFO   → 0 funding events found
+2026-04-29 01:26:53,974 INFO [176/800] F1JpiywKUwx2  (High-Velocity Bots)
+2026-04-29 01:26:55,336 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:55,336 INFO   → 0 funding events found
+2026-04-29 01:26:55,337 INFO [177/800] 34FT2ZSeTcBj  (High-Velocity Bots)
+2026-04-29 01:26:56,379 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:56,380 INFO   → 0 funding events found
+2026-04-29 01:26:56,380 INFO [178/800] BYuiaP1KVNGQ  (High-Velocity Bots)
+2026-04-29 01:26:57,427 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:57,427 INFO   → 0 funding events found
+2026-04-29 01:26:57,427 INFO [179/800] yUaEZ2mPkCJh  (High-Velocity Bots)
+2026-04-29 01:26:58,677 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:58,677 INFO   → 0 funding events found
+2026-04-29 01:26:58,678 INFO [180/800] 55i8urEbYoup  (High-Velocity Bots)
+2026-04-29 01:26:59,646 INFO   100 sigs total, 0 before launch
+2026-04-29 01:26:59,646 INFO   → 0 funding events found
+2026-04-29 01:26:59,646 INFO [181/800] 8yQHqQfrNjJw  (High-Velocity Bots)
+2026-04-29 01:27:00,600 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:00,601 INFO   → 0 funding events found
+2026-04-29 01:27:00,601 INFO [182/800] 9RCFfUc4bRAA  (High-Velocity Bots)
+2026-04-29 01:27:01,626 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:01,626 INFO   → 0 funding events found
+2026-04-29 01:27:01,626 INFO [183/800] 48sAKXJjo58P  (High-Velocity Bots)
+2026-04-29 01:27:02,672 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:02,673 INFO   → 0 funding events found
+2026-04-29 01:27:02,673 INFO [184/800] Dypuaz5QgSJC  (High-Velocity Bots)
+2026-04-29 01:27:03,832 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:03,832 INFO   → 0 funding events found
+2026-04-29 01:27:03,832 INFO [185/800] CirXGMckfAub  (High-Velocity Bots)
+2026-04-29 01:27:04,932 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:04,935 INFO   → 0 funding events found
+2026-04-29 01:27:04,935 INFO [186/800] 7uTfFeVr6EnS  (High-Velocity Bots)
+2026-04-29 01:27:05,946 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:05,946 INFO   → 0 funding events found
+2026-04-29 01:27:05,947 INFO [187/800] CZyc4yp6uiEF  (High-Velocity Bots)
+2026-04-29 01:27:06,927 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:06,927 INFO   → 0 funding events found
+2026-04-29 01:27:06,927 INFO [188/800] DdWZCMpLTwc4  (High-Velocity Bots)
+2026-04-29 01:27:07,903 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:07,903 INFO   → 0 funding events found
+2026-04-29 01:27:07,904 INFO [189/800] 7FDuQ26PRHcb  (High-Velocity Bots)
+2026-04-29 01:27:08,925 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:08,932 INFO   → 0 funding events found
+2026-04-29 01:27:08,933 INFO [190/800] F7e19WcxwzYj  (High-Velocity Bots)
+2026-04-29 01:27:10,012 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:10,013 INFO   → 0 funding events found
+2026-04-29 01:27:10,013 INFO [191/800] 8ECU35jKtKQn  (High-Velocity Bots)
+2026-04-29 01:27:11,010 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:11,011 INFO   → 0 funding events found
+2026-04-29 01:27:11,012 INFO [192/800] ErAea2WBvcKB  (High-Velocity Bots)
+2026-04-29 01:27:12,047 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:12,047 INFO   → 0 funding events found
+2026-04-29 01:27:12,048 INFO [193/800] 8ZjMuSp2iGmc  (High-Velocity Bots)
+2026-04-29 01:27:13,108 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:13,108 INFO   → 0 funding events found
+2026-04-29 01:27:13,108 INFO [194/800] FwGtbpRXksS5  (High-Velocity Bots)
+2026-04-29 01:27:14,322 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:14,322 INFO   → 0 funding events found
+2026-04-29 01:27:14,322 INFO [195/800] 5L12hTzND6sf  (High-Velocity Bots)
+2026-04-29 01:27:15,245 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:15,246 INFO   → 0 funding events found
+2026-04-29 01:27:15,246 INFO [196/800] G2gv5PGXh1ef  (High-Velocity Bots)
+2026-04-29 01:27:16,215 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:16,215 INFO   → 0 funding events found
+2026-04-29 01:27:16,216 INFO [197/800] 2XA7QTcAvvdf  (High-Velocity Bots)
+2026-04-29 01:27:17,261 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:17,261 INFO   → 0 funding events found
+2026-04-29 01:27:17,262 INFO [198/800] CjP54wKvt36Y  (High-Velocity Bots)
+2026-04-29 01:27:18,314 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:18,314 INFO   → 0 funding events found
+2026-04-29 01:27:18,315 INFO [199/800] Hzhge7q2YQg3  (High-Velocity Bots)
+2026-04-29 01:27:19,536 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:19,537 INFO   → 0 funding events found
+2026-04-29 01:27:19,537 INFO [200/800] 4BgYe14L8MhB  (High-Velocity Bots)
+2026-04-29 01:27:20,434 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:20,435 INFO   → 0 funding events found
+2026-04-29 01:27:20,436 INFO   [checkpoint] 200/800 wallets processed
+2026-04-29 01:27:20,436 INFO [201/800] 8KPAYZLGSGgv  (Passive Launchers)
+2026-04-29 01:27:21,491 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:21,492 INFO   → 0 funding events found
+2026-04-29 01:27:21,493 INFO [202/800] AaC2JNZ9a4hF  (Passive Launchers)
+2026-04-29 01:27:22,600 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:22,600 INFO   → 0 funding events found
+2026-04-29 01:27:22,600 INFO [203/800] 9dKNqove6rFU  (Passive Launchers)
+2026-04-29 01:27:23,723 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:23,723 INFO   → 0 funding events found
+2026-04-29 01:27:23,724 INFO [204/800] 3XvyfUTQXEAu  (Passive Launchers)
+2026-04-29 01:27:24,623 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:24,623 INFO   → 0 funding events found
+2026-04-29 01:27:24,623 INFO [205/800] 3YAcPzmPM9e8  (Passive Launchers)
+2026-04-29 01:27:25,667 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:25,667 INFO   → 0 funding events found
+2026-04-29 01:27:25,668 INFO [206/800] 82pj5anjdR1c  (Passive Launchers)
+2026-04-29 01:27:26,652 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:26,652 INFO   → 0 funding events found
+2026-04-29 01:27:26,653 INFO [207/800] AdhVLQA1jo38  (Passive Launchers)
+2026-04-29 01:27:27,707 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:27,707 INFO   → 0 funding events found
+2026-04-29 01:27:27,707 INFO [208/800] D4abbzbdWM7i  (Passive Launchers)
+2026-04-29 01:27:28,758 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:28,758 INFO   → 0 funding events found
+2026-04-29 01:27:28,759 INFO [209/800] 62kJBWyCak9H  (Passive Launchers)
+2026-04-29 01:27:29,799 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:29,799 INFO   → 0 funding events found
+2026-04-29 01:27:29,799 INFO [210/800] CG5ukePNcNCf  (Passive Launchers)
+2026-04-29 01:27:30,849 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:30,850 INFO   → 0 funding events found
+2026-04-29 01:27:30,850 INFO [211/800] Bav4GH92uZse  (Passive Launchers)
+2026-04-29 01:27:32,180 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:32,181 INFO   → 0 funding events found
+2026-04-29 01:27:32,182 INFO [212/800] Hb1geqLEKT6A  (Passive Launchers)
+2026-04-29 01:27:33,492 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:33,493 INFO   → 0 funding events found
+2026-04-29 01:27:33,493 INFO [213/800] BRz2UDCVTa8a  (Passive Launchers)
+2026-04-29 01:27:34,519 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:34,520 INFO   → 0 funding events found
+2026-04-29 01:27:34,521 INFO [214/800] FPdLQtY4Somi  (Passive Launchers)
+2026-04-29 01:27:35,568 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:35,568 INFO   → 0 funding events found
+2026-04-29 01:27:35,569 INFO [215/800] F5TjPySiUJMd  (Passive Launchers)
+2026-04-29 01:27:36,615 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:36,615 INFO   → 0 funding events found
+2026-04-29 01:27:36,615 INFO [216/800] 8dx5D7J2xsnr  (Passive Launchers)
+2026-04-29 01:27:37,681 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:37,682 INFO   → 0 funding events found
+2026-04-29 01:27:37,683 INFO [217/800] FH8dm8vgiQtP  (Passive Launchers)
+2026-04-29 01:27:38,931 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:38,931 INFO   → 0 funding events found
+2026-04-29 01:27:38,932 INFO [218/800] DoDMGUuQZ6x2  (Passive Launchers)
+2026-04-29 01:27:39,895 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:39,895 INFO   → 0 funding events found
+2026-04-29 01:27:39,896 INFO [219/800] FPSHiBun2F1y  (Passive Launchers)
+2026-04-29 01:27:41,044 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:41,045 INFO   → 0 funding events found
+2026-04-29 01:27:41,045 INFO [220/800] 5thtKCZUuD5F  (Passive Launchers)
+2026-04-29 01:27:42,060 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:42,061 INFO   → 0 funding events found
+2026-04-29 01:27:42,061 INFO [221/800] GXdKM17q29Rd  (Passive Launchers)
+2026-04-29 01:27:43,609 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:43,610 INFO   → 0 funding events found
+2026-04-29 01:27:43,610 INFO [222/800] FzmExrgfun8h  (Passive Launchers)
+2026-04-29 01:27:44,743 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:44,743 INFO   → 0 funding events found
+2026-04-29 01:27:44,744 INFO [223/800] 3HgPjjBPoKbp  (Passive Launchers)
+2026-04-29 01:27:45,695 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:45,696 INFO   → 0 funding events found
+2026-04-29 01:27:45,696 INFO [224/800] EGenEn4edExG  (Passive Launchers)
+2026-04-29 01:27:46,646 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:46,647 INFO   → 0 funding events found
+2026-04-29 01:27:46,647 INFO [225/800] 2XbHViLEeoeT  (Passive Launchers)
+2026-04-29 01:27:47,644 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:47,644 INFO   → 0 funding events found
+2026-04-29 01:27:47,645 INFO [226/800] 4sJseeUbvL29  (Passive Launchers)
+2026-04-29 01:27:48,765 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:48,765 INFO   → 0 funding events found
+2026-04-29 01:27:48,766 INFO [227/800] 4vDtBGUTifVo  (Passive Launchers)
+2026-04-29 01:27:50,424 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:50,424 INFO   → 0 funding events found
+2026-04-29 01:27:50,424 INFO [228/800] VzTxCHcSk7vR  (Passive Launchers)
+2026-04-29 01:27:51,396 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:51,396 INFO   → 0 funding events found
+2026-04-29 01:27:51,397 INFO [229/800] BQehy1TLYAnC  (Passive Launchers)
+2026-04-29 01:27:52,378 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:52,379 INFO   → 0 funding events found
+2026-04-29 01:27:52,379 INFO [230/800] 3ZQqu9Gw166w  (Passive Launchers)
+2026-04-29 01:27:53,498 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:53,498 INFO   → 0 funding events found
+2026-04-29 01:27:53,498 INFO [231/800] 7wFe6ARCf61G  (Passive Launchers)
+2026-04-29 01:27:54,503 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:54,503 INFO   → 0 funding events found
+2026-04-29 01:27:54,504 INFO [232/800] 8zfexgmFHQjf  (Passive Launchers)
+2026-04-29 01:27:55,509 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:55,509 INFO   → 0 funding events found
+2026-04-29 01:27:55,509 INFO [233/800] 5GhnWEc1A5h4  (Passive Launchers)
+2026-04-29 01:27:56,539 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:56,540 INFO   → 0 funding events found
+2026-04-29 01:27:56,540 INFO [234/800] FJ8JgJfyBRkC  (Passive Launchers)
+2026-04-29 01:27:57,592 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:57,592 INFO   → 0 funding events found
+2026-04-29 01:27:57,593 INFO [235/800] 9nuMqzUgMmu3  (Passive Launchers)
+2026-04-29 01:27:58,786 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:58,786 INFO   → 0 funding events found
+2026-04-29 01:27:58,787 INFO [236/800] 9K1cPs6FQkjS  (Passive Launchers)
+2026-04-29 01:27:59,981 INFO   100 sigs total, 0 before launch
+2026-04-29 01:27:59,982 INFO   → 0 funding events found
+2026-04-29 01:27:59,982 INFO [237/800] DDLtFjJbKoAA  (Passive Launchers)
+2026-04-29 01:28:01,030 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:01,030 INFO   → 0 funding events found
+2026-04-29 01:28:01,030 INFO [238/800] HLkC2yTfi9rY  (Passive Launchers)
+2026-04-29 01:28:02,419 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:02,420 INFO   → 0 funding events found
+2026-04-29 01:28:02,420 INFO [239/800] H3mEZc2etPUa  (Passive Launchers)
+2026-04-29 01:28:03,438 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:03,438 INFO   → 0 funding events found
+2026-04-29 01:28:03,438 INFO [240/800] 6onGNniP9d52  (Passive Launchers)
+2026-04-29 01:28:04,440 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:04,440 INFO   → 0 funding events found
+2026-04-29 01:28:04,441 INFO [241/800] 7XDFgWJWCFZ7  (Passive Launchers)
+2026-04-29 01:28:05,520 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:05,521 INFO   → 0 funding events found
+2026-04-29 01:28:05,521 INFO [242/800] 4vmSL82JuZUo  (Passive Launchers)
+2026-04-29 01:28:06,548 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:06,549 INFO   → 0 funding events found
+2026-04-29 01:28:06,549 INFO [243/800] AZBHTu6Zinfj  (Passive Launchers)
+2026-04-29 01:28:07,536 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:07,536 INFO   → 0 funding events found
+2026-04-29 01:28:07,537 INFO [244/800] Gd4JVxahgnqv  (Passive Launchers)
+2026-04-29 01:28:08,626 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:08,627 INFO   → 0 funding events found
+2026-04-29 01:28:08,627 INFO [245/800] 4BCWUdJw9Lj7  (Passive Launchers)
+2026-04-29 01:28:09,625 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:09,625 INFO   → 0 funding events found
+2026-04-29 01:28:09,626 INFO [246/800] 384pcMdxjTM5  (Passive Launchers)
+2026-04-29 01:28:10,668 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:10,669 INFO   → 0 funding events found
+2026-04-29 01:28:10,669 INFO [247/800] DpkLNtENQCbr  (Passive Launchers)
+2026-04-29 01:28:11,770 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:11,771 INFO   → 0 funding events found
+2026-04-29 01:28:11,771 INFO [248/800] FZTeYNXeJaDP  (Passive Launchers)
+2026-04-29 01:28:12,795 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:12,795 INFO   → 0 funding events found
+2026-04-29 01:28:12,796 INFO [249/800] 9r47wANdxNWV  (Passive Launchers)
+2026-04-29 01:28:13,965 INFO   100 sigs total, 14 before launch
+2026-04-29 01:28:27,336 INFO   → 3 funding events found
+2026-04-29 01:28:27,336 INFO [250/800] 2xDP6Ka8BQdc  (Passive Launchers)
+2026-04-29 01:28:28,337 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:28,337 INFO   → 0 funding events found
+2026-04-29 01:28:28,339 INFO   [checkpoint] 250/800 wallets processed
+2026-04-29 01:28:28,340 INFO [251/800] 67BmgF6byBPk  (Passive Launchers)
+2026-04-29 01:28:29,353 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:29,353 INFO   → 0 funding events found
+2026-04-29 01:28:29,354 INFO [252/800] 9Q8bPbEUKRae  (Passive Launchers)
+2026-04-29 01:28:30,611 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:30,611 INFO   → 0 funding events found
+2026-04-29 01:28:30,612 INFO [253/800] 79q3GC8oZqiE  (Passive Launchers)
+2026-04-29 01:28:31,978 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:31,980 INFO   → 0 funding events found
+2026-04-29 01:28:31,984 INFO [254/800] DqEEGoddHj82  (Passive Launchers)
+2026-04-29 01:28:33,159 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:33,159 INFO   → 0 funding events found
+2026-04-29 01:28:33,159 INFO [255/800] 6iuhiNBkqkrY  (Passive Launchers)
+2026-04-29 01:28:34,169 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:34,169 INFO   → 0 funding events found
+2026-04-29 01:28:34,169 INFO [256/800] DGDTBQKAde7G  (Passive Launchers)
+2026-04-29 01:28:35,790 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:35,790 INFO   → 0 funding events found
+2026-04-29 01:28:35,791 INFO [257/800] FfrxmeDAvhYv  (Passive Launchers)
+2026-04-29 01:28:37,328 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:37,328 INFO   → 0 funding events found
+2026-04-29 01:28:37,329 INFO [258/800] 4RDNo5BBAjQh  (Passive Launchers)
+2026-04-29 01:28:38,280 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:38,281 INFO   → 0 funding events found
+2026-04-29 01:28:38,281 INFO [259/800] CMQ2smGe9Ap7  (Passive Launchers)
+2026-04-29 01:28:39,529 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:39,529 INFO   → 0 funding events found
+2026-04-29 01:28:39,529 INFO [260/800] 9xVz7io8tTxk  (Passive Launchers)
+2026-04-29 01:28:40,532 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:40,533 INFO   → 0 funding events found
+2026-04-29 01:28:40,533 INFO [261/800] EZLuZ9q5P7ee  (Passive Launchers)
+2026-04-29 01:28:41,468 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:41,468 INFO   → 0 funding events found
+2026-04-29 01:28:41,469 INFO [262/800] ENTCRCM6fGzY  (Passive Launchers)
+2026-04-29 01:28:42,465 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:42,465 INFO   → 0 funding events found
+2026-04-29 01:28:42,466 INFO [263/800] 9t8zLWv4BAJ3  (Passive Launchers)
+2026-04-29 01:28:43,534 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:43,534 INFO   → 0 funding events found
+2026-04-29 01:28:43,535 INFO [264/800] G98XQ4X3HLLR  (Passive Launchers)
+2026-04-29 01:28:44,756 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:44,756 INFO   → 0 funding events found
+2026-04-29 01:28:44,756 INFO [265/800] 6vhsJh2Ki6Sw  (Passive Launchers)
+2026-04-29 01:28:45,668 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:45,668 INFO   → 0 funding events found
+2026-04-29 01:28:45,669 INFO [266/800] 3okBoS3vCjLu  (Passive Launchers)
+2026-04-29 01:28:46,690 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:46,691 INFO   → 0 funding events found
+2026-04-29 01:28:46,691 INFO [267/800] 2gDHcFSJNdDj  (Passive Launchers)
+2026-04-29 01:28:47,715 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:47,716 INFO   → 0 funding events found
+2026-04-29 01:28:47,716 INFO [268/800] 8JaeUkGGdius  (Passive Launchers)
+2026-04-29 01:28:48,709 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:48,710 INFO   → 0 funding events found
+2026-04-29 01:28:48,710 INFO [269/800] 4Rw532sopcCx  (Passive Launchers)
+2026-04-29 01:28:50,044 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:50,044 INFO   → 0 funding events found
+2026-04-29 01:28:50,045 INFO [270/800] CmAYtZCMcC9t  (Passive Launchers)
+2026-04-29 01:28:50,985 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:50,985 INFO   → 0 funding events found
+2026-04-29 01:28:50,986 INFO [271/800] Cf9sPmgZSqiw  (Passive Launchers)
+2026-04-29 01:28:51,913 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:51,914 INFO   → 0 funding events found
+2026-04-29 01:28:51,914 INFO [272/800] 7JtMNpJmqVNu  (Passive Launchers)
+2026-04-29 01:28:52,904 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:52,904 INFO   → 0 funding events found
+2026-04-29 01:28:52,905 INFO [273/800] tu4pQjUYq69N  (Passive Launchers)
+2026-04-29 01:28:53,956 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:53,956 INFO   → 0 funding events found
+2026-04-29 01:28:53,957 INFO [274/800] A4VoH7TJuvJ2  (Passive Launchers)
+2026-04-29 01:28:55,004 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:55,004 INFO   → 0 funding events found
+2026-04-29 01:28:55,004 INFO [275/800] ATmHcaLF5gwz  (Passive Launchers)
+2026-04-29 01:28:56,111 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:56,112 INFO   → 0 funding events found
+2026-04-29 01:28:56,112 INFO [276/800] DasofR2wRgZX  (Passive Launchers)
+2026-04-29 01:28:57,134 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:57,135 INFO   → 0 funding events found
+2026-04-29 01:28:57,135 INFO [277/800] 91o2kGe24rZ9  (Passive Launchers)
+2026-04-29 01:28:58,145 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:58,145 INFO   → 0 funding events found
+2026-04-29 01:28:58,145 INFO [278/800] H8TAKB8bh7Gm  (Passive Launchers)
+2026-04-29 01:28:59,345 INFO   100 sigs total, 0 before launch
+2026-04-29 01:28:59,345 INFO   → 0 funding events found
+2026-04-29 01:28:59,345 INFO [279/800] 5T6oNU2jZU7M  (Passive Launchers)
+2026-04-29 01:29:00,244 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:00,244 INFO   → 0 funding events found
+2026-04-29 01:29:00,245 INFO [280/800] CqtrMRPv7N45  (Passive Launchers)
+2026-04-29 01:29:01,292 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:01,293 INFO   → 0 funding events found
+2026-04-29 01:29:01,293 INFO [281/800] 8FUmdjqsbS2H  (Passive Launchers)
+2026-04-29 01:29:02,342 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:02,342 INFO   → 0 funding events found
+2026-04-29 01:29:02,343 INFO [282/800] 7cKaVcfBnBYw  (Passive Launchers)
+2026-04-29 01:29:03,435 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:03,435 INFO   → 0 funding events found
+2026-04-29 01:29:03,435 INFO [283/800] 9TWbEkCW7uaV  (Passive Launchers)
+2026-04-29 01:29:04,635 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:04,636 INFO   → 0 funding events found
+2026-04-29 01:29:04,636 INFO [284/800] EaUrxknXfFaR  (Passive Launchers)
+2026-04-29 01:29:05,646 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:05,647 INFO   → 0 funding events found
+2026-04-29 01:29:05,647 INFO [285/800] BEnqwsmAtQ5X  (Passive Launchers)
+2026-04-29 01:29:06,704 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:06,704 INFO   → 0 funding events found
+2026-04-29 01:29:06,705 INFO [286/800] 7ix2puAiYYT4  (Passive Launchers)
+2026-04-29 01:29:07,649 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:07,649 INFO   → 0 funding events found
+2026-04-29 01:29:07,650 INFO [287/800] 5hVPsigURrdS  (Passive Launchers)
+2026-04-29 01:29:08,649 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:08,650 INFO   → 0 funding events found
+2026-04-29 01:29:08,650 INFO [288/800] 9VrQGxZVeKCK  (Passive Launchers)
+2026-04-29 01:29:09,729 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:09,729 INFO   → 0 funding events found
+2026-04-29 01:29:09,729 INFO [289/800] 3VTca9rfLNUV  (Passive Launchers)
+2026-04-29 01:29:10,723 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:10,724 INFO   → 0 funding events found
+2026-04-29 01:29:10,724 INFO [290/800] BVcHLtHabEAQ  (Passive Launchers)
+2026-04-29 01:29:11,778 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:11,779 INFO   → 0 funding events found
+2026-04-29 01:29:11,779 INFO [291/800] 3b6KgWbp25Do  (Passive Launchers)
+2026-04-29 01:29:12,844 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:12,844 INFO   → 0 funding events found
+2026-04-29 01:29:12,844 INFO [292/800] 5SmpGtTvUBv3  (Passive Launchers)
+2026-04-29 01:29:14,073 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:14,073 INFO   → 0 funding events found
+2026-04-29 01:29:14,074 INFO [293/800] BdsfR9ScoL1q  (Passive Launchers)
+2026-04-29 01:29:15,020 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:15,020 INFO   → 0 funding events found
+2026-04-29 01:29:15,021 INFO [294/800] BCUTMzYzmgQr  (Passive Launchers)
+2026-04-29 01:29:15,978 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:15,979 INFO   → 0 funding events found
+2026-04-29 01:29:15,979 INFO [295/800] 9REQzt6AD5um  (Passive Launchers)
+2026-04-29 01:29:17,014 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:17,015 INFO   → 0 funding events found
+2026-04-29 01:29:17,015 INFO [296/800] 6ivJAudQ92kn  (Passive Launchers)
+2026-04-29 01:29:18,052 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:18,052 INFO   → 0 funding events found
+2026-04-29 01:29:18,053 INFO [297/800] 3eZoVprtLvnk  (Passive Launchers)
+2026-04-29 01:29:19,266 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:19,266 INFO   → 0 funding events found
+2026-04-29 01:29:19,267 INFO [298/800] 3WAPTdRFssZo  (Passive Launchers)
+2026-04-29 01:29:20,162 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:20,162 INFO   → 0 funding events found
+2026-04-29 01:29:20,163 INFO [299/800] FtoggmNtqLPG  (Passive Launchers)
+2026-04-29 01:29:21,199 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:21,200 INFO   → 0 funding events found
+2026-04-29 01:29:21,200 INFO [300/800] GYxZDBv2WBbA  (Passive Launchers)
+2026-04-29 01:29:22,239 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:22,240 INFO   → 0 funding events found
+2026-04-29 01:29:22,240 INFO   [checkpoint] 300/800 wallets processed
+2026-04-29 01:29:22,240 INFO [301/800] BkR4JXNbXUoF  (Passive Launchers)
+2026-04-29 01:29:23,348 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:23,348 INFO   → 0 funding events found
+2026-04-29 01:29:23,349 INFO [302/800] 7pAeXMtaPykP  (Passive Launchers)
+2026-04-29 01:29:24,297 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:24,297 INFO   → 0 funding events found
+2026-04-29 01:29:24,298 INFO [303/800] TdNmFMk26m7Z  (Passive Launchers)
+2026-04-29 01:29:25,345 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:25,345 INFO   → 0 funding events found
+2026-04-29 01:29:25,346 INFO [304/800] DvaT3P9kTvK6  (Passive Launchers)
+2026-04-29 01:29:26,353 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:26,353 INFO   → 0 funding events found
+2026-04-29 01:29:26,353 INFO [305/800] AQXMprU9HHLi  (Passive Launchers)
+2026-04-29 01:29:27,372 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:27,372 INFO   → 0 funding events found
+2026-04-29 01:29:27,372 INFO [306/800] 72LztPjRuVDf  (Passive Launchers)
+2026-04-29 01:29:28,452 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:28,452 INFO   → 0 funding events found
+2026-04-29 01:29:28,452 INFO [307/800] EBK6YLEn7b5b  (Passive Launchers)
+2026-04-29 01:29:29,471 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:29,473 INFO   → 0 funding events found
+2026-04-29 01:29:29,474 INFO [308/800] 239M58oevjb9  (Passive Launchers)
+2026-04-29 01:29:30,538 INFO   100 sigs total, 25 before launch
+2026-04-29 01:29:54,608 INFO   → 8 funding events found
+2026-04-29 01:29:54,609 INFO [309/800] 9WzcFJQbFYNt  (Passive Launchers)
+2026-04-29 01:29:55,658 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:55,658 INFO   → 0 funding events found
+2026-04-29 01:29:55,659 INFO [310/800] F3P9gMasWq8s  (Passive Launchers)
+2026-04-29 01:29:57,273 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:57,274 INFO   → 0 funding events found
+2026-04-29 01:29:57,274 INFO [311/800] 4puhRKu8Lh6U  (Passive Launchers)
+2026-04-29 01:29:58,996 INFO   100 sigs total, 0 before launch
+2026-04-29 01:29:58,996 INFO   → 0 funding events found
+2026-04-29 01:29:58,997 INFO [312/800] Gak3gXmn3N6J  (Passive Launchers)
+2026-04-29 01:30:00,245 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:00,246 INFO   → 0 funding events found
+2026-04-29 01:30:00,246 INFO [313/800] 8zutVt4YuBYe  (Passive Launchers)
+2026-04-29 01:30:01,290 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:01,291 INFO   → 0 funding events found
+2026-04-29 01:30:01,291 INFO [314/800] GCQiWmEFeRoV  (Passive Launchers)
+2026-04-29 01:30:02,250 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:02,250 INFO   → 0 funding events found
+2026-04-29 01:30:02,251 INFO [315/800] DEVYgLckS7S9  (Passive Launchers)
+2026-04-29 01:30:03,545 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:03,546 INFO   → 0 funding events found
+2026-04-29 01:30:03,546 INFO [316/800] RUReshdwF7pV  (Passive Launchers)
+2026-04-29 01:30:04,623 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:04,623 INFO   → 0 funding events found
+2026-04-29 01:30:04,624 INFO [317/800] 99WYGVoNwVUZ  (Passive Launchers)
+2026-04-29 01:30:05,703 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:05,704 INFO   → 0 funding events found
+2026-04-29 01:30:05,704 INFO [318/800] DJUDxZN3wYhr  (Passive Launchers)
+2026-04-29 01:30:06,652 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:06,652 INFO   → 0 funding events found
+2026-04-29 01:30:06,653 INFO [319/800] A1j1amVkEeFx  (Passive Launchers)
+2026-04-29 01:30:07,670 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:07,670 INFO   → 0 funding events found
+2026-04-29 01:30:07,670 INFO [320/800] BMiF9q6PRaP2  (Passive Launchers)
+2026-04-29 01:30:08,728 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:08,728 INFO   → 0 funding events found
+2026-04-29 01:30:08,729 INFO [321/800] ArivV6WGhfCU  (Passive Launchers)
+2026-04-29 01:30:09,818 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:09,818 INFO   → 0 funding events found
+2026-04-29 01:30:09,819 INFO [322/800] Di9iLkj6R8Yv  (Passive Launchers)
+2026-04-29 01:30:10,907 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:10,907 INFO   → 0 funding events found
+2026-04-29 01:30:10,908 INFO [323/800] Ga1vTqzxnafi  (Passive Launchers)
+2026-04-29 01:30:12,090 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:12,090 INFO   → 0 funding events found
+2026-04-29 01:30:12,091 INFO [324/800] 4h42i1D5HYCR  (Passive Launchers)
+2026-04-29 01:30:13,039 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:13,040 INFO   → 0 funding events found
+2026-04-29 01:30:13,040 INFO [325/800] HarD1R2ArW38  (Passive Launchers)
+2026-04-29 01:30:14,126 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:14,126 INFO   → 0 funding events found
+2026-04-29 01:30:14,127 INFO [326/800] 8CRHGnHNt7Dd  (Passive Launchers)
+2026-04-29 01:30:15,251 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:15,251 INFO   → 0 funding events found
+2026-04-29 01:30:15,251 INFO [327/800] DK4Ffvb6tFjx  (Passive Launchers)
+2026-04-29 01:30:16,170 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:16,171 INFO   → 0 funding events found
+2026-04-29 01:30:16,171 INFO [328/800] 9czdt7tHCn7A  (Passive Launchers)
+2026-04-29 01:30:17,162 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:17,162 INFO   → 0 funding events found
+2026-04-29 01:30:17,162 INFO [329/800] Czumz9fGaowF  (Passive Launchers)
+2026-04-29 01:30:18,164 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:18,165 INFO   → 0 funding events found
+2026-04-29 01:30:18,165 INFO [330/800] 6hVKKpZvqHfd  (Passive Launchers)
+2026-04-29 01:30:19,377 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:19,377 INFO   → 0 funding events found
+2026-04-29 01:30:19,377 INFO [331/800] 5ttpUyqZQfyA  (Passive Launchers)
+2026-04-29 01:30:20,453 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:20,453 INFO   → 0 funding events found
+2026-04-29 01:30:20,454 INFO [332/800] HuYMUF1YtY3r  (Passive Launchers)
+2026-04-29 01:30:21,929 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:21,930 INFO   → 0 funding events found
+2026-04-29 01:30:21,930 INFO [333/800] 9ZXwKKW5ihSi  (Passive Launchers)
+2026-04-29 01:30:22,890 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:22,890 INFO   → 0 funding events found
+2026-04-29 01:30:22,891 INFO [334/800] DWY9mjz2p6fV  (Passive Launchers)
+2026-04-29 01:30:23,927 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:23,927 INFO   → 0 funding events found
+2026-04-29 01:30:23,928 INFO [335/800] 2JrFFnMV14Yy  (Passive Launchers)
+2026-04-29 01:30:25,138 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:25,138 INFO   → 0 funding events found
+2026-04-29 01:30:25,139 INFO [336/800] FZAWqyArp9Un  (Passive Launchers)
+2026-04-29 01:30:26,030 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:26,030 INFO   → 0 funding events found
+2026-04-29 01:30:26,031 INFO [337/800] 7VCTqBTbNk5R  (Passive Launchers)
+2026-04-29 01:30:27,200 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:27,200 INFO   → 0 funding events found
+2026-04-29 01:30:27,200 INFO [338/800] Epiep2eX7JCd  (Passive Launchers)
+2026-04-29 01:30:28,129 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:28,130 INFO   → 0 funding events found
+2026-04-29 01:30:28,130 INFO [339/800] HcBVuQuzXd1t  (Passive Launchers)
+2026-04-29 01:30:29,111 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:29,111 INFO   → 0 funding events found
+2026-04-29 01:30:29,112 INFO [340/800] FHgctFbw5i1f  (Passive Launchers)
+2026-04-29 01:30:30,177 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:30,177 INFO   → 0 funding events found
+2026-04-29 01:30:30,178 INFO [341/800] 4ocznhTpFN4y  (Passive Launchers)
+2026-04-29 01:30:31,196 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:31,197 INFO   → 0 funding events found
+2026-04-29 01:30:31,197 INFO [342/800] FEzcXEM6hhVw  (Passive Launchers)
+2026-04-29 01:30:32,276 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:32,276 INFO   → 0 funding events found
+2026-04-29 01:30:32,277 INFO [343/800] BUT51btQYXY8  (Passive Launchers)
+2026-04-29 01:30:33,300 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:33,300 INFO   → 0 funding events found
+2026-04-29 01:30:33,301 INFO [344/800] DXrp2XBZk2ot  (Passive Launchers)
+2026-04-29 01:30:34,380 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:34,380 INFO   → 0 funding events found
+2026-04-29 01:30:34,381 INFO [345/800] ARwfkEpTtqcN  (Passive Launchers)
+2026-04-29 01:30:35,391 INFO   99 sigs total, 8 before launch
+2026-04-29 01:30:42,212 INFO   → 2 funding events found
+2026-04-29 01:30:42,213 INFO [346/800] 66oW7Zm8dDZd  (Passive Launchers)
+2026-04-29 01:30:43,260 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:43,260 INFO   → 0 funding events found
+2026-04-29 01:30:43,260 INFO [347/800] DR2xSJ1ydzWk  (Passive Launchers)
+2026-04-29 01:30:44,438 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:44,438 INFO   → 0 funding events found
+2026-04-29 01:30:44,439 INFO [348/800] FutwhZYYoBxj  (Passive Launchers)
+2026-04-29 01:30:45,527 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:45,527 INFO   → 0 funding events found
+2026-04-29 01:30:45,528 INFO [349/800] UCn8ZcDAVT6t  (Passive Launchers)
+2026-04-29 01:30:46,578 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:46,579 INFO   → 0 funding events found
+2026-04-29 01:30:46,579 INFO [350/800] 8qkDGgrCxzMY  (Passive Launchers)
+2026-04-29 01:30:47,590 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:47,590 INFO   → 0 funding events found
+2026-04-29 01:30:47,592 INFO   [checkpoint] 350/800 wallets processed
+2026-04-29 01:30:47,592 INFO [351/800] 3SXPrpA8dxd5  (Passive Launchers)
+2026-04-29 01:30:48,591 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:48,592 INFO   → 0 funding events found
+2026-04-29 01:30:48,592 INFO [352/800] 3ykUovg5Nr6R  (Passive Launchers)
+2026-04-29 01:30:49,584 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:49,584 INFO   → 0 funding events found
+2026-04-29 01:30:49,585 INFO [353/800] RUGnWQtJ5gx4  (Passive Launchers)
+2026-04-29 01:30:50,612 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:50,613 INFO   → 0 funding events found
+2026-04-29 01:30:50,613 INFO [354/800] 2aD7MgVFTgia  (Passive Launchers)
+2026-04-29 01:30:51,858 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:51,858 INFO   → 0 funding events found
+2026-04-29 01:30:51,858 INFO [355/800] EreS8HTmHZgA  (Passive Launchers)
+2026-04-29 01:30:52,808 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:52,809 INFO   → 0 funding events found
+2026-04-29 01:30:52,809 INFO [356/800] 43eCNQGZhjnP  (Passive Launchers)
+2026-04-29 01:30:54,000 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:54,000 INFO   → 0 funding events found
+2026-04-29 01:30:54,000 INFO [357/800] FgXdCv9gPvq5  (Passive Launchers)
+2026-04-29 01:30:54,930 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:54,930 INFO   → 0 funding events found
+2026-04-29 01:30:54,931 INFO [358/800] DqAt6UETBXnS  (Passive Launchers)
+2026-04-29 01:30:55,833 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:55,833 INFO   → 0 funding events found
+2026-04-29 01:30:55,834 INFO [359/800] GKcusWMiwbZ7  (Passive Launchers)
+2026-04-29 01:30:56,946 INFO   100 sigs total, 0 before launch
+2026-04-29 01:30:56,947 INFO   → 0 funding events found
+2026-04-29 01:30:56,947 INFO [360/800] AXEtGbd4KfVB  (Passive Launchers)
+2026-04-29 01:30:57,890 INFO   97 sigs total, 3 before launch
+2026-04-29 01:31:00,376 INFO   → 2 funding events found
+2026-04-29 01:31:00,377 INFO [361/800] FC83VU3JZXBN  (Passive Launchers)
+2026-04-29 01:31:01,305 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:01,305 INFO   → 0 funding events found
+2026-04-29 01:31:01,306 INFO [362/800] ASBC64vMqvjx  (Passive Launchers)
+2026-04-29 01:31:02,206 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:02,207 INFO   → 0 funding events found
+2026-04-29 01:31:02,207 INFO [363/800] FWryE1mtua8z  (Passive Launchers)
+2026-04-29 01:31:03,133 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:03,134 INFO   → 0 funding events found
+2026-04-29 01:31:03,134 INFO [364/800] A1rTEMCvkrUe  (Passive Launchers)
+2026-04-29 01:31:04,258 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:04,258 INFO   → 0 funding events found
+2026-04-29 01:31:04,258 INFO [365/800] 6D8wMXAuTs7Y  (Passive Launchers)
+2026-04-29 01:31:05,342 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:05,342 INFO   → 0 funding events found
+2026-04-29 01:31:05,342 INFO [366/800] HN6ghrMCLi7W  (Passive Launchers)
+2026-04-29 01:31:06,247 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:06,248 INFO   → 0 funding events found
+2026-04-29 01:31:06,248 INFO [367/800] 3LH5DcBMkncU  (Passive Launchers)
+2026-04-29 01:31:07,492 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:07,493 INFO   → 0 funding events found
+2026-04-29 01:31:07,494 INFO [368/800] 9RhDEGxkU8MV  (Passive Launchers)
+2026-04-29 01:31:08,380 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:08,380 INFO   → 0 funding events found
+2026-04-29 01:31:08,380 INFO [369/800] qxqoBDFmQR1T  (Passive Launchers)
+2026-04-29 01:31:09,388 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:09,389 INFO   → 0 funding events found
+2026-04-29 01:31:09,389 INFO [370/800] BYZGLzNadKZY  (Passive Launchers)
+2026-04-29 01:31:10,442 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:10,443 INFO   → 0 funding events found
+2026-04-29 01:31:10,443 INFO [371/800] 9dHGMhHF6pz8  (Passive Launchers)
+2026-04-29 01:31:11,490 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:11,490 INFO   → 0 funding events found
+2026-04-29 01:31:11,491 INFO [372/800] HFQMG9S13kQR  (Passive Launchers)
+2026-04-29 01:31:12,538 INFO   88 sigs total, 5 before launch
+2026-04-29 01:31:18,479 INFO   → 1 funding events found
+2026-04-29 01:31:18,480 INFO [373/800] G9o8rWhCvmU6  (Passive Launchers)
+2026-04-29 01:31:19,878 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:19,878 INFO   → 0 funding events found
+2026-04-29 01:31:19,879 INFO [374/800] hkpQpBfdkUnK  (Passive Launchers)
+2026-04-29 01:31:20,925 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:20,925 INFO   → 0 funding events found
+2026-04-29 01:31:20,926 INFO [375/800] 9uW9cQpNVzsC  (Passive Launchers)
+2026-04-29 01:31:21,977 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:21,977 INFO   → 0 funding events found
+2026-04-29 01:31:21,978 INFO [376/800] F2BmXcPKGCmE  (Passive Launchers)
+2026-04-29 01:31:23,026 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:23,026 INFO   → 0 funding events found
+2026-04-29 01:31:23,027 INFO [377/800] 346tMqcxS5aS  (Passive Launchers)
+2026-04-29 01:31:24,107 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:24,107 INFO   → 0 funding events found
+2026-04-29 01:31:24,107 INFO [378/800] BaXCnejNQeFP  (Passive Launchers)
+2026-04-29 01:31:25,242 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:25,243 INFO   → 0 funding events found
+2026-04-29 01:31:25,243 INFO [379/800] 4gSVZr5sHcqL  (Passive Launchers)
+2026-04-29 01:31:26,295 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:26,296 INFO   → 0 funding events found
+2026-04-29 01:31:26,296 INFO [380/800] 59DCPsTLPJ9G  (Passive Launchers)
+2026-04-29 01:31:27,297 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:27,297 INFO   → 0 funding events found
+2026-04-29 01:31:27,297 INFO [381/800] 8yMuUfKVZgw4  (Passive Launchers)
+2026-04-29 01:31:28,275 INFO   75 sigs total, 12 before launch
+2026-04-29 01:31:39,897 INFO   → 5 funding events found
+2026-04-29 01:31:39,898 INFO [382/800] 9S5snSxrLBjQ  (Passive Launchers)
+2026-04-29 01:31:40,862 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:40,862 INFO   → 0 funding events found
+2026-04-29 01:31:40,862 INFO [383/800] 4CCKz5aUERBW  (Passive Launchers)
+2026-04-29 01:31:41,892 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:41,892 INFO   → 0 funding events found
+2026-04-29 01:31:41,893 INFO [384/800] E4uJDa3xnSFd  (Passive Launchers)
+2026-04-29 01:31:42,932 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:42,932 INFO   → 0 funding events found
+2026-04-29 01:31:42,933 INFO [385/800] CjMQMfxg6auJ  (Passive Launchers)
+2026-04-29 01:31:44,006 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:44,006 INFO   → 0 funding events found
+2026-04-29 01:31:44,007 INFO [386/800] 7sxLhtSRgogr  (Passive Launchers)
+2026-04-29 01:31:45,066 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:45,066 INFO   → 0 funding events found
+2026-04-29 01:31:45,067 INFO [387/800] Cf2iqkmB5spz  (Passive Launchers)
+2026-04-29 01:31:46,555 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:46,555 INFO   → 0 funding events found
+2026-04-29 01:31:46,555 INFO [388/800] DcSqiysMdGbF  (Passive Launchers)
+2026-04-29 01:31:47,633 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:47,634 INFO   → 0 funding events found
+2026-04-29 01:31:47,634 INFO [389/800] 7BKRbK2oHJSv  (Passive Launchers)
+2026-04-29 01:31:48,660 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:48,660 INFO   → 0 funding events found
+2026-04-29 01:31:48,660 INFO [390/800] FCnzjfMw1Vmh  (Passive Launchers)
+2026-04-29 01:31:49,713 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:49,713 INFO   → 0 funding events found
+2026-04-29 01:31:49,714 INFO [391/800] 8DgwngLMGBmJ  (Passive Launchers)
+2026-04-29 01:31:50,827 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:50,828 INFO   → 0 funding events found
+2026-04-29 01:31:50,828 INFO [392/800] EsJCFxraKSeu  (Passive Launchers)
+2026-04-29 01:31:52,482 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:52,483 INFO   → 0 funding events found
+2026-04-29 01:31:52,483 INFO [393/800] 8ZmRDQUbvB2K  (Passive Launchers)
+2026-04-29 01:31:53,433 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:53,433 INFO   → 0 funding events found
+2026-04-29 01:31:53,433 INFO [394/800] FzgbtiHTJAAZ  (Passive Launchers)
+2026-04-29 01:31:54,422 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:54,422 INFO   → 0 funding events found
+2026-04-29 01:31:54,423 INFO [395/800] 5MWaXyisPE84  (Passive Launchers)
+2026-04-29 01:31:55,660 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:55,660 INFO   → 0 funding events found
+2026-04-29 01:31:55,660 INFO [396/800] G98V52Z4p8wP  (Passive Launchers)
+2026-04-29 01:31:56,585 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:56,585 INFO   → 0 funding events found
+2026-04-29 01:31:56,586 INFO [397/800] 2SzQwMzDZNtR  (Passive Launchers)
+2026-04-29 01:31:57,572 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:57,572 INFO   → 0 funding events found
+2026-04-29 01:31:57,573 INFO [398/800] Cn57JC8Sn62d  (Passive Launchers)
+2026-04-29 01:31:58,615 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:58,615 INFO   → 0 funding events found
+2026-04-29 01:31:58,616 INFO [399/800] HyUbApFcKcdp  (Passive Launchers)
+2026-04-29 01:31:59,796 INFO   100 sigs total, 0 before launch
+2026-04-29 01:31:59,797 INFO   → 0 funding events found
+2026-04-29 01:31:59,797 INFO [400/800] 4EttDWEfuP8Z  (Passive Launchers)
+2026-04-29 01:32:00,711 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:00,711 INFO   → 0 funding events found
+2026-04-29 01:32:00,712 INFO   [checkpoint] 400/800 wallets processed
+2026-04-29 01:32:00,712 INFO [401/800] 8BJ1uBP4XHsq  (AI-Content Creators)
+2026-04-29 01:32:01,668 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:01,669 INFO   → 0 funding events found
+2026-04-29 01:32:01,669 INFO [402/800] AVA264VVXejr  (AI-Content Creators)
+2026-04-29 01:32:02,821 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:02,822 INFO   → 0 funding events found
+2026-04-29 01:32:02,822 INFO [403/800] 9aftAPBA65My  (AI-Content Creators)
+2026-04-29 01:32:04,497 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:04,497 INFO   → 0 funding events found
+2026-04-29 01:32:04,497 INFO [404/800] 3eckH1FiWYqq  (AI-Content Creators)
+2026-04-29 01:32:05,454 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:05,455 INFO   → 0 funding events found
+2026-04-29 01:32:05,455 INFO [405/800] 3ePGc8tCeZWj  (AI-Content Creators)
+2026-04-29 01:32:06,424 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:06,425 INFO   → 0 funding events found
+2026-04-29 01:32:06,425 INFO [406/800] 7vaCy9jroYCy  (AI-Content Creators)
+2026-04-29 01:32:07,513 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:07,513 INFO   → 0 funding events found
+2026-04-29 01:32:07,514 INFO [407/800] AQWh5Vrxu7NE  (AI-Content Creators)
+2026-04-29 01:32:08,533 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:08,534 INFO   → 0 funding events found
+2026-04-29 01:32:08,535 INFO [408/800] CuGHp34sHrz3  (AI-Content Creators)
+2026-04-29 01:32:09,595 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:09,596 INFO   → 0 funding events found
+2026-04-29 01:32:09,596 INFO [409/800] 67XZKmTixr8t  (AI-Content Creators)
+2026-04-29 01:32:10,681 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:10,682 INFO   → 0 funding events found
+2026-04-29 01:32:10,682 INFO [410/800] C6g7NdPorVwh  (AI-Content Creators)
+2026-04-29 01:32:11,694 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:11,694 INFO   → 0 funding events found
+2026-04-29 01:32:11,695 INFO [411/800] BPNQ3XU5sEMz  (AI-Content Creators)
+2026-04-29 01:32:12,842 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:12,843 INFO   → 0 funding events found
+2026-04-29 01:32:12,843 INFO [412/800] HMS1qJNsBw1L  (AI-Content Creators)
+2026-04-29 01:32:13,796 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:13,797 INFO   → 0 funding events found
+2026-04-29 01:32:13,797 INFO [413/800] BCcMsFVUhpqr  (AI-Content Creators)
+2026-04-29 01:32:14,843 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:14,843 INFO   → 0 funding events found
+2026-04-29 01:32:14,843 INFO [414/800] F5CmV6majgzd  (AI-Content Creators)
+2026-04-29 01:32:15,864 INFO   54 sigs total, 2 before launch
+2026-04-29 01:32:17,960 INFO   → 1 funding events found
+2026-04-29 01:32:17,960 INFO [415/800] Eb8zwUeVsFZs  (AI-Content Creators)
+2026-04-29 01:32:19,211 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:19,211 INFO   → 0 funding events found
+2026-04-29 01:32:19,212 INFO [416/800] 8TXcc3hjY5xS  (AI-Content Creators)
+2026-04-29 01:32:20,454 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:20,454 INFO   → 0 funding events found
+2026-04-29 01:32:20,454 INFO [417/800] Ez7qah3wwVrn  (AI-Content Creators)
+2026-04-29 01:32:21,525 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:21,525 INFO   → 0 funding events found
+2026-04-29 01:32:21,526 INFO [418/800] DWGsT6F6jNUP  (AI-Content Creators)
+2026-04-29 01:32:22,862 INFO   80 sigs total, 7 before launch
+2026-04-29 01:32:30,517 INFO   → 1 funding events found
+2026-04-29 01:32:30,518 INFO [419/800] FAwZTcm53efp  (AI-Content Creators)
+2026-04-29 01:32:31,717 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:31,718 INFO   → 0 funding events found
+2026-04-29 01:32:31,718 INFO [420/800] 5x7qz3rPXipQ  (AI-Content Creators)
+2026-04-29 01:32:32,801 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:32,802 INFO   → 0 funding events found
+2026-04-29 01:32:32,802 INFO [421/800] G18NEwhNvSFQ  (AI-Content Creators)
+2026-04-29 01:32:33,729 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:33,730 INFO   → 0 funding events found
+2026-04-29 01:32:33,730 INFO [422/800] FZJhV695K6rZ  (AI-Content Creators)
+2026-04-29 01:32:34,711 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:34,712 INFO   → 0 funding events found
+2026-04-29 01:32:34,712 INFO [423/800] 3PjNjVmQFkPh  (AI-Content Creators)
+2026-04-29 01:32:35,737 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:35,737 INFO   → 0 funding events found
+2026-04-29 01:32:35,738 INFO [424/800] EAhEjMmTvc8s  (AI-Content Creators)
+2026-04-29 01:32:36,788 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:36,788 INFO   → 0 funding events found
+2026-04-29 01:32:36,789 INFO [425/800] 2cwRLnAqAKQd  (AI-Content Creators)
+2026-04-29 01:32:37,835 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:37,835 INFO   → 0 funding events found
+2026-04-29 01:32:37,835 INFO [426/800] 4tWEhBymGHsC  (AI-Content Creators)
+2026-04-29 01:32:39,083 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:39,084 INFO   → 0 funding events found
+2026-04-29 01:32:39,084 INFO [427/800] xYrbdj49APDx  (AI-Content Creators)
+2026-04-29 01:32:40,147 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:40,148 INFO   → 0 funding events found
+2026-04-29 01:32:40,149 INFO [428/800] HwfZG8nyrhLY  (AI-Content Creators)
+2026-04-29 01:32:41,100 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:41,100 INFO   → 0 funding events found
+2026-04-29 01:32:41,101 INFO [429/800] BCg47bPXXxMB  (AI-Content Creators)
+2026-04-29 01:32:42,120 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:42,120 INFO   → 0 funding events found
+2026-04-29 01:32:42,120 INFO [430/800] 3dkh3baPvarK  (AI-Content Creators)
+2026-04-29 01:32:43,110 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:43,110 INFO   → 0 funding events found
+2026-04-29 01:32:43,111 INFO [431/800] oBjmZr4WPqYV  (AI-Content Creators)
+2026-04-29 01:32:44,141 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:44,141 INFO   → 0 funding events found
+2026-04-29 01:32:44,141 INFO [432/800] 8y9pbN11vZkt  (AI-Content Creators)
+2026-04-29 01:32:45,219 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:45,219 INFO   → 0 funding events found
+2026-04-29 01:32:45,219 INFO [433/800] 5JzRjmLSy5YR  (AI-Content Creators)
+2026-04-29 01:32:46,255 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:46,255 INFO   → 0 funding events found
+2026-04-29 01:32:46,255 INFO [434/800] ErDuwuyPr4Zh  (AI-Content Creators)
+2026-04-29 01:32:47,336 INFO   100 sigs total, 0 before launch
+2026-04-29 01:32:47,336 INFO   → 0 funding events found
+2026-04-29 01:32:47,337 INFO [435/800] hgdjvbw2kGNS  (AI-Content Creators)
+2026-04-29 01:32:48,267 INFO   100 sigs total, 18 before launch
+2026-04-29 01:33:04,534 INFO   → 3 funding events found
+2026-04-29 01:33:04,535 INFO [436/800] 98NxMbbrMsqY  (AI-Content Creators)
+2026-04-29 01:33:05,662 INFO   100 sigs total, 0 before launch
+2026-04-29 01:33:05,663 INFO   → 0 funding events found
+2026-04-29 01:33:05,663 INFO [437/800] D78eitor9w71  (AI-Content Creators)
+2026-04-29 01:33:06,602 INFO   100 sigs total, 0 before launch
+2026-04-29 01:33:06,602 INFO   → 0 funding events found
+2026-04-29 01:33:06,603 INFO [438/800] GsvwzwXX1uoT  (AI-Content Creators)
+2026-04-29 01:33:07,616 INFO   100 sigs total, 0 before launch
+2026-04-29 01:33:07,616 INFO   → 0 funding events found
+2026-04-29 01:33:07,616 INFO [439/800] GZyXQBYb8x5d  (AI-Content Creators)
+2026-04-29 01:33:08,664 INFO   62 sigs total, 4 before launch
+2026-04-29 01:33:12,333 INFO   → 1 funding events found
+2026-04-29 01:33:12,334 INFO [440/800] 6vqkH9kf71U2  (AI-Content Creators)
+2026-04-29 01:33:13,518 INFO   58 sigs total, 11 before launch
+2026-04-29 01:33:23,021 INFO   → 5 funding events found
+2026-04-29 01:33:23,021 INFO [441/800] 7WrpDxEJVoWB  (AI-Content Creators)
+2026-04-29 01:33:23,908 INFO   100 sigs total, 0 before launch
+2026-04-29 01:33:23,909 INFO   → 0 funding events found
+2026-04-29 01:33:23,909 INFO [442/800] 4zTDeoD9Z8r3  (AI-Content Creators)
+2026-04-29 01:33:25,019 INFO   100 sigs total, 0 before launch
+2026-04-29 01:33:25,020 INFO   → 0 funding events found
+2026-04-29 01:33:25,021 INFO [443/800] ASp36Pv6nMXa  (AI-Content Creators)
+2026-04-29 01:33:25,950 INFO   100 sigs total, 0 before launch
+2026-04-29 01:33:25,950 INFO   → 0 funding events found
+2026-04-29 01:33:25,950 INFO [444/800] GQR3Jsp1sToq  (AI-Content Creators)
+2026-04-29 01:33:26,968 INFO   100 sigs total, 0 before launch
+2026-04-29 01:33:26,968 INFO   → 0 funding events found
+2026-04-29 01:33:26,969 INFO [445/800] 4MHkk8wfYdL4  (AI-Content Creators)
+2026-04-29 01:33:28,024 INFO   100 sigs total, 0 before launch
+2026-04-29 01:33:28,025 INFO   → 0 funding events found
+2026-04-29 01:33:28,025 INFO [446/800] 3FGNXFP7JEBM  (AI-Content Creators)
+2026-04-29 01:33:29,257 INFO   100 sigs total, 0 before launch
+2026-04-29 01:33:29,257 INFO   → 0 funding events found
+2026-04-29 01:33:29,257 INFO [447/800] DckuHibvzDHz  (AI-Content Creators)
+2026-04-29 01:33:30,147 INFO   100 sigs total, 0 before launch
+2026-04-29 01:33:30,147 INFO   → 0 funding events found
+2026-04-29 01:33:30,148 INFO [448/800] FDJ58pqvATaM  (AI-Content Creators)
+2026-04-29 01:33:31,164 INFO   100 sigs total, 0 before launch
+2026-04-29 01:33:31,164 INFO   → 0 funding events found
+2026-04-29 01:33:31,164 INFO [449/800] 9gMVs1jrzfPh  (AI-Content Creators)
+2026-04-29 01:33:32,212 INFO   100 sigs total, 0 before launch
+2026-04-29 01:33:32,212 INFO   → 0 funding events found
+2026-04-29 01:33:32,213 INFO [450/800] 36736dr6sepQ  (AI-Content Creators)
+2026-04-29 01:33:33,261 INFO   100 sigs total, 0 before launch
+2026-04-29 01:33:33,261 INFO   → 0 funding events found
+2026-04-29 01:33:33,268 INFO   [checkpoint] 450/800 wallets processed
+2026-04-29 01:33:33,269 INFO [451/800] 6CtGSoWqF9a5  (AI-Content Creators)
+2026-04-29 01:33:34,310 INFO   100 sigs total, 0 before launch
+2026-04-29 01:33:34,310 INFO   → 0 funding events found
+2026-04-29 01:33:34,311 INFO [452/800] 9GxAFM3Vs6tG  (AI-Content Creators)
+2026-04-29 01:33:35,360 INFO   100 sigs total, 0 before launch
+2026-04-29 01:33:35,361 INFO   → 0 funding events found
+2026-04-29 01:33:35,361 INFO [453/800] 7FrGH7DR3WhT  (AI-Content Creators)
+2026-04-29 01:33:36,407 INFO   100 sigs total, 0 before launch
+2026-04-29 01:33:36,407 INFO   → 0 funding events found
+2026-04-29 01:33:36,408 INFO [454/800] Dkf82fcm7UZJ  (AI-Content Creators)
+2026-04-29 01:33:37,456 INFO   100 sigs total, 0 before launch
+2026-04-29 01:33:37,456 INFO   → 0 funding events found
+2026-04-29 01:33:37,456 INFO [455/800] 6rJNTTFiP84F  (AI-Content Creators)
+2026-04-29 01:33:38,536 INFO   100 sigs total, 0 before launch
+2026-04-29 01:33:38,536 INFO   → 0 funding events found
+2026-04-29 01:33:38,536 INFO [456/800] DBaLt2Rz8ZNV  (AI-Content Creators)
+2026-04-29 01:33:39,696 INFO   100 sigs total, 10 before launch
+2026-04-29 01:33:48,810 INFO   → 3 funding events found
+2026-04-29 01:33:48,811 INFO [457/800] FKFFfALXsCRw  (AI-Content Creators)
+2026-04-29 01:33:49,859 INFO   100 sigs total, 0 before launch
+2026-04-29 01:33:49,860 INFO   → 0 funding events found
+2026-04-29 01:33:49,860 INFO [458/800] 4YrqY9YhNXWT  (AI-Content Creators)
+2026-04-29 01:33:50,904 INFO   100 sigs total, 0 before launch
+2026-04-29 01:33:50,904 INFO   → 0 funding events found
+2026-04-29 01:33:50,905 INFO [459/800] CH9z9tP56Xci  (AI-Content Creators)
+2026-04-29 01:33:51,956 INFO   70 sigs total, 2 before launch
+2026-04-29 01:33:54,053 INFO   → 1 funding events found
+2026-04-29 01:33:54,054 INFO [460/800] 9nKsRDajLM9J  (AI-Content Creators)
+2026-04-29 01:33:55,186 INFO   41 sigs total, 7 before launch
+2026-04-29 01:34:01,393 INFO   → 1 funding events found
+2026-04-29 01:34:01,394 INFO [461/800] EEhyHrEHKU7L  (AI-Content Creators)
+2026-04-29 01:34:02,464 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:02,464 INFO   → 0 funding events found
+2026-04-29 01:34:02,465 INFO [462/800] DzTexUz7pHx2  (AI-Content Creators)
+2026-04-29 01:34:04,039 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:04,039 INFO   → 0 funding events found
+2026-04-29 01:34:04,039 INFO [463/800] 9qcRZ5DKoEJK  (AI-Content Creators)
+2026-04-29 01:34:05,242 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:05,243 INFO   → 0 funding events found
+2026-04-29 01:34:05,243 INFO [464/800] FozcA19FTU12  (AI-Content Creators)
+2026-04-29 01:34:06,289 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:06,289 INFO   → 0 funding events found
+2026-04-29 01:34:06,289 INFO [465/800] 6zscAftqABCo  (AI-Content Creators)
+2026-04-29 01:34:07,318 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:07,318 INFO   → 0 funding events found
+2026-04-29 01:34:07,318 INFO [466/800] 3yisq6zj6YwQ  (AI-Content Creators)
+2026-04-29 01:34:08,337 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:08,337 INFO   → 0 funding events found
+2026-04-29 01:34:08,338 INFO [467/800] 2oqNZREVjvrU  (AI-Content Creators)
+2026-04-29 01:34:09,293 INFO   96 sigs total, 9 before launch
+2026-04-29 01:34:17,460 INFO   → 3 funding events found
+2026-04-29 01:34:17,461 INFO [468/800] 88sHmtJyZs9j  (AI-Content Creators)
+2026-04-29 01:34:18,323 INFO   60 sigs total, 2 before launch
+2026-04-29 01:34:20,228 INFO   → 1 funding events found
+2026-04-29 01:34:20,229 INFO [469/800] 4ZQs3dgqL4Vv  (AI-Content Creators)
+2026-04-29 01:34:21,264 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:21,264 INFO   → 0 funding events found
+2026-04-29 01:34:21,264 INFO [470/800] CYzNY4LcuptS  (AI-Content Creators)
+2026-04-29 01:34:22,400 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:22,400 INFO   → 0 funding events found
+2026-04-29 01:34:22,401 INFO [471/800] CLtvFm8NaCzX  (AI-Content Creators)
+2026-04-29 01:34:23,461 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:23,461 INFO   → 0 funding events found
+2026-04-29 01:34:23,462 INFO [472/800] 7MKYqDk644Vx  (AI-Content Creators)
+2026-04-29 01:34:24,489 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:24,489 INFO   → 0 funding events found
+2026-04-29 01:34:24,489 INFO [473/800] oXLMQeXtM6vu  (AI-Content Creators)
+2026-04-29 01:34:25,544 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:25,544 INFO   → 0 funding events found
+2026-04-29 01:34:25,545 INFO [474/800] 9ubBXwQoDar3  (AI-Content Creators)
+2026-04-29 01:34:26,565 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:26,565 INFO   → 0 funding events found
+2026-04-29 01:34:26,566 INFO [475/800] ARwGns2wfcfj  (AI-Content Creators)
+2026-04-29 01:34:28,151 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:28,151 INFO   → 0 funding events found
+2026-04-29 01:34:28,152 INFO [476/800] DLFCxELknyAP  (AI-Content Creators)
+2026-04-29 01:34:29,169 INFO   49 sigs total, 1 before launch
+2026-04-29 01:34:30,123 INFO   → 1 funding events found
+2026-04-29 01:34:30,124 INFO [477/800] 8z4QxCeeHWLE  (AI-Content Creators)
+2026-04-29 01:34:31,305 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:31,305 INFO   → 0 funding events found
+2026-04-29 01:34:31,306 INFO [478/800] GgnniFZryjQF  (AI-Content Creators)
+2026-04-29 01:34:32,278 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:32,278 INFO   → 0 funding events found
+2026-04-29 01:34:32,279 INFO [479/800] 5TkiHemYtZzC  (AI-Content Creators)
+2026-04-29 01:34:33,319 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:33,319 INFO   → 0 funding events found
+2026-04-29 01:34:33,320 INFO [480/800] CWMJLzLkcTr3  (AI-Content Creators)
+2026-04-29 01:34:34,319 INFO   62 sigs total, 3 before launch
+2026-04-29 01:34:37,105 INFO   → 2 funding events found
+2026-04-29 01:34:37,106 INFO [481/800] 88c2AhaYxSpn  (AI-Content Creators)
+2026-04-29 01:34:38,125 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:38,125 INFO   → 0 funding events found
+2026-04-29 01:34:38,126 INFO [482/800] 7bT2DVPBbUNN  (AI-Content Creators)
+2026-04-29 01:34:39,231 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:39,232 INFO   → 0 funding events found
+2026-04-29 01:34:39,232 INFO [483/800] oMeGBJj2PbJd  (AI-Content Creators)
+2026-04-29 01:34:40,247 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:40,248 INFO   → 0 funding events found
+2026-04-29 01:34:40,248 INFO [484/800] EHMd7AXAsobh  (AI-Content Creators)
+2026-04-29 01:34:41,266 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:41,267 INFO   → 0 funding events found
+2026-04-29 01:34:41,267 INFO [485/800] AwvA8yJeLq1n  (AI-Content Creators)
+2026-04-29 01:34:42,245 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:42,245 INFO   → 0 funding events found
+2026-04-29 01:34:42,245 INFO [486/800] 7mYq7sKTsFiL  (AI-Content Creators)
+2026-04-29 01:34:44,165 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:44,165 INFO   → 0 funding events found
+2026-04-29 01:34:44,166 INFO [487/800] 5ok2kffP9N3S  (AI-Content Creators)
+2026-04-29 01:34:45,262 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:45,262 INFO   → 0 funding events found
+2026-04-29 01:34:45,263 INFO [488/800] 9PZSzwptnJ9L  (AI-Content Creators)
+2026-04-29 01:34:46,331 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:46,331 INFO   → 0 funding events found
+2026-04-29 01:34:46,332 INFO [489/800] 3bAwNUXpMmPr  (AI-Content Creators)
+2026-04-29 01:34:47,770 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:47,770 INFO   → 0 funding events found
+2026-04-29 01:34:47,771 INFO [490/800] BKSSPFoYwisF  (AI-Content Creators)
+2026-04-29 01:34:48,854 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:48,854 INFO   → 0 funding events found
+2026-04-29 01:34:48,855 INFO [491/800] 3gAtyKm84SB7  (AI-Content Creators)
+2026-04-29 01:34:49,925 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:49,925 INFO   → 0 funding events found
+2026-04-29 01:34:49,926 INFO [492/800] 5X3nWNGvVbtw  (AI-Content Creators)
+2026-04-29 01:34:50,955 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:50,955 INFO   → 0 funding events found
+2026-04-29 01:34:50,955 INFO [493/800] BQEW55wj77yH  (AI-Content Creators)
+2026-04-29 01:34:52,080 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:52,080 INFO   → 0 funding events found
+2026-04-29 01:34:52,080 INFO [494/800] AtwotQFfkAr3  (AI-Content Creators)
+2026-04-29 01:34:53,186 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:53,187 INFO   → 0 funding events found
+2026-04-29 01:34:53,187 INFO [495/800] 9MqabdY5KEH8  (AI-Content Creators)
+2026-04-29 01:34:54,147 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:54,147 INFO   → 0 funding events found
+2026-04-29 01:34:54,148 INFO [496/800] 6p9ug9YXp96A  (AI-Content Creators)
+2026-04-29 01:34:55,365 INFO   100 sigs total, 0 before launch
+2026-04-29 01:34:55,366 INFO   → 0 funding events found
+2026-04-29 01:34:55,366 INFO [497/800] 3o3f6j2RnExj  (AI-Content Creators)
+2026-04-29 01:34:56,311 INFO   100 sigs total, 13 before launch
+2026-04-29 01:35:08,745 INFO   → 0 funding events found
+2026-04-29 01:35:08,746 INFO [498/800] 3ZBFFnMm1y4P  (AI-Content Creators)
+2026-04-29 01:35:10,313 INFO   100 sigs total, 0 before launch
+2026-04-29 01:35:10,313 INFO   → 0 funding events found
+2026-04-29 01:35:10,314 INFO [499/800] FkBDZkbFoGiu  (AI-Content Creators)
+2026-04-29 01:35:11,474 INFO   71 sigs total, 13 before launch
+2026-04-29 01:35:23,507 INFO   → 1 funding events found
+2026-04-29 01:35:23,508 INFO [500/800] G5zqW8spYPq5  (AI-Content Creators)
+2026-04-29 01:35:24,571 INFO   100 sigs total, 0 before launch
+2026-04-29 01:35:24,572 INFO   → 0 funding events found
+2026-04-29 01:35:24,573 INFO   [checkpoint] 500/800 wallets processed
+2026-04-29 01:35:24,574 INFO [501/800] BYiN6CBq5Ey3  (AI-Content Creators)
+2026-04-29 01:35:26,218 INFO   100 sigs total, 0 before launch
+2026-04-29 01:35:26,220 INFO   → 0 funding events found
+2026-04-29 01:35:26,221 INFO [502/800] 7rrHRn7vqwkg  (AI-Content Creators)
+2026-04-29 01:35:27,239 INFO   94 sigs total, 17 before launch
+2026-04-29 01:35:43,021 INFO   → 1 funding events found
+2026-04-29 01:35:43,021 INFO [503/800] HyMs8dTk91eP  (AI-Content Creators)
+2026-04-29 01:35:43,876 INFO   39 sigs total, 5 before launch
+2026-04-29 01:35:49,079 INFO   → 1 funding events found
+2026-04-29 01:35:49,079 INFO [504/800] Djm6UxmCEqRJ  (AI-Content Creators)
+2026-04-29 01:35:50,271 INFO   100 sigs total, 0 before launch
+2026-04-29 01:35:50,271 INFO   → 0 funding events found
+2026-04-29 01:35:50,272 INFO [505/800] AE8YLtMys4iW  (AI-Content Creators)
+2026-04-29 01:35:51,287 INFO   100 sigs total, 0 before launch
+2026-04-29 01:35:51,287 INFO   → 0 funding events found
+2026-04-29 01:35:51,288 INFO [506/800] 77HHAfUE38Up  (AI-Content Creators)
+2026-04-29 01:35:52,312 INFO   100 sigs total, 0 before launch
+2026-04-29 01:35:52,313 INFO   → 0 funding events found
+2026-04-29 01:35:52,313 INFO [507/800] E6pjjBR31347  (AI-Content Creators)
+2026-04-29 01:35:53,308 INFO   100 sigs total, 0 before launch
+2026-04-29 01:35:53,308 INFO   → 0 funding events found
+2026-04-29 01:35:53,308 INFO [508/800] 24KRjrfhQhpX  (AI-Content Creators)
+2026-04-29 01:35:54,336 INFO   100 sigs total, 0 before launch
+2026-04-29 01:35:54,336 INFO   → 0 funding events found
+2026-04-29 01:35:54,337 INFO [509/800] 9L9SoeC8s5cd  (AI-Content Creators)
+2026-04-29 01:35:55,373 INFO   100 sigs total, 0 before launch
+2026-04-29 01:35:55,373 INFO   → 0 funding events found
+2026-04-29 01:35:55,374 INFO [510/800] Eku6ocqxAXwk  (AI-Content Creators)
+2026-04-29 01:35:56,507 INFO   100 sigs total, 0 before launch
+2026-04-29 01:35:56,507 INFO   → 0 funding events found
+2026-04-29 01:35:56,508 INFO [511/800] 4uZjkHabXekV  (AI-Content Creators)
+2026-04-29 01:35:57,444 INFO   49 sigs total, 2 before launch
+2026-04-29 01:35:59,412 INFO   → 1 funding events found
+2026-04-29 01:35:59,413 INFO [512/800] GLaFFSYNAs3f  (AI-Content Creators)
+2026-04-29 01:36:00,720 INFO   100 sigs total, 0 before launch
+2026-04-29 01:36:00,720 INFO   → 0 funding events found
+2026-04-29 01:36:00,721 INFO [513/800] 8th62fBj9fak  (AI-Content Creators)
+2026-04-29 01:36:01,698 INFO   100 sigs total, 0 before launch
+2026-04-29 01:36:01,698 INFO   → 0 funding events found
+2026-04-29 01:36:01,698 INFO [514/800] FjrDuk4kpu4d  (AI-Content Creators)
+2026-04-29 01:36:02,707 INFO   100 sigs total, 0 before launch
+2026-04-29 01:36:02,707 INFO   → 0 funding events found
+2026-04-29 01:36:02,707 INFO [515/800] D376vapforH7  (AI-Content Creators)
+2026-04-29 01:36:04,143 INFO   100 sigs total, 0 before launch
+2026-04-29 01:36:04,144 INFO   → 0 funding events found
+2026-04-29 01:36:04,144 INFO [516/800] Nb2Jea6v6goS  (AI-Content Creators)
+2026-04-29 01:36:05,257 INFO   100 sigs total, 0 before launch
+2026-04-29 01:36:05,258 INFO   → 0 funding events found
+2026-04-29 01:36:05,258 INFO [517/800] 98GwcY3qXhqR  (AI-Content Creators)
+2026-04-29 01:36:06,259 INFO   100 sigs total, 0 before launch
+2026-04-29 01:36:06,259 INFO   → 0 funding events found
+2026-04-29 01:36:06,260 INFO [518/800] D4BesstLWv3P  (AI-Content Creators)
+2026-04-29 01:36:07,284 INFO   51 sigs total, 5 before launch
+2026-04-29 01:36:12,065 INFO   → 1 funding events found
+2026-04-29 01:36:12,066 INFO [519/800] 9ufdoSPpWXnu  (AI-Content Creators)
+2026-04-29 01:36:13,040 INFO   100 sigs total, 0 before launch
+2026-04-29 01:36:13,041 INFO   → 0 funding events found
+2026-04-29 01:36:13,041 INFO [520/800] B2mpX5cwCnSp  (AI-Content Creators)
+2026-04-29 01:36:14,082 INFO   100 sigs total, 0 before launch
+2026-04-29 01:36:14,082 INFO   → 0 funding events found
+2026-04-29 01:36:14,082 INFO [521/800] AZ8uytQWayfu  (AI-Content Creators)
+2026-04-29 01:36:15,118 INFO   100 sigs total, 0 before launch
+2026-04-29 01:36:15,118 INFO   → 0 funding events found
+2026-04-29 01:36:15,119 INFO [522/800] DMnru2wNXQfE  (AI-Content Creators)
+2026-04-29 01:36:16,167 INFO   100 sigs total, 0 before launch
+2026-04-29 01:36:16,167 INFO   → 0 funding events found
+2026-04-29 01:36:16,168 INFO [523/800] GN1Cpsio1ckg  (AI-Content Creators)
+2026-04-29 01:36:17,299 INFO   100 sigs total, 0 before launch
+2026-04-29 01:36:17,299 INFO   → 0 funding events found
+2026-04-29 01:36:17,299 INFO [524/800] 4kgBPtqVuhf3  (AI-Content Creators)
+2026-04-29 01:36:18,235 INFO   43 sigs total, 2 before launch
+2026-04-29 01:36:19,937 INFO   → 1 funding events found
+2026-04-29 01:36:19,937 INFO [525/800] H7N4WLT6Y8Kc  (AI-Content Creators)
+2026-04-29 01:36:20,894 INFO   100 sigs total, 0 before launch
+2026-04-29 01:36:20,894 INFO   → 0 funding events found
+2026-04-29 01:36:20,895 INFO [526/800] 85FaLiPUNM19  (AI-Content Creators)
+2026-04-29 01:36:21,940 INFO   100 sigs total, 0 before launch
+2026-04-29 01:36:21,941 INFO   → 0 funding events found
+2026-04-29 01:36:21,941 INFO [527/800] D9fssWnrfini  (AI-Content Creators)
+2026-04-29 01:36:22,994 INFO   100 sigs total, 0 before launch
+2026-04-29 01:36:22,995 INFO   → 0 funding events found
+2026-04-29 01:36:22,995 INFO [528/800] 9QCUFgbPtUvz  (AI-Content Creators)
+2026-04-29 01:36:24,013 INFO   100 sigs total, 42 before launch
+2026-04-29 01:37:07,484 INFO   → 20 funding events found
+2026-04-29 01:37:07,484 INFO [529/800] CbnDb33jTuXg  (AI-Content Creators)
+2026-04-29 01:37:08,537 INFO   100 sigs total, 0 before launch
+2026-04-29 01:37:08,537 INFO   → 0 funding events found
+2026-04-29 01:37:08,538 INFO [530/800] 6iUDoZFoyzJ9  (AI-Content Creators)
+2026-04-29 01:37:09,689 INFO   100 sigs total, 0 before launch
+2026-04-29 01:37:09,689 INFO   → 0 funding events found
+2026-04-29 01:37:09,689 INFO [531/800] 5yExE8mXYHu5  (AI-Content Creators)
+2026-04-29 01:37:10,861 INFO   100 sigs total, 0 before launch
+2026-04-29 01:37:10,861 INFO   → 0 funding events found
+2026-04-29 01:37:10,861 INFO [532/800] HWxJjTjeoQ6w  (AI-Content Creators)
+2026-04-29 01:37:11,800 INFO   100 sigs total, 0 before launch
+2026-04-29 01:37:11,801 INFO   → 0 funding events found
+2026-04-29 01:37:11,801 INFO [533/800] 9NtS86rsEUnu  (AI-Content Creators)
+2026-04-29 01:37:12,731 INFO   100 sigs total, 0 before launch
+2026-04-29 01:37:12,732 INFO   → 0 funding events found
+2026-04-29 01:37:12,732 INFO [534/800] DEup955fKJ1P  (AI-Content Creators)
+2026-04-29 01:37:13,767 INFO   100 sigs total, 0 before launch
+2026-04-29 01:37:13,768 INFO   → 0 funding events found
+2026-04-29 01:37:13,768 INFO [535/800] 2QUYPTuW73Rw  (AI-Content Creators)
+2026-04-29 01:37:14,822 INFO   100 sigs total, 0 before launch
+2026-04-29 01:37:14,822 INFO   → 0 funding events found
+2026-04-29 01:37:14,823 INFO [536/800] FG4Vhnerzhgu  (AI-Content Creators)
+2026-04-29 01:37:15,928 INFO   100 sigs total, 0 before launch
+2026-04-29 01:37:15,928 INFO   → 0 funding events found
+2026-04-29 01:37:15,929 INFO [537/800] 7YSy3dnrcABB  (AI-Content Creators)
+2026-04-29 01:37:16,916 INFO   100 sigs total, 0 before launch
+2026-04-29 01:37:16,916 INFO   → 0 funding events found
+2026-04-29 01:37:16,917 INFO [538/800] ES8sQoWw3LT4  (AI-Content Creators)
+2026-04-29 01:37:17,993 INFO   100 sigs total, 0 before launch
+2026-04-29 01:37:17,993 INFO   → 0 funding events found
+2026-04-29 01:37:17,994 INFO [539/800] H58LqLRT1DPS  (AI-Content Creators)
+2026-04-29 01:37:19,012 INFO   100 sigs total, 0 before launch
+2026-04-29 01:37:19,012 INFO   → 0 funding events found
+2026-04-29 01:37:19,013 INFO [540/800] F1NJLv1sTtVi  (AI-Content Creators)
+2026-04-29 01:37:20,197 INFO   71 sigs total, 2 before launch
+2026-04-29 01:37:22,207 INFO   → 1 funding events found
+2026-04-29 01:37:22,208 INFO [541/800] 4qv2qRSYkBDD  (AI-Content Creators)
+2026-04-29 01:37:23,211 INFO   100 sigs total, 0 before launch
+2026-04-29 01:37:23,211 INFO   → 0 funding events found
+2026-04-29 01:37:23,212 INFO [542/800] EoaAhvQS4Xcw  (AI-Content Creators)
+2026-04-29 01:37:24,292 INFO   88 sigs total, 2 before launch
+2026-04-29 01:37:26,379 INFO   → 1 funding events found
+2026-04-29 01:37:26,379 INFO [543/800] BLGjDVeWUrb1  (AI-Content Creators)
+2026-04-29 01:37:27,403 INFO   100 sigs total, 0 before launch
+2026-04-29 01:37:27,403 INFO   → 0 funding events found
+2026-04-29 01:37:27,403 INFO [544/800] DL5VUQ5a2GDE  (AI-Content Creators)
+2026-04-29 01:37:28,417 INFO   100 sigs total, 0 before launch
+2026-04-29 01:37:28,417 INFO   → 0 funding events found
+2026-04-29 01:37:28,418 INFO [545/800] AD9opoMT8zR5  (AI-Content Creators)
+2026-04-29 01:37:29,498 INFO   100 sigs total, 0 before launch
+2026-04-29 01:37:29,499 INFO   → 0 funding events found
+2026-04-29 01:37:29,499 INFO [546/800] 6AVqxdN6987h  (AI-Content Creators)
+2026-04-29 01:37:30,518 INFO   100 sigs total, 25 before launch
+2026-04-29 01:37:55,826 INFO   → 6 funding events found
+2026-04-29 01:37:55,827 INFO [547/800] D83oAnHvG5Vv  (AI-Content Creators)
+2026-04-29 01:37:56,557 INFO   100 sigs total, 0 before launch
+2026-04-29 01:37:56,558 INFO   → 0 funding events found
+2026-04-29 01:37:56,558 INFO [548/800] FRZogr6PXiTx  (AI-Content Creators)
+2026-04-29 01:37:57,312 INFO   100 sigs total, 0 before launch
+2026-04-29 01:37:57,312 INFO   → 0 funding events found
+2026-04-29 01:37:57,312 INFO [549/800] R4FDE7pxPJoY  (AI-Content Creators)
+2026-04-29 01:37:58,253 INFO   100 sigs total, 0 before launch
+2026-04-29 01:37:58,253 INFO   → 0 funding events found
+2026-04-29 01:37:58,254 INFO [550/800] 8dEbLMT7UTCH  (AI-Content Creators)
+2026-04-29 01:37:58,998 INFO   100 sigs total, 0 before launch
+2026-04-29 01:37:58,999 INFO   → 0 funding events found
+2026-04-29 01:37:58,999 INFO   [checkpoint] 550/800 wallets processed
+2026-04-29 01:37:58,999 INFO [551/800] 3W66YvFufnwu  (AI-Content Creators)
+2026-04-29 01:37:59,954 INFO   100 sigs total, 4 before launch
+2026-04-29 01:38:03,192 INFO   → 1 funding events found
+2026-04-29 01:38:03,192 INFO [552/800] 46dyMtdwUVua  (AI-Content Creators)
+2026-04-29 01:38:03,930 INFO   100 sigs total, 0 before launch
+2026-04-29 01:38:03,930 INFO   → 0 funding events found
+2026-04-29 01:38:03,931 INFO [553/800] HzYzbBSaKUYQ  (AI-Content Creators)
+2026-04-29 01:38:05,116 INFO   100 sigs total, 0 before launch
+2026-04-29 01:38:05,116 INFO   → 0 funding events found
+2026-04-29 01:38:05,117 INFO [554/800] 2gMqZ2bMT8xK  (AI-Content Creators)
+2026-04-29 01:38:06,130 INFO   100 sigs total, 0 before launch
+2026-04-29 01:38:06,130 INFO   → 0 funding events found
+2026-04-29 01:38:06,131 INFO [555/800] ER32CXZr9g68  (AI-Content Creators)
+2026-04-29 01:38:07,113 INFO   77 sigs total, 2 before launch
+2026-04-29 01:38:09,206 INFO   → 1 funding events found
+2026-04-29 01:38:09,207 INFO [556/800] 4CHoCkxXNrL4  (AI-Content Creators)
+2026-04-29 01:38:11,038 INFO   100 sigs total, 0 before launch
+2026-04-29 01:38:11,038 INFO   → 0 funding events found
+2026-04-29 01:38:11,039 INFO [557/800] FMKVme3QanvU  (AI-Content Creators)
+2026-04-29 01:38:11,828 INFO   100 sigs total, 0 before launch
+2026-04-29 01:38:11,828 INFO   → 0 funding events found
+2026-04-29 01:38:11,829 INFO [558/800] DmTHPjmnUn4N  (AI-Content Creators)
+2026-04-29 01:38:12,746 INFO   100 sigs total, 30 before launch
+2026-04-29 01:38:42,709 INFO   → 7 funding events found
+2026-04-29 01:38:42,711 INFO [559/800] FzKXTDZXtnQs  (AI-Content Creators)
+2026-04-29 01:38:43,457 INFO   100 sigs total, 1 before launch
+2026-04-29 01:38:44,405 INFO   → 0 funding events found
+2026-04-29 01:38:44,405 INFO [560/800] ATumtwhJKHNJ  (AI-Content Creators)
+2026-04-29 01:38:45,528 INFO   100 sigs total, 0 before launch
+2026-04-29 01:38:45,528 INFO   → 0 funding events found
+2026-04-29 01:38:45,528 INFO [561/800] F1si7VZguPwd  (AI-Content Creators)
+2026-04-29 01:38:46,574 INFO   100 sigs total, 0 before launch
+2026-04-29 01:38:46,574 INFO   → 0 funding events found
+2026-04-29 01:38:46,575 INFO [562/800] AQwLTKu857Sm  (AI-Content Creators)
+2026-04-29 01:38:47,433 INFO   100 sigs total, 0 before launch
+2026-04-29 01:38:47,433 INFO   → 0 funding events found
+2026-04-29 01:38:47,434 INFO [563/800] F6fnaPMdy2xJ  (AI-Content Creators)
+2026-04-29 01:38:48,506 INFO   100 sigs total, 0 before launch
+2026-04-29 01:38:48,507 INFO   → 0 funding events found
+2026-04-29 01:38:48,507 INFO [564/800] 9tmVrmzFTdFr  (AI-Content Creators)
+2026-04-29 01:38:49,538 INFO   100 sigs total, 0 before launch
+2026-04-29 01:38:49,538 INFO   → 0 funding events found
+2026-04-29 01:38:49,538 INFO [565/800] 6EuQrj8NbhDZ  (AI-Content Creators)
+2026-04-29 01:38:50,589 INFO   100 sigs total, 0 before launch
+2026-04-29 01:38:50,589 INFO   → 0 funding events found
+2026-04-29 01:38:50,590 INFO [566/800] H7kz9mBmLYoX  (AI-Content Creators)
+2026-04-29 01:38:51,628 INFO   100 sigs total, 0 before launch
+2026-04-29 01:38:51,628 INFO   → 0 funding events found
+2026-04-29 01:38:51,628 INFO [567/800] 3SXh65PdsS7C  (AI-Content Creators)
+2026-04-29 01:38:52,544 INFO   100 sigs total, 0 before launch
+2026-04-29 01:38:52,544 INFO   → 0 funding events found
+2026-04-29 01:38:52,545 INFO [568/800] 9D8c2vUVGZx2  (AI-Content Creators)
+2026-04-29 01:38:53,317 INFO   100 sigs total, 0 before launch
+2026-04-29 01:38:53,317 INFO   → 0 funding events found
+2026-04-29 01:38:53,317 INFO [569/800] h7qzNdaBM8vJ  (AI-Content Creators)
+2026-04-29 01:38:54,249 INFO   54 sigs total, 2 before launch
+2026-04-29 01:38:55,820 INFO   → 1 funding events found
+2026-04-29 01:38:55,820 INFO [570/800] BH2M74jUiZ3g  (AI-Content Creators)
+2026-04-29 01:38:56,743 INFO   100 sigs total, 0 before launch
+2026-04-29 01:38:56,743 INFO   → 0 funding events found
+2026-04-29 01:38:56,744 INFO [571/800] 9QvkTX37tD1L  (AI-Content Creators)
+2026-04-29 01:38:57,826 INFO   100 sigs total, 0 before launch
+2026-04-29 01:38:57,826 INFO   → 0 funding events found
+2026-04-29 01:38:57,827 INFO [572/800] GqspRgrEjudx  (AI-Content Creators)
+2026-04-29 01:38:58,834 INFO   100 sigs total, 0 before launch
+2026-04-29 01:38:58,834 INFO   → 0 funding events found
+2026-04-29 01:38:58,835 INFO [573/800] FsUkCHR5ommq  (AI-Content Creators)
+2026-04-29 01:38:59,685 INFO   96 sigs total, 2 before launch
+2026-04-29 01:39:01,591 INFO   → 1 funding events found
+2026-04-29 01:39:01,591 INFO [574/800] XQevK6SsQZ8B  (AI-Content Creators)
+2026-04-29 01:39:02,640 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:02,640 INFO   → 0 funding events found
+2026-04-29 01:39:02,640 INFO [575/800] 9hgfwEHm7rqs  (AI-Content Creators)
+2026-04-29 01:39:03,684 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:03,684 INFO   → 0 funding events found
+2026-04-29 01:39:03,685 INFO [576/800] EodqEh35NTLX  (AI-Content Creators)
+2026-04-29 01:39:04,843 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:04,844 INFO   → 0 funding events found
+2026-04-29 01:39:04,844 INFO [577/800] 3AeitWVTUG32  (AI-Content Creators)
+2026-04-29 01:39:05,978 INFO   100 sigs total, 19 before launch
+2026-04-29 01:39:23,941 INFO   → 3 funding events found
+2026-04-29 01:39:23,942 INFO [578/800] BP11rR6iGZE4  (AI-Content Creators)
+2026-04-29 01:39:24,862 INFO   71 sigs total, 5 before launch
+2026-04-29 01:39:30,798 INFO   → 1 funding events found
+2026-04-29 01:39:30,798 INFO [579/800] 4nVxNrQKVtx5  (AI-Content Creators)
+2026-04-29 01:39:31,551 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:31,551 INFO   → 0 funding events found
+2026-04-29 01:39:31,552 INFO [580/800] 5A6kgHEGhJvK  (AI-Content Creators)
+2026-04-29 01:39:32,629 INFO   57 sigs total, 2 before launch
+2026-04-29 01:39:34,694 INFO   → 1 funding events found
+2026-04-29 01:39:34,695 INFO [581/800] 8y6KvdjYnyXM  (AI-Content Creators)
+2026-04-29 01:39:35,745 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:35,746 INFO   → 0 funding events found
+2026-04-29 01:39:35,746 INFO [582/800] 9JLxbf939KnU  (AI-Content Creators)
+2026-04-29 01:39:36,794 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:36,794 INFO   → 0 funding events found
+2026-04-29 01:39:36,794 INFO [583/800] 4KzoCpbF5oty  (AI-Content Creators)
+2026-04-29 01:39:37,991 INFO   58 sigs total, 2 before launch
+2026-04-29 01:39:39,510 INFO   → 1 funding events found
+2026-04-29 01:39:39,510 INFO [584/800] Dgak1jbnCBSy  (AI-Content Creators)
+2026-04-29 01:39:40,463 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:40,464 INFO   → 0 funding events found
+2026-04-29 01:39:40,464 INFO [585/800] Cdhq3Mvsi6GP  (AI-Content Creators)
+2026-04-29 01:39:41,229 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:41,230 INFO   → 0 funding events found
+2026-04-29 01:39:41,230 INFO [586/800] 7uqeUTp9PSve  (AI-Content Creators)
+2026-04-29 01:39:42,059 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:42,060 INFO   → 0 funding events found
+2026-04-29 01:39:42,060 INFO [587/800] CRQNLFQnA2zK  (AI-Content Creators)
+2026-04-29 01:39:42,960 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:42,960 INFO   → 0 funding events found
+2026-04-29 01:39:42,961 INFO [588/800] DbuSe5eWcgUg  (AI-Content Creators)
+2026-04-29 01:39:43,712 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:43,712 INFO   → 0 funding events found
+2026-04-29 01:39:43,713 INFO [589/800] 7FF28YGtuzeb  (AI-Content Creators)
+2026-04-29 01:39:44,852 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:44,852 INFO   → 0 funding events found
+2026-04-29 01:39:44,853 INFO [590/800] EpX7skvY3s6q  (AI-Content Creators)
+2026-04-29 01:39:45,911 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:45,912 INFO   → 0 funding events found
+2026-04-29 01:39:45,912 INFO [591/800] 8CVwX85JMyS4  (AI-Content Creators)
+2026-04-29 01:39:46,758 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:46,759 INFO   → 0 funding events found
+2026-04-29 01:39:46,759 INFO [592/800] EVUoMgFV3vNN  (AI-Content Creators)
+2026-04-29 01:39:47,831 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:47,831 INFO   → 0 funding events found
+2026-04-29 01:39:47,832 INFO [593/800] 8UXTZc81FZVd  (AI-Content Creators)
+2026-04-29 01:39:48,861 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:48,862 INFO   → 0 funding events found
+2026-04-29 01:39:48,862 INFO [594/800] Fpe8K1AHcHvD  (AI-Content Creators)
+2026-04-29 01:39:49,952 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:49,953 INFO   → 0 funding events found
+2026-04-29 01:39:49,954 INFO [595/800] 5NRQJF4yhkX1  (AI-Content Creators)
+2026-04-29 01:39:50,982 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:50,982 INFO   → 0 funding events found
+2026-04-29 01:39:50,983 INFO [596/800] FpgyaEYuvJfC  (AI-Content Creators)
+2026-04-29 01:39:52,056 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:52,057 INFO   → 0 funding events found
+2026-04-29 01:39:52,057 INFO [597/800] 2Yuryzu1crNP  (AI-Content Creators)
+2026-04-29 01:39:53,342 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:53,343 INFO   → 0 funding events found
+2026-04-29 01:39:53,344 INFO [598/800] CYE6L758e39n  (AI-Content Creators)
+2026-04-29 01:39:54,193 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:54,193 INFO   → 0 funding events found
+2026-04-29 01:39:54,194 INFO [599/800] Hsiic6cxrFxE  (AI-Content Creators)
+2026-04-29 01:39:55,183 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:55,183 INFO   → 0 funding events found
+2026-04-29 01:39:55,183 INFO [600/800] 4NLTQpxyxZzt  (AI-Content Creators)
+2026-04-29 01:39:56,401 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:56,401 INFO   → 0 funding events found
+2026-04-29 01:39:56,404 INFO   [checkpoint] 600/800 wallets processed
+2026-04-29 01:39:56,404 INFO [601/800] 8MRMmhqneNNR  (Organic Creators)
+2026-04-29 01:39:57,494 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:57,496 INFO   → 0 funding events found
+2026-04-29 01:39:57,497 INFO [602/800] Ad9JYsyaxewL  (Organic Creators)
+2026-04-29 01:39:58,968 INFO   100 sigs total, 0 before launch
+2026-04-29 01:39:58,968 INFO   → 0 funding events found
+2026-04-29 01:39:58,969 INFO [603/800] 9doWvhKCpstP  (Organic Creators)
+2026-04-29 01:40:00,057 INFO   100 sigs total, 9 before launch
+2026-04-29 01:40:09,569 INFO   → 3 funding events found
+2026-04-29 01:40:09,571 INFO [604/800] 3TDeQ8UiVj2x  (Organic Creators)
+2026-04-29 01:40:10,368 INFO   100 sigs total, 0 before launch
+2026-04-29 01:40:10,369 INFO   → 0 funding events found
+2026-04-29 01:40:10,370 INFO [605/800] 3TVG5xCnpCv9  (Organic Creators)
+2026-04-29 01:40:11,511 INFO   100 sigs total, 0 before launch
+2026-04-29 01:40:11,512 INFO   → 0 funding events found
+2026-04-29 01:40:11,512 INFO [606/800] 85ZKL3oCVGN5  (Organic Creators)
+2026-04-29 01:40:12,399 INFO   100 sigs total, 0 before launch
+2026-04-29 01:40:12,399 INFO   → 0 funding events found
+2026-04-29 01:40:12,400 INFO [607/800] AhC1zfYnsZdz  (Organic Creators)
+2026-04-29 01:40:13,398 INFO   100 sigs total, 0 before launch
+2026-04-29 01:40:13,398 INFO   → 0 funding events found
+2026-04-29 01:40:13,399 INFO [608/800] D4EnA5zs2j87  (Organic Creators)
+2026-04-29 01:40:14,529 INFO   100 sigs total, 0 before launch
+2026-04-29 01:40:14,531 INFO   → 0 funding events found
+2026-04-29 01:40:14,533 INFO [609/800] 61bFSy7xHx3v  (Organic Creators)
+2026-04-29 01:40:15,475 INFO   100 sigs total, 0 before launch
+2026-04-29 01:40:15,475 INFO   → 0 funding events found
+2026-04-29 01:40:15,476 INFO [610/800] CER7t34j5SxE  (Organic Creators)
+2026-04-29 01:40:16,219 INFO   100 sigs total, 0 before launch
+2026-04-29 01:40:16,220 INFO   → 0 funding events found
+2026-04-29 01:40:16,220 INFO [611/800] BciqNCWChKuq  (Organic Creators)
+2026-04-29 01:40:17,171 INFO   100 sigs total, 0 before launch
+2026-04-29 01:40:17,171 INFO   → 0 funding events found
+2026-04-29 01:40:17,172 INFO [612/800] HYc7sggvYn3q  (Organic Creators)
+2026-04-29 01:40:17,919 INFO   100 sigs total, 0 before launch
+2026-04-29 01:40:17,920 INFO   → 0 funding events found
+2026-04-29 01:40:17,921 INFO [613/800] BT9pvk9bPz37  (Organic Creators)
+2026-04-29 01:40:18,741 INFO   100 sigs total, 0 before launch
+2026-04-29 01:40:18,741 INFO   → 0 funding events found
+2026-04-29 01:40:18,742 INFO [614/800] FKgYfohUzrut  (Organic Creators)
+2026-04-29 01:40:19,679 INFO   100 sigs total, 0 before launch
+2026-04-29 01:40:19,680 INFO   → 0 funding events found
+2026-04-29 01:40:19,680 INFO [615/800] F3uyxgG4vyN9  (Organic Creators)
+2026-04-29 01:40:20,517 INFO   100 sigs total, 0 before launch
+2026-04-29 01:40:20,517 INFO   → 0 funding events found
+2026-04-29 01:40:20,518 INFO [616/800] 8e6s7dUdCiwE  (Organic Creators)
+2026-04-29 01:40:21,566 INFO   100 sigs total, 0 before launch
+2026-04-29 01:40:21,571 INFO   → 0 funding events found
+2026-04-29 01:40:21,611 INFO [617/800] FDhCHotrSgRp  (Organic Creators)
+2026-04-29 01:40:22,478 INFO   100 sigs total, 0 before launch
+2026-04-29 01:40:22,478 INFO   → 0 funding events found
+2026-04-29 01:40:22,478 INFO [618/800] DmiMg428rMBZ  (Organic Creators)
+2026-04-29 01:40:23,467 INFO   100 sigs total, 0 before launch
+2026-04-29 01:40:23,467 INFO   → 0 funding events found
+2026-04-29 01:40:23,467 INFO [619/800] FJgvj1CktTgE  (Organic Creators)
+2026-04-29 01:40:24,710 INFO   100 sigs total, 0 before launch
+2026-04-29 01:40:24,711 INFO   → 0 funding events found
+2026-04-29 01:40:24,711 INFO [620/800] 5rvhP8QPirY1  (Organic Creators)
+2026-04-29 01:40:25,758 INFO   100 sigs total, 0 before launch
+2026-04-29 01:40:25,758 INFO   → 0 funding events found
+2026-04-29 01:40:25,758 INFO [621/800] GSWLaajJxrwD  (Organic Creators)
+2026-04-29 01:40:26,633 INFO   87 sigs total, 35 before launch
+2026-04-29 01:40:59,378 INFO   → 11 funding events found
+2026-04-29 01:40:59,380 INFO [622/800] FxQJt2YcDyUu  (Organic Creators)
+2026-04-29 01:41:00,228 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:00,228 INFO   → 0 funding events found
+2026-04-29 01:41:00,229 INFO [623/800] 3DQ2ungDvKud  (Organic Creators)
+2026-04-29 01:41:01,095 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:01,095 INFO   → 0 funding events found
+2026-04-29 01:41:01,095 INFO [624/800] EFTrYJgzb6a5  (Organic Creators)
+2026-04-29 01:41:01,834 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:01,834 INFO   → 0 funding events found
+2026-04-29 01:41:01,835 INFO [625/800] 2Y83qLVjHxcB  (Organic Creators)
+2026-04-29 01:41:03,201 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:03,202 INFO   → 0 funding events found
+2026-04-29 01:41:03,202 INFO [626/800] 4mWWWSuHFDLM  (Organic Creators)
+2026-04-29 01:41:04,246 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:04,246 INFO   → 0 funding events found
+2026-04-29 01:41:04,247 INFO [627/800] 4oL3zMtwGtn1  (Organic Creators)
+2026-04-29 01:41:05,351 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:05,352 INFO   → 0 funding events found
+2026-04-29 01:41:05,352 INFO [628/800] TSjszL9uSXNQ  (Organic Creators)
+2026-04-29 01:41:06,356 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:06,357 INFO   → 0 funding events found
+2026-04-29 01:41:06,358 INFO [629/800] BRtL4mhXKCWp  (Organic Creators)
+2026-04-29 01:41:07,367 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:07,367 INFO   → 0 funding events found
+2026-04-29 01:41:07,368 INFO [630/800] 3URnnJKdG8eT  (Organic Creators)
+2026-04-29 01:41:08,374 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:08,374 INFO   → 0 funding events found
+2026-04-29 01:41:08,375 INFO [631/800] 7z1N5bj29wZG  (Organic Creators)
+2026-04-29 01:41:09,443 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:09,444 INFO   → 0 funding events found
+2026-04-29 01:41:09,444 INFO [632/800] 8z6HFswehCeN  (Organic Creators)
+2026-04-29 01:41:10,464 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:10,465 INFO   → 0 funding events found
+2026-04-29 01:41:10,465 INFO [633/800] 5CtaamCHVydK  (Organic Creators)
+2026-04-29 01:41:11,511 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:11,512 INFO   → 0 funding events found
+2026-04-29 01:41:11,513 INFO [634/800] FFXJQWmphD4B  (Organic Creators)
+2026-04-29 01:41:12,559 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:12,559 INFO   → 0 funding events found
+2026-04-29 01:41:12,560 INFO [635/800] 9pNrBofGxFK5  (Organic Creators)
+2026-04-29 01:41:13,636 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:13,637 INFO   → 0 funding events found
+2026-04-29 01:41:13,637 INFO [636/800] 9LbZiTCSdmym  (Organic Creators)
+2026-04-29 01:41:14,765 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:14,765 INFO   → 0 funding events found
+2026-04-29 01:41:14,766 INFO [637/800] DCfvacRaTATJ  (Organic Creators)
+2026-04-29 01:41:15,724 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:15,724 INFO   → 0 funding events found
+2026-04-29 01:41:15,725 INFO [638/800] HGdU61feDZes  (Organic Creators)
+2026-04-29 01:41:16,470 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:16,471 INFO   → 0 funding events found
+2026-04-29 01:41:16,472 INFO [639/800] GwKwXoT4JqEY  (Organic Creators)
+2026-04-29 01:41:17,308 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:17,308 INFO   → 0 funding events found
+2026-04-29 01:41:17,309 INFO [640/800] 6qinyTTFXkjY  (Organic Creators)
+2026-04-29 01:41:18,223 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:18,223 INFO   → 0 funding events found
+2026-04-29 01:41:18,224 INFO [641/800] 7ZvFSYewjGSc  (Organic Creators)
+2026-04-29 01:41:19,268 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:19,268 INFO   → 0 funding events found
+2026-04-29 01:41:19,268 INFO [642/800] 4pB52BREGxfV  (Organic Creators)
+2026-04-29 01:41:20,139 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:20,141 INFO   → 0 funding events found
+2026-04-29 01:41:20,141 INFO [643/800] AcXKPYskWXK2  (Organic Creators)
+2026-04-29 01:41:20,951 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:20,952 INFO   → 0 funding events found
+2026-04-29 01:41:20,952 INFO [644/800] GVtgKjDFCeGv  (Organic Creators)
+2026-04-29 01:41:22,000 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:22,001 INFO   → 0 funding events found
+2026-04-29 01:41:22,002 INFO [645/800] 46bcxxUxNRkf  (Organic Creators)
+2026-04-29 01:41:22,782 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:22,782 INFO   → 0 funding events found
+2026-04-29 01:41:22,782 INFO [646/800] 35ckQhC7GZLy  (Organic Creators)
+2026-04-29 01:41:23,598 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:23,599 INFO   → 0 funding events found
+2026-04-29 01:41:23,599 INFO [647/800] DnkrfBYS5aZA  (Organic Creators)
+2026-04-29 01:41:24,651 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:24,651 INFO   → 0 funding events found
+2026-04-29 01:41:24,652 INFO [648/800] FUYKuz3e5dYA  (Organic Creators)
+2026-04-29 01:41:25,697 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:25,697 INFO   → 0 funding events found
+2026-04-29 01:41:25,698 INFO [649/800] 9sgeNKNZMLME  (Organic Creators)
+2026-04-29 01:41:26,678 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:26,678 INFO   → 0 funding events found
+2026-04-29 01:41:26,679 INFO [650/800] 2vss6g3yPWad  (Organic Creators)
+2026-04-29 01:41:27,726 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:27,726 INFO   → 0 funding events found
+2026-04-29 01:41:27,728 INFO   [checkpoint] 650/800 wallets processed
+2026-04-29 01:41:27,729 INFO [651/800] 66qugCmEFggv  (Organic Creators)
+2026-04-29 01:41:28,775 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:28,775 INFO   → 0 funding events found
+2026-04-29 01:41:28,776 INFO [652/800] 9QRzaBakGANS  (Organic Creators)
+2026-04-29 01:41:29,899 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:29,903 INFO   → 0 funding events found
+2026-04-29 01:41:29,905 INFO [653/800] 7BgmMKWGe3cm  (Organic Creators)
+2026-04-29 01:41:30,920 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:30,920 INFO   → 0 funding events found
+2026-04-29 01:41:30,921 INFO [654/800] DnP1YHAeELsq  (Organic Creators)
+2026-04-29 01:41:31,791 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:31,792 INFO   → 0 funding events found
+2026-04-29 01:41:31,792 INFO [655/800] 6kqp742ZxRR2  (Organic Creators)
+2026-04-29 01:41:32,558 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:32,558 INFO   → 0 funding events found
+2026-04-29 01:41:32,558 INFO [656/800] DEkco6dc5a41  (Organic Creators)
+2026-04-29 01:41:33,496 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:33,496 INFO   → 0 funding events found
+2026-04-29 01:41:33,496 INFO [657/800] FcJkVY4JdNKf  (Organic Creators)
+2026-04-29 01:41:34,243 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:34,243 INFO   → 0 funding events found
+2026-04-29 01:41:34,243 INFO [658/800] 4KWWJqpSqRyM  (Organic Creators)
+2026-04-29 01:41:35,066 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:35,068 INFO   → 0 funding events found
+2026-04-29 01:41:35,069 INFO [659/800] CKrwLVouqPTx  (Organic Creators)
+2026-04-29 01:41:35,983 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:35,983 INFO   → 0 funding events found
+2026-04-29 01:41:35,983 INFO [660/800] 9ytN8rULR1Mv  (Organic Creators)
+2026-04-29 01:41:36,723 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:36,723 INFO   → 0 funding events found
+2026-04-29 01:41:36,723 INFO [661/800] EaGGm1REDHQA  (Organic Creators)
+2026-04-29 01:41:37,701 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:37,701 INFO   → 0 funding events found
+2026-04-29 01:41:37,702 INFO [662/800] ENxUtYV2iR9m  (Organic Creators)
+2026-04-29 01:41:38,736 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:38,737 INFO   → 0 funding events found
+2026-04-29 01:41:38,737 INFO [663/800] 9twyd6BVDvUn  (Organic Creators)
+2026-04-29 01:41:39,499 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:39,499 INFO   → 0 funding events found
+2026-04-29 01:41:39,499 INFO [664/800] G5DZwUGLLHNx  (Organic Creators)
+2026-04-29 01:41:40,451 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:40,452 INFO   → 0 funding events found
+2026-04-29 01:41:40,452 INFO [665/800] 6wiD58WgFWxB  (Organic Creators)
+2026-04-29 01:41:41,226 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:41,228 INFO   → 0 funding events found
+2026-04-29 01:41:41,229 INFO [666/800] 3jzaJfypd3pb  (Organic Creators)
+2026-04-29 01:41:42,087 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:42,088 INFO   → 0 funding events found
+2026-04-29 01:41:42,088 INFO [667/800] 2gY8ZYLEy9Cw  (Organic Creators)
+2026-04-29 01:41:43,078 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:43,079 INFO   → 0 funding events found
+2026-04-29 01:41:43,079 INFO [668/800] 8M1qbnTGuZKo  (Organic Creators)
+2026-04-29 01:41:44,004 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:44,004 INFO   → 0 funding events found
+2026-04-29 01:41:44,005 INFO [669/800] 4KhXqEEzSqYH  (Organic Creators)
+2026-04-29 01:41:45,112 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:45,113 INFO   → 0 funding events found
+2026-04-29 01:41:45,113 INFO [670/800] CkJzFQzbu8yw  (Organic Creators)
+2026-04-29 01:41:46,106 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:46,106 INFO   → 0 funding events found
+2026-04-29 01:41:46,107 INFO [671/800] CeGiKewiq9EK  (Organic Creators)
+2026-04-29 01:41:47,089 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:47,089 INFO   → 0 funding events found
+2026-04-29 01:41:47,090 INFO [672/800] 7LiydHUXp6xq  (Organic Creators)
+2026-04-29 01:41:48,261 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:48,262 INFO   → 0 funding events found
+2026-04-29 01:41:48,262 INFO [673/800] ty2xRSTHgrGR  (Organic Creators)
+2026-04-29 01:41:49,190 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:49,190 INFO   → 0 funding events found
+2026-04-29 01:41:49,190 INFO [674/800] A6BAbBHb5D8R  (Organic Creators)
+2026-04-29 01:41:50,235 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:50,235 INFO   → 0 funding events found
+2026-04-29 01:41:50,235 INFO [675/800] AWGttCjNL6T2  (Organic Creators)
+2026-04-29 01:41:51,280 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:51,280 INFO   → 0 funding events found
+2026-04-29 01:41:51,281 INFO [676/800] DYSisrTSEe9B  (Organic Creators)
+2026-04-29 01:41:52,041 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:52,042 INFO   → 0 funding events found
+2026-04-29 01:41:52,042 INFO [677/800] 912aRpNb3K1R  (Organic Creators)
+2026-04-29 01:41:53,056 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:53,057 INFO   → 0 funding events found
+2026-04-29 01:41:53,057 INFO [678/800] H2zsBApugASG  (Organic Creators)
+2026-04-29 01:41:53,905 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:53,905 INFO   → 0 funding events found
+2026-04-29 01:41:53,906 INFO [679/800] 5RWgR2wWxdsN  (Organic Creators)
+2026-04-29 01:41:54,825 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:54,825 INFO   → 0 funding events found
+2026-04-29 01:41:54,825 INFO [680/800] CrDkVoBeHNKa  (Organic Creators)
+2026-04-29 01:41:55,572 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:55,573 INFO   → 0 funding events found
+2026-04-29 01:41:55,573 INFO [681/800] 8HcYdfatLRoG  (Organic Creators)
+2026-04-29 01:41:56,529 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:56,529 INFO   → 0 funding events found
+2026-04-29 01:41:56,529 INFO [682/800] 7fU9qgZS2Kue  (Organic Creators)
+2026-04-29 01:41:57,270 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:57,270 INFO   → 0 funding events found
+2026-04-29 01:41:57,270 INFO [683/800] 9SrGLLH8nyAE  (Organic Creators)
+2026-04-29 01:41:58,100 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:58,100 INFO   → 0 funding events found
+2026-04-29 01:41:58,101 INFO [684/800] EbZaXor3YMk5  (Organic Creators)
+2026-04-29 01:41:59,185 INFO   100 sigs total, 0 before launch
+2026-04-29 01:41:59,185 INFO   → 0 funding events found
+2026-04-29 01:41:59,186 INFO [685/800] BHMERXsJtwCd  (Organic Creators)
+2026-04-29 01:42:00,326 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:00,326 INFO   → 0 funding events found
+2026-04-29 01:42:00,326 INFO [686/800] 7mf5cy1DpYCo  (Organic Creators)
+2026-04-29 01:42:01,129 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:01,129 INFO   → 0 funding events found
+2026-04-29 01:42:01,130 INFO [687/800] 5g81G4aysEBp  (Organic Creators)
+2026-04-29 01:42:01,859 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:01,860 INFO   → 0 funding events found
+2026-04-29 01:42:01,861 INFO [688/800] 9VHu9hE1Fzbp  (Organic Creators)
+2026-04-29 01:42:02,817 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:02,817 INFO   → 0 funding events found
+2026-04-29 01:42:02,817 INFO [689/800] 3QxfjnvagMbN  (Organic Creators)
+2026-04-29 01:42:03,598 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:03,598 INFO   → 0 funding events found
+2026-04-29 01:42:03,599 INFO [690/800] BWwJrJkhN7wc  (Organic Creators)
+2026-04-29 01:42:04,344 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:04,344 INFO   → 0 funding events found
+2026-04-29 01:42:04,345 INFO [691/800] 3WsLupsgGajV  (Organic Creators)
+2026-04-29 01:42:05,660 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:05,661 INFO   → 0 funding events found
+2026-04-29 01:42:05,661 INFO [692/800] 5QjupuZFbTFz  (Organic Creators)
+2026-04-29 01:42:06,713 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:06,713 INFO   → 0 funding events found
+2026-04-29 01:42:06,714 INFO [693/800] Bf73w25NUuhU  (Organic Creators)
+2026-04-29 01:42:07,887 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:07,888 INFO   → 0 funding events found
+2026-04-29 01:42:07,888 INFO [694/800] BEqkA1XvwASv  (Organic Creators)
+2026-04-29 01:42:08,740 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:08,740 INFO   → 0 funding events found
+2026-04-29 01:42:08,741 INFO [695/800] 9QyFYSpfpsXS  (Organic Creators)
+2026-04-29 01:42:09,810 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:09,810 INFO   → 0 funding events found
+2026-04-29 01:42:09,811 INFO [696/800] 6ktqE5cCmyyB  (Organic Creators)
+2026-04-29 01:42:10,840 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:10,840 INFO   → 0 funding events found
+2026-04-29 01:42:10,841 INFO [697/800] 3ZydqepYwTTU  (Organic Creators)
+2026-04-29 01:42:11,894 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:11,894 INFO   → 0 funding events found
+2026-04-29 01:42:11,895 INFO [698/800] 3RcTDWbk1gHE  (Organic Creators)
+2026-04-29 01:42:13,475 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:13,475 INFO   → 0 funding events found
+2026-04-29 01:42:13,476 INFO [699/800] Fp7MmWYVsThh  (Organic Creators)
+2026-04-29 01:42:14,230 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:14,230 INFO   → 0 funding events found
+2026-04-29 01:42:14,230 INFO [700/800] GTZ2r14RskJa  (Organic Creators)
+2026-04-29 01:42:15,034 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:15,035 INFO   → 0 funding events found
+2026-04-29 01:42:15,037 INFO   [checkpoint] 700/800 wallets processed
+2026-04-29 01:42:15,037 INFO [701/800] BkncXPBbAMYP  (Organic Creators)
+2026-04-29 01:42:16,176 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:16,177 INFO   → 0 funding events found
+2026-04-29 01:42:16,178 INFO [702/800] 7rkLFf8Q1WP9  (Organic Creators)
+2026-04-29 01:42:17,002 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:17,002 INFO   → 0 funding events found
+2026-04-29 01:42:17,002 INFO [703/800] QNzbiea5vnYQ  (Organic Creators)
+2026-04-29 01:42:17,760 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:17,760 INFO   → 0 funding events found
+2026-04-29 01:42:17,761 INFO [704/800] DteP3c5yNYLK  (Organic Creators)
+2026-04-29 01:42:18,704 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:18,705 INFO   → 0 funding events found
+2026-04-29 01:42:18,705 INFO [705/800] ATTndD3c1QJB  (Organic Creators)
+2026-04-29 01:42:19,474 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:19,474 INFO   → 0 funding events found
+2026-04-29 01:42:19,474 INFO [706/800] 73anXW3dLtqW  (Organic Creators)
+2026-04-29 01:42:20,292 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:20,292 INFO   → 0 funding events found
+2026-04-29 01:42:20,293 INFO [707/800] EA4K5odfzbpb  (Organic Creators)
+2026-04-29 01:42:21,457 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:21,457 INFO   → 0 funding events found
+2026-04-29 01:42:21,458 INFO [708/800] 24ThWNxqaMrF  (Organic Creators)
+2026-04-29 01:42:22,241 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:22,242 INFO   → 0 funding events found
+2026-04-29 01:42:22,242 INFO [709/800] 9X6UjabsuYjG  (Organic Creators)
+2026-04-29 01:42:23,009 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:23,010 INFO   → 0 funding events found
+2026-04-29 01:42:23,010 INFO [710/800] EzfNJHLVThco  (Organic Creators)
+2026-04-29 01:42:23,945 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:23,946 INFO   → 0 funding events found
+2026-04-29 01:42:23,946 INFO [711/800] 4id49xAanJJQ  (Organic Creators)
+2026-04-29 01:42:24,912 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:24,913 INFO   → 0 funding events found
+2026-04-29 01:42:24,913 INFO [712/800] GU4RBM2TthVC  (Organic Creators)
+2026-04-29 01:42:26,195 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:26,196 INFO   → 0 funding events found
+2026-04-29 01:42:26,196 INFO [713/800] 8zmFPgfGpYkb  (Organic Creators)
+2026-04-29 01:42:26,975 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:26,976 INFO   → 0 funding events found
+2026-04-29 01:42:26,976 INFO [714/800] G8xcNt4ur355  (Organic Creators)
+2026-04-29 01:42:28,058 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:28,059 INFO   → 0 funding events found
+2026-04-29 01:42:28,059 INFO [715/800] DDfbEMkgbxub  (Organic Creators)
+2026-04-29 01:42:29,044 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:29,044 INFO   → 0 funding events found
+2026-04-29 01:42:29,045 INFO [716/800] LpLoHqToZYpU  (Organic Creators)
+2026-04-29 01:42:30,090 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:30,091 INFO   → 0 funding events found
+2026-04-29 01:42:30,091 INFO [717/800] 99bxnNfN6sVY  (Organic Creators)
+2026-04-29 01:42:31,834 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:31,838 INFO   → 0 funding events found
+2026-04-29 01:42:31,839 INFO [718/800] DHEssK7AXtq6  (Organic Creators)
+2026-04-29 01:42:32,708 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:32,709 INFO   → 0 funding events found
+2026-04-29 01:42:32,709 INFO [719/800] A2YAZvrr8jMQ  (Organic Creators)
+2026-04-29 01:42:33,451 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:33,454 INFO   → 0 funding events found
+2026-04-29 01:42:33,455 INFO [720/800] BQnReLZuqxMK  (Organic Creators)
+2026-04-29 01:42:34,281 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:34,282 INFO   → 0 funding events found
+2026-04-29 01:42:34,282 INFO [721/800] AvL2t9oHzXh4  (Organic Creators)
+2026-04-29 01:42:35,202 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:35,204 INFO   → 0 funding events found
+2026-04-29 01:42:35,204 INFO [722/800] DhReyXBaL6qd  (Organic Creators)
+2026-04-29 01:42:35,950 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:35,950 INFO   → 0 funding events found
+2026-04-29 01:42:35,951 INFO [723/800] GTNhE9e5dxC7  (Organic Creators)
+2026-04-29 01:42:36,902 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:36,902 INFO   → 0 funding events found
+2026-04-29 01:42:36,903 INFO [724/800] 4az7Jp5qAurw  (Organic Creators)
+2026-04-29 01:42:37,679 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:37,680 INFO   → 0 funding events found
+2026-04-29 01:42:37,680 INFO [725/800] HZArQe42P6Dm  (Organic Creators)
+2026-04-29 01:42:38,533 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:38,534 INFO   → 0 funding events found
+2026-04-29 01:42:38,534 INFO [726/800] 8FdtbpMFrbZa  (Organic Creators)
+2026-04-29 01:42:39,394 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:39,394 INFO   → 0 funding events found
+2026-04-29 01:42:39,395 INFO [727/800] DHCEwF32xz2X  (Organic Creators)
+2026-04-29 01:42:40,249 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:40,249 INFO   → 0 funding events found
+2026-04-29 01:42:40,250 INFO [728/800] 9eFUj32u6Xuz  (Organic Creators)
+2026-04-29 01:42:41,097 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:41,098 INFO   → 0 funding events found
+2026-04-29 01:42:41,098 INFO [729/800] D1J8Pzat7fzr  (Organic Creators)
+2026-04-29 01:42:41,860 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:41,860 INFO   → 0 funding events found
+2026-04-29 01:42:41,861 INFO [730/800] 6jhpLUas1495  (Organic Creators)
+2026-04-29 01:42:42,670 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:42,671 INFO   → 0 funding events found
+2026-04-29 01:42:42,671 INFO [731/800] 5ryRdz1TGJV8  (Organic Creators)
+2026-04-29 01:42:43,591 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:43,591 INFO   → 0 funding events found
+2026-04-29 01:42:43,592 INFO [732/800] HrozraiZfTPd  (Organic Creators)
+2026-04-29 01:42:44,447 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:44,448 INFO   → 0 funding events found
+2026-04-29 01:42:44,448 INFO [733/800] 9ZVN8gj1BJcC  (Organic Creators)
+2026-04-29 01:42:45,428 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:45,428 INFO   → 0 funding events found
+2026-04-29 01:42:45,428 INFO [734/800] DUCfhWyWKnt8  (Organic Creators)
+2026-04-29 01:42:46,493 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:46,493 INFO   → 0 funding events found
+2026-04-29 01:42:46,493 INFO [735/800] 2LP17DsMFUUi  (Organic Creators)
+2026-04-29 01:42:47,459 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:47,460 INFO   → 0 funding events found
+2026-04-29 01:42:47,461 INFO [736/800] FTqddu2sNwsa  (Organic Creators)
+2026-04-29 01:42:48,509 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:48,509 INFO   → 0 funding events found
+2026-04-29 01:42:48,509 INFO [737/800] 7XBRoXy5937s  (Organic Creators)
+2026-04-29 01:42:49,763 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:49,764 INFO   → 0 funding events found
+2026-04-29 01:42:49,764 INFO [738/800] Eoo3EN7g23Xx  (Organic Creators)
+2026-04-29 01:42:50,728 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:50,728 INFO   → 0 funding events found
+2026-04-29 01:42:50,729 INFO [739/800] HbFuufmH9Emn  (Organic Creators)
+2026-04-29 01:42:51,651 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:51,651 INFO   → 0 funding events found
+2026-04-29 01:42:51,652 INFO [740/800] FECdnVy8iHqT  (Organic Creators)
+2026-04-29 01:42:52,459 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:52,459 INFO   → 0 funding events found
+2026-04-29 01:42:52,459 INFO [741/800] 4hQBjqdDykyJ  (Organic Creators)
+2026-04-29 01:42:53,225 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:53,226 INFO   → 0 funding events found
+2026-04-29 01:42:53,226 INFO [742/800] FBvCPyCSuELy  (Organic Creators)
+2026-04-29 01:42:54,142 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:54,142 INFO   → 0 funding events found
+2026-04-29 01:42:54,143 INFO [743/800] BVBjmnNdgWUW  (Organic Creators)
+2026-04-29 01:42:54,893 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:54,894 INFO   → 0 funding events found
+2026-04-29 01:42:54,894 INFO [744/800] DV78xPNbBq15  (Organic Creators)
+2026-04-29 01:42:55,845 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:55,845 INFO   → 0 funding events found
+2026-04-29 01:42:55,845 INFO [745/800] AV8MLqijTieW  (Organic Creators)
+2026-04-29 01:42:56,582 INFO   78 sigs total, 2 before launch
+2026-04-29 01:42:58,034 INFO   → 1 funding events found
+2026-04-29 01:42:58,035 INFO [746/800] 66ema4qxs1XY  (Organic Creators)
+2026-04-29 01:42:58,995 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:58,996 INFO   → 0 funding events found
+2026-04-29 01:42:58,996 INFO [747/800] DNvVqRYtrQqR  (Organic Creators)
+2026-04-29 01:42:59,724 INFO   100 sigs total, 0 before launch
+2026-04-29 01:42:59,725 INFO   → 0 funding events found
+2026-04-29 01:42:59,725 INFO [748/800] FrvmB7vm8Hst  (Organic Creators)
+2026-04-29 01:43:00,695 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:00,696 INFO   → 0 funding events found
+2026-04-29 01:43:00,697 INFO [749/800] PFX39XLuezX4  (Organic Creators)
+2026-04-29 01:43:01,486 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:01,486 INFO   → 0 funding events found
+2026-04-29 01:43:01,487 INFO [750/800] 8s1yaCUbC1A7  (Organic Creators)
+2026-04-29 01:43:02,249 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:02,249 INFO   → 0 funding events found
+2026-04-29 01:43:02,249 INFO   [checkpoint] 750/800 wallets processed
+2026-04-29 01:43:02,250 INFO [751/800] 3NWQxaHAJWRu  (Organic Creators)
+2026-04-29 01:43:03,331 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:03,332 INFO   → 0 funding events found
+2026-04-29 01:43:03,344 INFO [752/800] 3swcUAFpqzE5  (Organic Creators)
+2026-04-29 01:43:04,320 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:04,321 INFO   → 0 funding events found
+2026-04-29 01:43:04,322 INFO [753/800] NTw5HChiB5xU  (Organic Creators)
+2026-04-29 01:43:05,566 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:05,566 INFO   → 0 funding events found
+2026-04-29 01:43:05,566 INFO [754/800] 2aiqvesh7auj  (Organic Creators)
+2026-04-29 01:43:06,659 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:06,659 INFO   → 0 funding events found
+2026-04-29 01:43:06,659 INFO [755/800] EqcxBMatWU3q  (Organic Creators)
+2026-04-29 01:43:07,594 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:07,594 INFO   → 0 funding events found
+2026-04-29 01:43:07,595 INFO [756/800] 3wT3ViAHSz1Y  (Organic Creators)
+2026-04-29 01:43:08,642 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:08,644 INFO   → 0 funding events found
+2026-04-29 01:43:08,646 INFO [757/800] FcwyuJBK1MEj  (Organic Creators)
+2026-04-29 01:43:09,694 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:09,694 INFO   → 0 funding events found
+2026-04-29 01:43:09,694 INFO [758/800] DnJXbZDHUsyt  (Organic Creators)
+2026-04-29 01:43:10,740 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:10,740 INFO   → 0 funding events found
+2026-04-29 01:43:10,740 INFO [759/800] GDqyqULyMnQz  (Organic Creators)
+2026-04-29 01:43:11,784 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:11,784 INFO   → 0 funding events found
+2026-04-29 01:43:11,785 INFO [760/800] AZnFezSt6jZa  (Organic Creators)
+2026-04-29 01:43:12,612 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:12,612 INFO   → 0 funding events found
+2026-04-29 01:43:12,613 INFO [761/800] F7i44u6JzXGq  (Organic Creators)
+2026-04-29 01:43:13,397 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:13,398 INFO   → 0 funding events found
+2026-04-29 01:43:13,398 INFO [762/800] AUgd1aQwECN6  (Organic Creators)
+2026-04-29 01:43:14,294 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:14,294 INFO   → 0 funding events found
+2026-04-29 01:43:14,295 INFO [763/800] FSR7rjLbmGpQ  (Organic Creators)
+2026-04-29 01:43:15,036 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:15,036 INFO   → 0 funding events found
+2026-04-29 01:43:15,036 INFO [764/800] A2rnbrQivjsr  (Organic Creators)
+2026-04-29 01:43:15,986 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:15,987 INFO   → 0 funding events found
+2026-04-29 01:43:15,988 INFO [765/800] 6CmKXtRqYgyy  (Organic Creators)
+2026-04-29 01:43:16,747 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:16,748 INFO   → 0 funding events found
+2026-04-29 01:43:16,749 INFO [766/800] HGibGHgPMfrL  (Organic Creators)
+2026-04-29 01:43:17,555 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:17,556 INFO   → 0 funding events found
+2026-04-29 01:43:17,556 INFO [767/800] 3H7ERygYkGYC  (Organic Creators)
+2026-04-29 01:43:18,647 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:18,647 INFO   → 0 funding events found
+2026-04-29 01:43:18,647 INFO [768/800] 9S64JUxRyrXC  (Organic Creators)
+2026-04-29 01:43:19,520 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:19,522 INFO   → 0 funding events found
+2026-04-29 01:43:19,523 INFO [769/800] rEBZtKwwT2Jm  (Organic Creators)
+2026-04-29 01:43:20,373 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:20,373 INFO   → 0 funding events found
+2026-04-29 01:43:20,374 INFO [770/800] BazWHL5Nmp1v  (Organic Creators)
+2026-04-29 01:43:21,224 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:21,224 INFO   → 0 funding events found
+2026-04-29 01:43:21,225 INFO [771/800] 9ePcYG12RMit  (Organic Creators)
+2026-04-29 01:43:21,970 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:21,970 INFO   → 0 funding events found
+2026-04-29 01:43:21,971 INFO [772/800] HATX3ii3N8S8  (Organic Creators)
+2026-04-29 01:43:22,797 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:22,798 INFO   → 0 funding events found
+2026-04-29 01:43:22,798 INFO [773/800] G5k5gk2TidiS  (Organic Creators)
+2026-04-29 01:43:23,711 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:23,712 INFO   → 0 funding events found
+2026-04-29 01:43:23,712 INFO [774/800] gozUgnvZB6pv  (Organic Creators)
+2026-04-29 01:43:24,477 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:24,477 INFO   → 0 funding events found
+2026-04-29 01:43:24,477 INFO [775/800] 9vY1gw2yiF32  (Organic Creators)
+2026-04-29 01:43:25,452 INFO   93 sigs total, 2 before launch
+2026-04-29 01:43:27,508 INFO   → 1 funding events found
+2026-04-29 01:43:27,508 INFO [776/800] EyZapR86nA1a  (Organic Creators)
+2026-04-29 01:43:28,546 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:28,547 INFO   → 0 funding events found
+2026-04-29 01:43:28,547 INFO [777/800] 31zm1vfPvAvb  (Organic Creators)
+2026-04-29 01:43:29,596 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:29,610 INFO   → 0 funding events found
+2026-04-29 01:43:29,611 INFO [778/800] BcYb3PsxC2VZ  (Organic Creators)
+2026-04-29 01:43:30,635 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:30,635 INFO   → 0 funding events found
+2026-04-29 01:43:30,636 INFO [779/800] 4Zp3wWQpzF2L  (Organic Creators)
+2026-04-29 01:43:31,678 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:31,679 INFO   → 0 funding events found
+2026-04-29 01:43:31,679 INFO [780/800] 55PytnJbiCED  (Organic Creators)
+2026-04-29 01:43:32,423 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:32,423 INFO   → 0 funding events found
+2026-04-29 01:43:32,424 INFO [781/800] 8xBwC8WcyiTd  (Organic Creators)
+2026-04-29 01:43:33,246 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:33,247 INFO   → 0 funding events found
+2026-04-29 01:43:33,247 INFO [782/800] 9RyLpDAAaidU  (Organic Creators)
+2026-04-29 01:43:34,298 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:34,298 INFO   → 0 funding events found
+2026-04-29 01:43:34,299 INFO [783/800] 47HMRtUofKAz  (Organic Creators)
+2026-04-29 01:43:35,222 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:35,222 INFO   → 0 funding events found
+2026-04-29 01:43:35,222 INFO [784/800] E4n2Reh38uP3  (Organic Creators)
+2026-04-29 01:43:35,992 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:35,992 INFO   → 0 funding events found
+2026-04-29 01:43:35,992 INFO [785/800] Chsw8Ao5LqJp  (Organic Creators)
+2026-04-29 01:43:36,977 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:36,977 INFO   → 0 funding events found
+2026-04-29 01:43:36,978 INFO [786/800] 7vWzK1k6PdpC  (Organic Creators)
+2026-04-29 01:43:37,990 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:37,991 INFO   → 0 funding events found
+2026-04-29 01:43:37,991 INFO [787/800] Ce3wBMQV7CKJ  (Organic Creators)
+2026-04-29 01:43:39,024 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:39,025 INFO   → 0 funding events found
+2026-04-29 01:43:39,026 INFO [788/800] DZagH4zAkaP9  (Organic Creators)
+2026-04-29 01:43:40,264 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:40,266 INFO   → 0 funding events found
+2026-04-29 01:43:40,267 INFO [789/800] 7D8ZmWiiTytZ  (Organic Creators)
+2026-04-29 01:43:41,121 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:41,122 INFO   → 0 funding events found
+2026-04-29 01:43:41,122 INFO [790/800] F9vwcBVXBwgZ  (Organic Creators)
+2026-04-29 01:43:41,875 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:41,875 INFO   → 0 funding events found
+2026-04-29 01:43:41,875 INFO [791/800] 8FwFTmXtBd5C  (Organic Creators)
+2026-04-29 01:43:42,882 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:42,882 INFO   → 0 funding events found
+2026-04-29 01:43:42,882 INFO [792/800] EqmcsrWXFSw2  (Organic Creators)
+2026-04-29 01:43:43,619 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:43,619 INFO   → 0 funding events found
+2026-04-29 01:43:43,621 INFO [793/800] 8aAUEJWFUcwr  (Organic Creators)
+2026-04-29 01:43:44,388 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:44,389 INFO   → 0 funding events found
+2026-04-29 01:43:44,389 INFO [794/800] Fw295FudjbCh  (Organic Creators)
+2026-04-29 01:43:45,535 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:45,535 INFO   → 0 funding events found
+2026-04-29 01:43:45,540 INFO [795/800] 5JC5VanH1h7j  (Organic Creators)
+2026-04-29 01:43:46,494 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:46,495 INFO   → 0 funding events found
+2026-04-29 01:43:46,495 INFO [796/800] G52R4TDRBhRV  (Organic Creators)
+2026-04-29 01:43:47,450 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:47,450 INFO   → 0 funding events found
+2026-04-29 01:43:47,451 INFO [797/800] 2UanKdXajavk  (Organic Creators)
+2026-04-29 01:43:48,498 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:48,498 INFO   → 0 funding events found
+2026-04-29 01:43:48,499 INFO [798/800] CmFT7cFoWvVu  (Organic Creators)
+2026-04-29 01:43:49,542 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:49,543 INFO   → 0 funding events found
+2026-04-29 01:43:49,544 INFO [799/800] Hu2qcpHqoa1Y  (Organic Creators)
+2026-04-29 01:43:50,594 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:50,594 INFO   → 0 funding events found
+2026-04-29 01:43:50,595 INFO [800/800] 49BpqQBnprrL  (Organic Creators)
+2026-04-29 01:43:51,641 INFO   100 sigs total, 0 before launch
+2026-04-29 01:43:51,642 INFO   → 0 funding events found
+2026-04-29 01:43:51,643 INFO   [checkpoint] 800/800 wallets processed
+2026-04-29 01:43:51,643 INFO Collection complete: 800 wallets processed
+2026-04-29 01:43:51,644 INFO Computing funder network stats ...
+2026-04-29 01:43:51,868 INFO Funder network saved: /Users/darrenlong/Desktop/crypto_proj/Web3_Social_v2/botfarm_AIES_ver2/data/processed/funder_network_stats.csv
+2026-04-29 01:43:51,882 INFO Top funders:
+                               funder_wallet  n_creators_funded                        clusters_funded  total_sol_sent  mean_seconds_before
+G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t                  5 AI-Content Creators|High-Velocity Bots        4.956572               118.86
+246axy8qMXrmiQ5fKdRapyY91EC5xSNmdqdRwQobsTLq                  1                    AI-Content Creators        4.949635               229.90
+DSzLSmKEbqDeZ46ym7KD4rYguiY19wqrurcy24FmQhzq                  1                     High-Velocity Bots        2.889592              1661.80
+CXei7YnGz13zYGngLg7WCNgNJxxK2N5bKf3AvSeq9BwQ                  1                    AI-Content Creators        1.103238              2295.90
+Cb53nTAevbDx6gZKc2JgKcKi3GNnaRzAJs6NHfYbV9bG                  1                      Passive Launchers        1.999995            543962.40
+CstL2q15NL1vvLWAhpa6WPWUnJDBuNg9TvPB5tc8Jcez                  1                    AI-Content Creators        0.841175             72971.90
+Cwv1LbEhwidQrqUC9B7VDUQrpdfHAsYs6jzi5htYrrzo                  1                       Organic Creators        4.522400               108.00
+Cx7sZH8vLmYD7x4HcLgB8nBwur8ekZJyEL4ftxwxMcVV                  1                     High-Velocity Bots        1.484728               551.50
+DMAtmfixYmndV65SVa1WpGpi4nwguRrLZHUu7Upy3WE5                  1                       Organic Creators        1.979685              5009.80
+Dc7hh92txq1y4Y5ZPQFoE9pnjr78GkiZ81nEkyYNNXMH                  1                    AI-Content Creators        1.063465              4451.70

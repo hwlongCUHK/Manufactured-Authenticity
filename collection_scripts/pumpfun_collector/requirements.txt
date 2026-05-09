@@ -1,0 +1,8 @@
+# Pump.fun API Collector — dependencies
+# Install with:   uv pip install -r requirements.txt
+# Or:             uv add requests pandas scipy numpy
+
+requests>=2.31.0
+pandas>=2.0.0
+scipy>=1.11.0
+numpy>=1.24.0

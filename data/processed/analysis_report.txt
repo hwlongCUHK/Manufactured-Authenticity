@@ -1,0 +1,49 @@
+========================================================================
+AI-GENERATION DETECTION — COLLECTED BOT-FARM METADATA
+Total tokens : 554,521  |  Unique creators : 28,322
+========================================================================
+
+── I. COMPOSITE AI SCORE ───────────────────────────────────────────
+  High   (≥0.60)     : 0 (0.0%)
+  Medium (0.35–0.60) : 2,858 (0.5%)
+  Low    (0.15–0.35) : 91,993 (16.6%)
+  Minimal (<0.15)    : 459,670 (82.9%)
+  Mean / Median      : 0.0450 / 0.0000
+
+── II. DESCRIPTION SIGNALS ─────────────────────────────────────────
+  Empty descriptions     : 247,662 (44.7%)
+  LLM-style opener       : 13,854 (2.5%)
+  LLM marketing phrases  : 9,978 (1.8%)
+  Fill-in templates      : 8,502 (1.5%)
+  Exact-duplicate desc   : 85,247 (15.4%)
+  Near-duplicate desc    : 6,531 (1.2%)
+  Exact-dup groups       : 17,469
+  Near-dup pairs         : 83,715
+
+── III. BY CREATOR TIER ────────────────────────────────────────────
+Tier                     Tokens   Creators   Empty%   LLMop%    Tmpl%   NrDup%   MeanSc    High%
+------------------------------------------------------------------------------------------------
+mega (≥10K)                 240         12    93.8%     0.0%     0.0%     0.4%   0.0147     0.0%
+large (1K–10K)            5,874        294    74.3%     1.3%     0.1%     1.0%   0.0330     0.0%
+mid (100–1K)             71,591      3,610    63.5%     1.3%     0.7%     0.9%   0.0367     0.0%
+low (20–99)             461,766     23,579    41.7%     2.7%     1.7%     1.2%   0.0463     0.0%
+minimal (<20)            15,050        827    32.9%     3.0%     2.0%     1.0%   0.0483     0.0%
+
+── V. TOP RECURRING PHRASES ────────────────────────────────────────
+  7695×  "https com"
+  5301×  "meme coin"
+  4402×  "https www"
+  3089×  "pump fun"
+  2104×  "artificial intelligence"
+  1959×  "using https"
+  1954×  "https j7tracker"
+  1954×  "deployed using"
+  1953×  "using https j7tracker"
+  1953×  "deployed using https"
+  1953×  "deployed using https j7tracker"
+  1930×  "elon musk"
+  1456×  "ai agent"
+  1447×  "blockchain technology"
+  1440×  "discord gg"
+
+========================================================================

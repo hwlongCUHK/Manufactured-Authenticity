@@ -1,0 +1,67 @@
+2026-04-28 12:43:24,294 INFO RPC endpoint: https://api.mainnet-beta.solana.com
+2026-04-28 12:43:26,040 INFO RPC health: ok
+2026-04-28 12:43:26,041 INFO Loading class labels from /Users/darrenlong/Desktop/crypto_proj/Web3_Social_v2/botfarm_AIES_ver2/AI_detect/results/collected_ai_scores.csv
+2026-04-28 12:43:33,790 INFO   Class 'Automated Script/Bot': selected 1,000 tokens
+2026-04-28 12:43:33,857 INFO   Class 'GenAI Agent': selected 1,000 tokens
+2026-04-28 12:43:33,939 INFO   Class 'Bot + Human Hybrid': selected 1,000 tokens
+2026-04-28 12:43:34,020 INFO   Class 'Human + GenAI Hybrid': selected 1,000 tokens
+2026-04-28 12:43:34,232 INFO   Class 'Script + Human': selected 1,000 tokens
+2026-04-28 12:43:34,412 INFO   Class 'Organic Human': selected 1,000 tokens
+2026-04-28 12:43:34,421 INFO Total sample: 6,000 tokens across 6 classes
+2026-04-28 12:43:34,498 INFO Already done: 0  |  Remaining: 6,000
+2026-04-28 12:43:34,651 WARNING RPC rate-limited — sleeping 30s
+2026-04-28 12:48:37,729 INFO RPC endpoint: https://api.mainnet-beta.solana.com
+2026-04-28 12:48:39,246 INFO RPC health: ok
+2026-04-28 12:48:39,247 INFO Loading scores from /Users/darrenlong/Desktop/crypto_proj/Web3_Social_v2/botfarm_AIES_ver2/AI_detect/results/collected_ai_scores.csv
+2026-04-28 12:48:48,643 INFO Loading creator profiles from /Users/darrenlong/Desktop/crypto_proj/Web3_Social_v2/botfarm_AIES_ver2/AI_detect/results/creator_profiles.csv
+2026-04-28 12:48:49,688 INFO   996,834 tokens assigned to quadrants:
+2026-04-28 12:48:49,751 INFO     Mass-Production Bots       446,661  (44.8%)
+2026-04-28 12:48:49,813 INFO     Sophisticated Bots           3,891  (0.4%)
+2026-04-28 12:48:49,878 INFO     AI-Assisted Creators        36,450  (3.7%)
+2026-04-28 12:48:49,935 INFO     Organic Creators           509,832  (51.1%)
+2026-04-28 12:48:50,273 INFO   Quadrant 'Mass-Production Bots': selected 1,000 tokens
+2026-04-28 12:48:50,340 INFO   Quadrant 'Sophisticated Bots': selected 1,000 tokens
+2026-04-28 12:48:50,427 INFO   Quadrant 'AI-Assisted Creators': selected 1,000 tokens
+2026-04-28 12:48:50,667 INFO   Quadrant 'Organic Creators': selected 1,000 tokens
+2026-04-28 12:48:50,707 INFO Already done: 0  |  Remaining: 4,000
+2026-04-28 12:48:51,696 WARNING RPC rate-limited — sleeping 30s
+2026-04-28 12:49:24,986 WARNING RPC rate-limited — sleeping 30s
+2026-04-28 12:49:57,652 WARNING RPC rate-limited — sleeping 30s
+2026-04-28 12:50:28,990 WARNING RPC rate-limited — sleeping 30s
+2026-04-28 12:51:03,752 WARNING RPC rate-limited — sleeping 30s
+2026-04-28 12:51:36,148 WARNING RPC rate-limited — sleeping 30s
+2026-04-28 12:53:11,365 INFO RPC endpoint: https://mainnet.helius-rpc.com/?api-key=8c3dca39-3e3f-4152-baca-2e49ec88bc0d
+2026-04-28 12:53:12,485 INFO RPC health: ok
+2026-04-28 12:53:12,486 INFO Loading scores from /Users/darrenlong/Desktop/crypto_proj/Web3_Social_v2/botfarm_AIES_ver2/AI_detect/results/collected_ai_scores.csv
+2026-04-28 12:53:19,854 INFO Loading creator profiles from /Users/darrenlong/Desktop/crypto_proj/Web3_Social_v2/botfarm_AIES_ver2/AI_detect/results/creator_profiles.csv
+2026-04-28 12:53:20,728 INFO   996,834 tokens assigned to quadrants:
+2026-04-28 12:53:20,835 INFO     Mass-Production Bots       446,661  (44.8%)
+2026-04-28 12:53:20,901 INFO     Sophisticated Bots           3,891  (0.4%)
+2026-04-28 12:53:20,965 INFO     AI-Assisted Creators        36,450  (3.7%)
+2026-04-28 12:53:21,020 INFO     Organic Creators           509,832  (51.1%)
+2026-04-28 12:53:21,343 INFO   Quadrant 'Mass-Production Bots': selected 1,000 tokens
+2026-04-28 12:53:21,429 INFO   Quadrant 'Sophisticated Bots': selected 1,000 tokens
+2026-04-28 12:53:21,517 INFO   Quadrant 'AI-Assisted Creators': selected 1,000 tokens
+2026-04-28 12:53:21,748 INFO   Quadrant 'Organic Creators': selected 1,000 tokens
+2026-04-28 12:53:21,780 INFO Already done: 0  |  Remaining: 4,000
+2026-04-28 12:58:53,094 INFO   200/4,000 | last HHI=9653.7 n_holders=20
+2026-04-28 13:05:52,823 INFO   400/4,000 | last HHI=9552.0 n_holders=20
+2026-04-28 13:11:18,403 INFO   600/4,000 | last HHI=9745.0 n_holders=20
+2026-04-28 13:16:37,682 INFO   800/4,000 | last HHI=9216.0 n_holders=8
+2026-04-28 13:22:21,449 INFO   1,000/4,000 | last HHI=9906.1 n_holders=20
+2026-04-28 13:27:54,720 INFO   1,200/4,000 | last HHI=9992.5 n_holders=20
+2026-04-28 13:34:04,381 INFO   1,400/4,000 | last HHI=10000.0 n_holders=2
+2026-04-28 13:39:14,797 INFO   1,600/4,000 | last HHI=10000.0 n_holders=1
+2026-04-28 13:44:40,622 INFO   1,800/4,000 | last HHI=10000.0 n_holders=1
+2026-04-28 13:49:54,989 INFO   2,000/4,000 | last HHI=9996.0 n_holders=20
+2026-04-28 13:55:19,642 INFO   2,200/4,000 | last HHI=6411.2 n_holders=20
+2026-04-28 14:00:47,290 INFO   2,400/4,000 | last HHI=8755.7 n_holders=20
+2026-04-28 14:06:11,135 INFO   2,600/4,000 | last HHI=10000.0 n_holders=2
+2026-04-28 14:11:01,085 INFO   2,800/4,000 | last HHI=10000.0 n_holders=2
+2026-04-28 14:15:59,862 INFO   3,000/4,000 | last HHI=10000.0 n_holders=1
+2026-04-28 14:21:46,280 INFO   3,200/4,000 | last HHI=9614.4 n_holders=20
+2026-04-28 14:27:43,805 INFO   3,400/4,000 | last HHI=9870.2 n_holders=20
+2026-04-28 14:33:32,515 INFO   3,600/4,000 | last HHI=9923.0 n_holders=20
+2026-04-28 14:39:03,487 INFO   3,800/4,000 | last HHI=5967.6 n_holders=20
+2026-04-28 14:44:06,042 INFO   4,000/4,000 | last HHI=8243.2 n_holders=20
+2026-04-28 14:44:06,545 INFO Done. 4,000 tokens collected.

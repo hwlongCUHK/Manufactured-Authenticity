@@ -1,0 +1,5 @@
+cluster,n_tokens,mean_hhi,median_hhi,mean_top1_pct,mean_top5_pct,mean_top10_pct
+High-Velocity Bots,896,9517.8,9852.0,96.7,98.29,98.76
+Passive Launchers,1190,9370.3,9848.6,95.65,97.9,98.58
+AI-Content Creators,471,9401.8,9856.1,95.79,97.72,98.36
+Organic Creators,1443,9157.2,9685.6,94.14,96.74,97.72

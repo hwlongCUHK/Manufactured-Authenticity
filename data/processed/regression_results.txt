@@ -1,0 +1,27 @@
+OLS Regression Results (standardized predictors)
+============================================================
+Outcome ~ GenAI_level + Automation_level + log(velocity)
+
+--- log_reply ---
+  R2 = 0.0165  |  N = 996,834
+  Predictor                     beta       SE            p
+  ---------------------------------------------------------
+  genai_score_std             0.0349   0.0014  1.5381e-143 ***
+  automation_std             -0.1352   0.0014   0.0000e+00 ***
+  log_velocity_std            0.1183   0.0013   0.0000e+00 ***
+
+--- log_mcap ---
+  R2 = 0.0029  |  N = 996,834
+  Predictor                     beta       SE            p
+  ---------------------------------------------------------
+  genai_score_std             0.0004   0.0002   5.1909e-03 **
+  automation_std             -0.0016   0.0002   4.7142e-25 ***
+  log_velocity_std           -0.0072   0.0001   0.0000e+00 ***
+
+--- is_complete ---
+  R2 = 0.0420  |  N = 996,834
+  Predictor                     beta       SE            p
+  ---------------------------------------------------------
+  genai_score_std             0.0014   0.0001   5.3257e-21 ***
+  automation_std              0.0003   0.0002   4.2421e-02 *
+  log_velocity_std            0.0289   0.0001   0.0000e+00 ***

@@ -1,0 +1,52 @@
+======================================================================
+Regression Robustness Results
+======================================================================
+
+B1. Logistic regression: is_complete (graduation)
+-------------------------------------------------------
+  N = 996,834  |  Pseudo-R2 = 0.0179
+  Predictor                  coef       OR            p
+  ----------------------------------------------------
+  genai_std                0.0580   1.0597   2.7665e-13 ***
+  auto_std                 0.3346   1.3974   0.0000e+00 ***
+  vel_std                  0.2141   1.2388  7.7173e-236 ***
+
+B2+B3. OLS with month fixed effects + extended controls
+  Controls added: desc_length (std), image_present (std)
+  Month FE: 28 levels (Jan2024–Apr2026)
+-------------------------------------------------------
+
+  --- Outcome: log(1+reply_count) ---
+  R2=0.3717  R2-adj=0.3717  N=996,834
+  Predictor                  beta       SE            p
+  ----------------------------------------------------
+  genai_std               -0.0007   0.0012   5.3697e-01 
+  auto_std                 0.0023   0.0012   4.8919e-02 *
+  vel_std                 -0.0154   0.0011   7.1538e-48 ***
+  len_std                  0.0109   0.0012   3.0298e-21 ***
+  img_std                  0.0070   0.0010   1.0212e-11 ***
+
+  --- Outcome: log(1+market_cap) ---
+  R2=0.0247  R2-adj=0.0247  N=996,834
+  Predictor                  beta       SE            p
+  ----------------------------------------------------
+  genai_std                0.0001   0.0002   5.3506e-01 
+  auto_std                -0.0026   0.0002   7.5984e-57 ***
+  vel_std                 -0.0008   0.0001   1.3576e-08 ***
+  len_std                 -0.0002   0.0002   1.6520e-01 
+  img_std                 -0.0008   0.0001   1.3171e-07 ***
+
+  --- Outcome: graduation (LPM) ---
+  R2=0.0071  R2-adj=0.0071  N=996,834
+  Predictor                  beta       SE            p
+  ----------------------------------------------------
+  genai_std                0.0008   0.0002   3.7149e-06 ***
+  auto_std                 0.0077   0.0002   0.0000e+00 ***
+  vel_std                  0.0047   0.0001  2.1925e-231 ***
+  len_std                  0.0003   0.0002   6.6307e-02 
+  img_std                  0.0007   0.0001   2.9442e-07 ***
+
+B4. Beta stability check: baseline vs month-FE+controls (log_reply)
+-------------------------------------------------------
+  genai_std              base=+0.0332  extended=-0.0007  delta=-0.0340
+  auto_std               base=-0.1088  extended=+0.0023  delta=+0.1111

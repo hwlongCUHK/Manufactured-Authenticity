@@ -1,0 +1,65 @@
+2026-04-29 02:41:52,592 INFO ============================================================
+2026-04-29 02:41:52,593 INFO Creator Wallet Lifecycle Collection
+2026-04-29 02:41:52,593 INFO ============================================================
+2026-04-29 02:41:59,359 INFO Building cluster assignments ...
+2026-04-29 02:42:15,584 INFO   50895 creator wallets
+2026-04-29 02:42:15,588 INFO   High-Velocity Bots: 9725
+2026-04-29 02:42:15,591 INFO   Passive Launchers: 15985
+2026-04-29 02:42:15,595 INFO   AI-Content Creators: 4766
+2026-04-29 02:42:15,598 INFO   Organic Creators: 20419
+2026-04-29 02:42:15,604 INFO   0 done, 50895 remaining
+2026-04-29 02:55:35,230 INFO   [1000/50895] 2HRoUW2FgYRC  age=132.7 days  had_prior=False
+2026-04-29 03:08:47,555 INFO   [2000/50895] 2dSENGAeQdca  age=19.2 days  had_prior=False
+2026-04-29 03:22:08,845 INFO   [3000/50895] 2yYWGr4cvpHZ  age=153.2 days  had_prior=False
+2026-04-29 03:35:22,644 INFO   [4000/50895] 3KETMzRQdxfA  age=40.5 days  had_prior=False
+2026-04-29 03:48:38,260 INFO   [5000/50895] 3fMZWnw4UhFo  age=200.8 days  had_prior=False
+2026-04-29 04:01:45,808 INFO   [6000/50895] 41VaLK8SvWDg  age=1.9 days  had_prior=False
+2026-04-29 04:14:54,989 INFO   [7000/50895] 4Ms5Uj6P72A8  age=256.9 days  had_prior=False
+2026-04-29 04:28:07,164 INFO   [8000/50895] 4iSGTbb3WSVk  age=9.5 days  had_prior=False
+2026-04-29 04:41:19,849 INFO   [9000/50895] 54Ke2LzweV62  age=189.2 days  had_prior=False
+2026-04-29 04:54:30,525 INFO   [10000/50895] 5QQZ85HcZvQE  age=136.8 days  had_prior=False
+2026-04-29 05:08:02,597 INFO   [11000/50895] 5jfGFNUq7gRz  age=0.1 days  had_prior=True
+2026-04-29 05:21:25,978 INFO   [12000/50895] 65JFVeKwBbt4  age=66.4 days  had_prior=False
+2026-04-29 05:42:15,649 INFO   [13000/50895] 6RFMTBWxAqSo  age=2.4 days  had_prior=False
+2026-04-29 05:57:01,702 INFO   [14000/50895] 6kex2VPM1YW7  age=73.7 days  had_prior=False
+2026-04-29 06:10:12,561 INFO   [15000/50895] 763HY1mgj2nw  age=65.9 days  had_prior=False
+2026-04-29 06:23:24,614 INFO   [16000/50895] 7QxfBHsiBGiX  age=25.4 days  had_prior=False
+2026-04-29 06:37:00,826 INFO   [17000/50895] 7kzLh8phScEa  age=43.3 days  had_prior=False
+2026-04-29 06:50:05,027 INFO   [18000/50895] 86YoYtiq4Xxd  age=0.5 days  had_prior=False
+2026-04-29 07:03:32,809 INFO   [19000/50895] 8RwqAauueuKc  age=117.4 days  had_prior=False
+2026-04-29 07:17:10,707 INFO   [20000/50895] 8mYeGUaHXkbS  age=27.8 days  had_prior=False
+2026-04-29 07:30:19,294 INFO   [21000/50895] 95dyt1ahTxZ9  age=410.7 days  had_prior=False
+2026-04-29 07:43:39,600 INFO   [22000/50895] 9Q9imQ5Xgvae  age=1.4 days  had_prior=False
+2026-04-29 07:56:54,832 INFO   [23000/50895] 9jT9SZFKXPjT  age=47.7 days  had_prior=False
+2026-04-29 08:10:10,536 INFO   [24000/50895] A4jHcfnTnwXD  age=0.2 days  had_prior=False
+2026-04-29 08:23:15,431 INFO   [25000/50895] APLFrajLmaCb  age=44.2 days  had_prior=False
+2026-04-29 08:36:25,414 INFO   [26000/50895] Ai9Tkzf8Lppp  age=28.9 days  had_prior=False
+2026-04-29 08:49:42,693 INFO   [27000/50895] B38rf3kgD3ny  age=206.0 days  had_prior=False
+2026-04-29 09:03:13,886 INFO   [28000/50895] BP2aAZLYTVmC  age=0.1 days  had_prior=False
+2026-04-29 09:20:11,006 INFO   [29000/50895] BhzSUnGoZeKT  age=8.9 days  had_prior=False
+2026-04-29 09:35:37,073 INFO   [30000/50895] C3HNLLrWhM9C  age=13.8 days  had_prior=False
+2026-04-29 09:50:37,536 INFO   [31000/50895] CMYcCBotngvK  age=0.4 days  had_prior=False
+2026-04-29 10:05:28,717 INFO   [32000/50895] CgtqctNj4M3E  age=1.2 days  had_prior=False
+2026-04-29 10:20:03,090 INFO   [33000/50895] D25myHYURQte  age=86.0 days  had_prior=False
+2026-04-29 10:34:30,730 INFO   [34000/50895] DLZXvNnm3Hsq  age=436.2 days  had_prior=False
+2026-04-29 10:49:47,696 INFO   [35000/50895] Dfs8FawmE5Er  age=16.6 days  had_prior=False
+2026-04-29 11:06:40,061 INFO   [36000/50895] E226j5Zh33AM  age=16.0 days  had_prior=False
+2026-04-29 11:23:06,059 INFO   [37000/50895] ENKa9W4C8yxS  age=94.9 days  had_prior=False
+2026-04-29 11:38:59,237 INFO   [38000/50895] EkDMH9372b1c  age=167.4 days  had_prior=False
+2026-04-29 11:55:58,211 INFO   [39000/50895] F5N914ogTedS  age=0.6 days  had_prior=True
+2026-04-29 12:10:00,604 INFO   [40000/50895] FQF4yLjw9MNv  age=0.1 days  had_prior=False
+2026-04-29 12:24:04,607 INFO   [41000/50895] FjWECP6HDQ4r  age=313.1 days  had_prior=False
+2026-04-29 12:38:41,834 INFO   [42000/50895] G4X8yR7mzq1J  age=67.0 days  had_prior=False
+2026-04-29 12:53:06,648 INFO   [43000/50895] GQJLMxujoF3s  age=51.7 days  had_prior=False
+2026-04-29 13:07:26,915 INFO   [44000/50895] GjWdrfydZAxC  age=53.1 days  had_prior=False
+2026-04-29 13:21:26,897 INFO   [45000/50895] H4NANdaNTvUE  age=212.7 days  had_prior=False
+2026-04-29 13:36:03,214 INFO   [46000/50895] HQEuM5o1zzJi  age=319.8 days  had_prior=False
+2026-04-29 13:54:16,954 INFO   [47000/50895] HhrEMSjjGBrp  age=387.0 days  had_prior=False
+2026-04-29 14:13:17,235 INFO   [48000/50895] J3chTBHTmJ6C  age=1.3 days  had_prior=False
+2026-04-29 14:36:06,374 INFO   [49000/50895] SPRWvrAJRZbR  age=5.8 days  had_prior=False
+2026-04-29 14:57:52,075 INFO   [50000/50895] kYTn68YpU41h  age=98.6 days  had_prior=False
+2026-04-29 15:15:44,348 INFO Done: 50895 wallets processed → /Users/darrenlong/Desktop/crypto_proj/Web3_Social_v2/botfarm_AIES_ver2/data/processed/creator_wallet_lifecycle.csv
+2026-04-29 15:15:44,737 INFO High-Velocity Bots: n=9725  med_age=7.0 days  fresh_rate=0.55  had_prior=0.11
+2026-04-29 15:15:44,744 INFO Passive Launchers: n=15985  med_age=41.3 days  fresh_rate=0.34  had_prior=0.02
+2026-04-29 15:15:44,751 INFO AI-Content Creators: n=4766  med_age=22.3 days  fresh_rate=0.46  had_prior=0.16
+2026-04-29 15:15:44,760 INFO Organic Creators: n=20419  med_age=62.2 days  fresh_rate=0.28  had_prior=0.03

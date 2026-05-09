@@ -1,0 +1,5 @@
+dropped_feature,remaining_features,ari_vs_full,silhouette
+log_vel,"['empty_rate', 'frac_ai', 'desc_diversity']",0.4894888863507354,0.5072906129985417
+empty_rate,"['log_vel', 'frac_ai', 'desc_diversity']",0.8522959985586105,0.40299545100811573
+frac_ai,"['log_vel', 'empty_rate', 'desc_diversity']",0.6421934149192379,0.45211190644332483
+desc_diversity,"['log_vel', 'empty_rate', 'frac_ai']",0.8182148483361895,0.39386391324863623
